@@ -1,11 +1,14 @@
-const CACHE_NAME = 'briefwire-v3';
+const CACHE_NAME = 'briefwire-v4';
 const STATIC_ASSETS = [
   './',
   './index.html',
   './styles.css',
   './app.js',
   './manifest.json',
-  './icon.svg'
+  './apple-touch-icon.png',
+  './icon-192.png',
+  './icon-512.png',
+  './favicon-32.png'
 ];
 
 self.addEventListener('install', (event) => {
