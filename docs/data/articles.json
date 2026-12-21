@@ -1,9 +1,292 @@
 {
-  "updated_at": "2026-12-21T05:49:34.267078+00:00",
-  "total_count": 53,
-  "quick_count": 37,
-  "deep_count": 16,
+  "updated_at": "2026-12-21T17:57:59.552265+00:00",
+  "total_count": 60,
+  "quick_count": 48,
+  "deep_count": 12,
   "articles": [
+    {
+      "id": "736612ecf12ed00d",
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "url": "https://therecord.media/quest-cyberattack-data-sec",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-21T16:15:00+00:00",
+      "original_words": 452,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "2.45 million people affected",
+        "$11 billion revenue"
+      ],
+      "overview": "Quest Diagnostics has reported a significant data breach involving its Quanum Lab Services Manager system, resulting in the unauthorised exfiltration of sensitive information belonging to millions of individuals. This incident highlights the growing vulnerability of critical medical laboratory infrastructure to sophisticated cyberattacks.",
+      "details": "The breach compromised the personal and medical data of 2.45 million patients, including Social Security numbers, diagnosis codes, test results, and health insurance details. Although the company took the affected platform offline for several days to contain the unauthorised access, business operations remained functional. Quest Diagnostics noted that insurance coverage is expected to mitigate the majority of financial liabilities associated with the incident, despite the firm generating over $11 billion in annual revenue.",
+      "conclusion": "This event underscores the persistent threat landscape facing healthcare providers and the necessity for robust, multi-layered security protocols to protect highly sensitive patient records. Organisations must prioritise the hardening of patient management portals to prevent future large-scale data exfiltration events.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "85dc807b1507051d",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-21T16:01:21+00:00",
+      "original_words": 449,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [],
+      "overview": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications.",
+      "details": "On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.",
+      "conclusion": "Users who submitted their master password or authentication codes to suspicious portals are strongly recommended to change their password from a different device, terminate all active sessions, and review their MFA settings.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/06/23/lastpass.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "2c1d5b6d8ab82ca3",
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-21T15:26:55+00:00",
+      "original_words": 468,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$20 million"
+      ],
+      "overview": "Coinbase has confirmed that a third-party data breach at identity verification provider AU10TIX resulted in the unauthorised access of sensitive customer KYC information. The incident occurred entirely within the vendor's infrastructure, with no direct compromise of Coinbase's internal systems reported.",
+      "details": "The attackers exploited a vulnerability in the AU10TIX platform to exfiltrate identity verification records, including customer names, government-issued ID numbers, dates of birth, and associated ID images. While the total number of global victims remains undisclosed, official notifications confirm that at least 17,382 individuals in Texas were impacted. Coinbase has clarified that critical credentials, such as passwords, bank account details, and Social Security numbers, were not included in the exposed dataset.",
+      "conclusion": "This breach highlights the significant operational risks associated with third-party identity verification dependencies. Affected customers must remain vigilant against sophisticated phishing and impersonation attempts, as the stolen identity data could be leveraged to facilitate fraudulent account creation or social engineering attacks.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "bf5a683c994c6d6c",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-21T15:01:11+00:00",
+      "original_words": 957,
+      "original_read_mins": 4,
+      "cvss": null,
+      "metrics": [],
+      "overview": "In early December, threat actors launched a supply chain attack that pushed a credential stealer onto customer machines via the update channel for SerDia, the engine-diagnostic software made by German manufacturer DEUTZ AG.",
+      "details": "Others, like ALIEN TXTBASE, bundle the logs into datasets to distribute on the dark web. In June 2026, a self-described white hat hacker took over a video director's Restream account and streamed on IGN's Twitch channel.",
+      "conclusion": "In practice, mitigating the ongoing risk from an infection involves several steps: - Clean the device before resetting anything.",
+      "images": [],
+      "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "9715a084e8b2db60",
+      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "original_words": 442,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Hackers target Libyan state-owned telecom provider, disrupting government services Libyan authorities said on Sunday that a cyberattack targeting the country’s state-owned telecommunications provider had disrupted access to several government websites.",
+      "details": "The scheme reportedly allowed foreign nationals to fraudulently obtain Libyan identity documents. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.",
+      "conclusion": "The committee urged parliament to move forward with an earlier proposal to establish a national cybersecurity council to protect Libya’s telecommunications networks, government systems and databases. “Negligence in protecting telecommunications networks and government systems could result in damage extending beyond the targeted institutions, affecting citizens’ rights ... and national security as a whole,” the committee warned.",
+      "images": [],
+      "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "dd92aac9d89f0160",
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "original_words": 520,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Rail operator Eurostar discloses data breach involving third-party software provider European high-speed rail operator Eurostar disclosed over the weekend that some of its customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
+      "details": "Eurostar operates Western Europe’s largest international high-speed rail network, with a fleet of 51 trains serving more than 20 destinations across the United Kingdom, France, Belgium, the Netherlands and Germany. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.",
+      "conclusion": "Daryna Antoniuk is a reporter for Recorded Future News based in Ukraine.",
+      "images": [],
+      "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "2d8286c6ac5c37eb",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-21T12:29:54+00:00",
+      "original_words": 999,
+      "original_read_mins": 4,
+      "cvss": null,
+      "metrics": [
+        "4,980 fake skills",
+        "101.4 million installs",
+        "216,379 installs for top entry",
+        "40 minutes",
+        "29% of Hot view entries"
+      ],
+      "overview": "A large-scale malicious campaign has flooded the skills.sh directory with nearly 5,000 fake AI agent skills designed to compromise Windows systems. These deceptive entries exploit the automated installation workflows of popular AI coding agents to execute unauthorised scripts.",
+      "details": "The attack leverages a multi-stage payload that downloads a Windows-specific information stealer disguised as a graphics utility. This malware employs EtherHiding techniques to retrieve command-and-control infrastructure from Ethereum smart contracts, subsequently harvesting browser credentials, cryptocurrency wallet data, and session tokens. Despite automated security audits integrated into the platform, the campaign successfully bypassed detection, with the directory's Hot view rankings artificially inflated by over 6,000 installs in just 40 minutes.",
+      "conclusion": "This incident highlights a critical supply chain risk where AI agents blindly execute instructions within third-party packages. Users must manually inspect installation scripts for immediate execution commands and rotate all credentials if compromise is suspected.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "bf4cbc5b8cc44b00",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-21T12:21:36+00:00",
+      "original_words": 1213,
+      "original_read_mins": 5,
+      "cvss": null,
+      "metrics": [
+        "11 repositories",
+        "11.7 MB",
+        "19 KB"
+      ],
+      "overview": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.",
+      "details": "One account, massimotest2028, opened 20 pull requests against 11 repositories between Friday evening and Saturday evening UTC, and closed all of them, most within a minute. The script collected environment variable names and token lengths, as well as the private repository's file list, recent commits, and configuration, and uploaded an encrypted artifact of 11.7 MB, per StepSecurity's timeline reconstruction.",
+      "conclusion": "For any project whose CI or hosted previews built a fork pull request on Friday, Saturday, or yesterday, the published advice comes down to four steps: - Treat every secret those builds could read as exposed and rotate it, starting with preview environment variables, Vercel tokens, and any cloud role a preview can reach. - Search failed deployments and job logs for the script names below, and delete the workflow artifacts and caches those runs produced. - Turn on Vercel's Git Fork Protection and review the Netlify untrusted deploys setting, rather than trusting settings carried over from before November 16. - Keep secrets away from fork code: build fork pull requests without secrets, or put the privileged job behind an environment that requires a reviewer, per GitHub's security guidance.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "295a25a62ac8a259",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-21T11:30:25+00:00",
+      "original_words": 1286,
+      "original_read_mins": 6,
+      "cvss": {
+        "score": 7.8,
+        "severity": "High",
+        "cve": "CVE-2026-43499",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2026-43499",
+        "CVE-2026-43284",
+        "CVE-2025-43520",
+        "5,918 hosts",
+        "47 countries"
+      ],
+      "overview": "The AuroraEx investment platform is distributing sophisticated mobile malware, GhostBroker for Android and DarkSwordBroker for iOS, to facilitate romance-baiting financial scams. These malicious applications target cryptocurrency users by compromising device security to exfiltrate sensitive wallet data and credentials.",
+      "details": "GhostBroker leverages 133 exploit profiles, including CVE-2026-43499 and CVE-2026-43284, to gain root privileges and enable persistent background surveillance. Simultaneously, DarkSwordBroker utilises the CVE-2025-43520 kernel exploit to target keychain data and containers across more than 150 cryptocurrency wallet applications. These campaigns have expanded significantly, with related exploit kits affecting 5,918 hosts across 47 countries through compromised third-party scripts and malicious advertising.",
+      "conclusion": "This campaign demonstrates the high-risk integration of nation-state-grade exploit kits into common financial fraud, necessitating strict adherence to official app store installations and immediate OS patching. Users must avoid untrusted investment platforms and remain vigilant against unsolicited requests for account information to mitigate the risk of total asset loss.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "446ffdd3202a17c5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai",
+      "tier": "quick",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "original_words": 870,
+      "original_read_mins": 4,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Physicists have utilised the GPT-Ada model to achieve significant breakthroughs in theoretical physics, specifically addressing long-standing challenges in M-theory and the simulation of fundamental particle interactions. These advancements demonstrate the potential for large language models to assist in complex scientific research by synthesising decades of theoretical work into more precise, simplified models.",
+      "details": "In the first application, researchers developed the simplest model to date of stable, accelerating cosmic expansion within M-theory by calculating quantum fluctuation forces with unprecedented precision. Simultaneously, a second study utilised the model to construct a lattice-based framework for simulating the Standard Model over continuous time, effectively suppressing unwanted particle distortions that previously hindered real-time simulations. These methodologies allow for more rigorous stability checks and provide a robust proof of principle for studying fundamental force dynamics on both classical and quantum computing architectures.",
+      "conclusion": "The integration of AI into theoretical physics provides a powerful tool for navigating complex mathematical landscapes, enabling researchers to overcome historical computational bottlenecks. This development signals a shift towards AI-augmented scientific discovery, where models act as force multipliers in solving fundamental problems that have remained intractable for over half a century.",
+      "images": [
+        {
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/6eb8Ewv0N2BCFj21ZovBYD/6b9cd6a573e666642b7c1a97c1158903/gpt-ada-casimir-force.jpg?w=3840&q=90&fm=webp",
+          "caption": "The surface shows how potential energy varies with two of the many variables in our cosmological model. The bright spot and waves are an artist’s impression of the Casimir force, w"
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "7686e777aa8296aa",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai",
+      "tier": "quick",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "original_words": 1718,
+      "original_read_mins": 7,
+      "cvss": null,
+      "metrics": [
+        "1.8 GB"
+      ],
+      "overview": "The next generation of game development The time and cost of building a game often determine which ideas get explored and which features get developed.",
+      "details": "It sculpted mountain ridges, shaped winding tree roots, and scattered ferns along the trails. Throughout the main missions, Skye needs to navigate broken platforms behind a waterfall, navigate a spider cave, and scale a root wall.",
+      "conclusion": "GPT‑Ada mapped the grain of the wood across dozens of individually modeled pieces so the pattern on one fragment continued where it left off on the next.",
+      "images": [
+        {
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+          "caption": ""
+        }
+      ],
+      "summariser": "extractive",
+      "rss_fallback": false
+    },
     {
       "id": "2ecbe92eda44c5d1",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
@@ -1090,6 +1373,115 @@
       "rss_fallback": false
     },
     {
+      "id": "52890464b930b8e6",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "category": "ai",
+      "tier": "deep",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "original_words": 1661,
+      "original_read_mins": 7,
+      "cvss": null,
+      "metrics": [
+        "2GB"
+      ],
+      "overview": "NVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation.",
+      "details": "NVIDIA Cosmos 3 Edge serves as the vision-language model (VLM), analyzing video from Microduck’s camera to identify objects and providing visual context to Bolt E2B 2GB. Place the two windows side by side and try the Turn pad.",
+      "conclusion": "This allows us to gauge performance while changing the environment and conditions.",
+      "images": [],
+      "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "d25667245801918d",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "deep",
+      "published_at": "2026-12-21T15:10:41+00:00",
+      "original_words": 3948,
+      "original_read_mins": 17,
+      "cvss": {
+        "score": 10.0,
+        "severity": "Critical",
+        "cve": "CVE-2026-127507",
+        "source": "article"
+      },
+      "metrics": [
+        "CVE-2026-127507",
+        "CVE-2026-131524",
+        "132,000 hosts",
+        "8.4 MB of backup data",
+        "220,000 infected devices"
+      ],
+      "overview": "Recent cybersecurity developments highlight a surge in sophisticated threats, ranging from zero-click mobile exploits to supply chain compromises and critical remote code execution vulnerabilities. These incidents demonstrate how attackers increasingly leverage social engineering and legacy software flaws to bypass established security perimeters.",
+      "details": "A critical Cisco firewall vulnerability, CVE-2026-131524, currently impacts approximately 132,000 exposed hosts, while a long-standing Oracle database flaw, CVE-2026-127507, remains under active probing from 51 distinct IP addresses. Additionally, mercenary spyware has utilised a six-part zero-click chain against WeChat, and attackers successfully breached Redis infrastructure, exfiltrating 8.4 MB of backup data from 26 databases. These events underscore the persistent risk posed by both unpatched legacy systems and modern, AI-assisted exploitation techniques.",
+      "conclusion": "Organisations must prioritise rigorous patch management for critical infrastructure and implement robust identity verification to counter social engineering. Proactive threat hunting and the deployment of compensating controls are essential to mitigate exposure while awaiting official vendor remediation.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "9935b53850acd722",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai",
+      "tier": "deep",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "original_words": 3472,
+      "original_read_mins": 15,
+      "cvss": null,
+      "metrics": [
+        "$100 million",
+        "$28 million",
+        "72 GPUs",
+        "8 GPUs",
+        "5.0x throughput"
+      ],
+      "overview": "OpenAI Voyager is a new initiative designed to provide research organisations and corporate partners with early access to frontier AI capabilities, specifically the GPT-Ada model. This program focuses on iterative deployment to accelerate the development of transformative AI applications across complex engineering and creative domains.",
+      "details": "GPT-Ada demonstrates significant advancements in automated chip design, achieving 5.0x the throughput of reference RISC-V cores and scoring 37.1 on the GDPx benchmark. Furthermore, the model optimises GPU kernel performance, enabling substantial hardware cost reductions by improving inference efficiency. These capabilities extend to 3D world generation and game development, where the model autonomously produces physics-based simulations and complex assets from written specifications.",
+      "conclusion": "The integration of GPT-Ada into industrial workflows represents a critical shift in AI-driven hardware and software optimisation. Organisations must leverage these tools to maintain competitive efficiency, as the model's ability to reduce infrastructure expenditure and accelerate prototyping will redefine development cycles.",
+      "images": [
+        {
+          "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+          "caption": "OpenAI Voyager beneath a teal mesh, green particles, and a curling cyan wave."
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "0e27d9ca77b06f33",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "source_id": "schneier-on-security",
+      "source_name": "Schneier on Security",
+      "category": "cyber",
+      "tier": "deep",
+      "published_at": "2026-12-21T12:02:10+00:00",
+      "original_words": 211,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Meta has introduced a new feature called Interests, which enables its Muse AI model to share user conversation data across its broader ecosystem, including Instagram and Facebook. This integration is explicitly designed to facilitate targeted advertising and personalised content recommendations based on individual user interactions.",
+      "details": "The system generates summaries of user tastes, hobbies, and preferences derived directly from private AI conversations to inform cross-platform ad targeting. While Meta claims to exclude sensitive categories such as religious beliefs or sexual orientation, the feature is configured as default-enabled for all new users. Users are required to manually navigate to the settings menu to manage or edit the specific interests shared with the company's other applications.",
+      "conclusion": "This development highlights the ongoing erosion of privacy boundaries between generative AI tools and commercial advertising platforms. Users must proactively audit their settings to prevent the silent harvesting of conversational data for corporate profiling and targeted marketing purposes.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
       "id": "13aad096794888b0",
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
@@ -1112,6 +1504,51 @@
         }
       ],
       "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "5602dab254674f2c",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-19T23:56:01+00:00",
+      "original_words": 127,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "19th December 2026 - Link Blog How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19).",
+      "details": "See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Recent articles - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
+      "conclusion": "A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code.",
+      "images": [
+        {
+          "url": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "8033923ccfbafa08",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-19T21:53:24+00:00",
+      "original_words": 162,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "19th December 2026 There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text.",
+      "details": "Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.",
+      "conclusion": "It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski, Notes From Atop the AI Summit Recent articles - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
+      "images": [],
+      "summariser": "extractive",
       "rss_fallback": false
     },
     {
@@ -1240,274 +1677,6 @@
           "caption": "Scroll through each answer to see how to measure a wristwatch or try the sunset simulator."
         }
       ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "bfb1dfb3f52ab1a9",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-18T05:00:13+00:00",
-      "original_words": 2514,
-      "original_read_mins": 11,
-      "cvss": null,
-      "metrics": [
-        "19.9% lower",
-        "6,189 clips",
-        "46,757 clips",
-        "60 hours",
-        "20 tokens"
-      ],
-      "overview": "NVIDIA Nemotron 3.5 Transcribe demonstrates significant performance improvements in Arabic speech-to-text tasks when using native Arabic language instructions compared to English prompts. This research highlights how instruction language and specific phrasing directly influence the model's output script and overall transcription accuracy.",
-      "details": "Evaluations on the 6,189-clip SADA test set revealed a 19.9% reduction in word error rate when employing Arabic instructions. The model architecture, which integrates a speech encoder with a language model, shows that instruction language affects hidden states after audio encoding, often determining the output script at the first generation step. Experiments across 46,757 clips, totalling 60 hours of audio, confirm that native language prompts consistently outperform English alternatives in script consistency and error reduction.",
-      "conclusion": "Developers must prioritise native-language prompting for instruction-following speech models to ensure output reliability and script adherence. This finding necessitates rigorous prompt engineering and language-specific validation to mitigate the risk of incorrect character generation in multilingual ASR deployments.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "69748ed582278ac1",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "original_words": 2331,
-      "original_read_mins": 10,
-      "cvss": null,
-      "metrics": [
-        "32k tokens",
-        "16k tokens",
-        "8k tokens",
-        "69.3% solve rate",
-        "21% fewer output tokens"
-      ],
-      "overview": "The Qwen4-35B-A3B harness adapter introduces a unified LoRA-based reinforcement learning approach to optimise agentic coding performance across multiple reasoning levels. By training a single adapter to function effectively at low, high, and xhigh effort settings, the model achieves significant efficiency gains without compromising task success rates.",
-      "details": "The implementation utilises TRL’s AsyncGRPOTrainer to train on software engineering and terminal tasks, employing a length penalty that scales linearly up to 32k tokens. By refining the advantage calculation to avoid standard deviation normalisation, the method prevents the amplification of minor efficiency differences when all rollouts succeed. This approach allows the model to maintain a 69.3% solve rate on SWE-bench Pro Hard while reducing output token consumption by 21% at high reasoning effort.",
-      "conclusion": "This development demonstrates that unified adapters can successfully bridge reasoning levels, providing a scalable solution for resource-efficient agentic coding. Organisations should adopt these training recipes to balance computational overhead with high-performance reasoning requirements in local deployments.",
-      "images": [
-        {
-          "url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "26040c66e29ca444",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "original_words": 2996,
-      "original_read_mins": 13,
-      "cvss": null,
-      "metrics": [],
-      "overview": "Molmo 3 introduces an advanced vision-language model architecture that utilises attention-based pointing and segmentation heads for precise grounding tasks. This update enables the model to generate spatial coordinates and masks through a coarse-to-fine selection process across three levels of image granularity.",
-      "details": "The implementation integrates grounding tokens—specifically patch, subpatch, location, and mask—into the model vocabulary to facilitate spatial reasoning. Because the vLLM inference framework lacks native support for these complex dependencies, the integration requires custom side-channel hacks, such as embedding location IDs within token sequences and passing metadata through extended keyword arguments. These modifications allow the model to maintain state across the pre-processing, embedding, and forward-pass stages while ensuring compatibility with existing KV cache mechanisms.",
-      "conclusion": "This integration demonstrates the technical challenges of adapting rigid inference pipelines to support non-standard architectural components like segmentation heads. Developers must carefully manage state and metadata propagation to maintain model performance and operational stability when extending vLLM for specialised vision-language tasks.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "ee706ac258555a12",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-17T17:52:43+00:00",
-      "original_words": 923,
-      "original_read_mins": 4,
-      "cvss": null,
-      "metrics": [
-        "8.5 seconds",
-        "3.65 seconds",
-        "20,000 chats a day",
-        "250,000 employees",
-        "85% parity"
-      ],
-      "overview": "The Granite Switch project introduces a modular framework for enhancing large language models by integrating specialised adapters without requiring base model retraining. This update enables developers to compose decision, guardian, and agentic capabilities into a single model, significantly improving operational efficiency and task-specific performance.",
-      "details": "The updated Decision adapter achieved substantial gains on the Jev Decision Index, with the 30B LoRA improving from 53.8 to 67.6 and the 8B LoRA from 48.2 to 64.4. In production testing for the AskIBM agent, the system reduced routing latency from 8.5 seconds to 3.65 seconds while maintaining 85% parity with frontier models. Furthermore, the integration of agentic functions via an MCP server allows any model with tool-calling capabilities to offload complex tasks like hallucination detection and query clarification.",
-      "conclusion": "This modular architecture provides a scalable method for enterprises to optimise AI agent performance and reduce latency without the prohibitive costs of full model retraining. By offloading critical routing and verification tasks to lightweight adapters, organisations can achieve frontier-level performance while maintaining control over model footprint and operational costs.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "87588e29dd0215bb",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "original_words": 2939,
-      "original_read_mins": 13,
-      "cvss": null,
-      "metrics": [
-        "20M+ voter registration and process questions",
-        "15M questions answered with live vote counts",
-        "646M+ political conversations worldwide"
-      ],
-      "overview": "OpenAI has implemented a comprehensive election preparedness strategy to ensure the integrity of civic information and mitigate the misuse of generative AI during global democratic processes. This initiative focuses on providing accurate, politically neutral responses and establishing robust provenance standards for AI-generated media.",
-      "details": "The platform integrated real-time data partnerships with organisations like Democracy Works and The Associated Press to provide verified voting logistics and live election results. To combat influence operations, OpenAI deployed system-wide guardrails across hundreds of millions of political conversations and implemented advanced watermarking technologies, including C2PA metadata and SynthID, to ensure media traceability. These technical safeguards are designed to add friction for threat actors attempting to generate deepfakes or manipulate voter behaviour.",
-      "conclusion": "The proactive integration of vetted data sources and resilient provenance signals is essential for maintaining public trust in AI-driven information ecosystems. Continued investment in these defensive layers remains critical for securing democratic participation against evolving digital interference tactics.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/59NgZijbE7GaHpJQJbFYnr/83442d3339a603c99764ab5e4f6aaa67/global-post-election-report-inline-01.png?w=3840&q=90&fm=webp",
-          "caption": "Comparing photorealistic and “cartooned” images generated from the same prompt."
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "4885eaf4cb95059e",
-      "title": "New Cryptanalytic Results Against ECC",
-      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "source_id": "schneier-on-security",
-      "source_name": "Schneier on Security",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-17T12:06:30+00:00",
-      "original_words": 187,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [
-        "24 hours",
-        "sqrt(12)"
-      ],
-      "overview": "Recent cryptanalytic research has introduced significant advancements in attacking Elliptic Curve Cryptography (ECC), potentially challenging the security foundations of widely used curves. These developments represent a rapid evolution in theoretical cryptanalysis, occurring within a single day.",
-      "details": "The initial attack proposed by Kaiya Zhang utilised a constant factor of sqrt(12), which rendered the method impractical for standard curve strengths compared to Pollard’s rho algorithm. However, subsequent refinements have shifted the attack trajectory significantly. If the constant factor is reduced to 2, the security of industry-standard curves such as P-256 and secp256k1 would be effectively compromised, moving the attack from theoretical interest to a practical threat against mainstream cryptographic implementations.",
-      "conclusion": "While current bounds maintain a large constant factor that prevents immediate exploitation, the rapid progression of these results necessitates close monitoring of ECC security margins. Organisations should prepare for potential cryptographic agility requirements should these theoretical improvements be further optimised to threaten standard curve parameters.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "995fb32450b59999",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "original_words": 2181,
-      "original_read_mins": 9,
-      "cvss": null,
-      "metrics": [
-        "72 organizations",
-        "31 organizations",
-        "19 organizations"
-      ],
-      "overview": "The Third-Party AI Evaluator Rolodex provides a comprehensive directory of 72 organisations engaged in the external scrutiny of AI systems. This resource aims to improve transparency and facilitate public oversight by mapping expertise, institutional affiliations, and documented evaluation partnerships within the global AI ecosystem.",
-      "details": "Analysis reveals that 31 of the 72 identified organisations possess pre-release or embedded access to frontier models, with 81% of these entities headquartered in the US or UK. While organisations specialising in technical safeguards and red-teaming frequently secure privileged access, those focused on societal harms, fairness, and regional contexts remain significantly underrepresented. Furthermore, while closed-weight developers maintain concentrated embedded evaluation arrangements, the rise of open-weight models has enabled independent researchers to conduct assessments without formal developer agreements.",
-      "conclusion": "The current concentration of privileged access among a small group of Western organisations highlights a critical gap in evaluating sociotechnical risks and diverse regional impacts. Developers and policymakers must diversify evaluation partnerships to ensure AI systems are rigorously tested against the specific societal contexts where they are deployed.",
-      "images": [
-        {
-          "url": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "41ca1e71c1d1023b",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "original_words": 2737,
-      "original_read_mins": 12,
-      "cvss": null,
-      "metrics": [
-        "76.0% accuracy",
-        "82% accuracy",
-        "76% accuracy",
-        "10,000 tokens",
-        "40,000 tokens"
-      ],
-      "overview": "SmolSwarm introduces a self-distillation training recipe that enables open-source language models to function as highly efficient, collaborative agent swarms. By fine-tuning models on their own successful collaborative trajectories, the approach significantly enhances team performance while reducing total token consumption.",
-      "details": "The method fine-tunes Qwen3.5-9B agents to communicate via shared message boards, allowing them to solve complex problems in parallel without predefined hierarchies. Experiments demonstrate that four post-trained agents achieve accuracy levels comparable to sixteen base-model agents, while simultaneously delivering a 2.4x speedup in derived latency. The technique effectively bridges the gap between individual problem-solving and collective intelligence, maintaining performance gains even as swarm sizes scale.",
-      "conclusion": "This framework provides a scalable, token-efficient alternative to massive agent swarms, offering a practical path for deploying collaborative AI systems in resource-constrained environments. Organisations can adopt this open-source recipe to optimise inference compute and improve multi-agent coordination across verifiable task domains.",
-      "images": [
-        {
-          "url": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "4cebee8e00bfdb0d",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-16T16:00:35+00:00",
-      "original_words": 2091,
-      "original_read_mins": 9,
-      "cvss": null,
-      "metrics": [
-        "5x more verified vulnerabilities",
-        "140 previously unknown vulnerabilities",
-        "15 minutes",
-        "37 vulnerabilities",
-        "100 zero-days"
-      ],
-      "overview": "Google DeepMind has introduced Gemini Titanium, a specialised frontier cybersecurity model engineered to enhance automated vulnerability discovery, penetration testing, and incident response. This model is accessible via the new Fairwind Beacon tier, which enforces stringent governance and vetting for critical infrastructure operators and security researchers.",
-      "details": "Titanium demonstrated significant performance gains, identifying 140 previously unknown vulnerabilities in Chromium and achieving a 92.2% pass rate on the SEC-bench Pro benchmark. In practical testing, the model executed complex privilege escalation on a multi-domain network in under two hours and resolved security alerts 2.3 times faster than previous iterations. Furthermore, external researchers utilised the model to identify over 100 zero-day vulnerabilities within a 48-hour window, highlighting its efficacy in uncovering deep-seated logic flaws.",
-      "conclusion": "Gemini Titanium represents a paradigm shift in defensive security, enabling organisations to automate high-assurance testing and accelerate patch cycles. By providing defenders with advanced autonomous capabilities, it allows for the proactive mitigation of structural weaknesses before they can be exploited by malicious actors.",
-      "images": [
-        {
-          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "cc21086241b15542",
-      "title": "Hacking the Law",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "source_id": "schneier-on-security",
-      "source_name": "Schneier on Security",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-16T12:02:57+00:00",
-      "original_words": 113,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [
-        "202 countries"
-      ],
-      "overview": "Researchers are leveraging the LEAN proof assistant to systematically identify legal loopholes and vulnerabilities within complex regulatory frameworks. This technological approach automates the discovery of potential inconsistencies across international tax codes and constitutional documents.",
-      "details": "By formalising legal text into machine-readable logic, the system identifies candidate loopholes that require subsequent verification by human attorneys and accountants. This methodology has already been applied to the tax laws of 202 countries, demonstrating the scalability of automated legal analysis. Such tools are likely being utilised by major financial institutions to gain competitive advantages through the rapid identification of regulatory gaps.",
-      "conclusion": "The formalisation of law into computational proofs signifies a paradigm shift in regulatory compliance and tax strategy. Organisations must prepare for a landscape where legal loopholes are identified at machine speed, necessitating more robust and logically consistent legislative drafting to mitigate systemic financial risks.",
-      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     }
