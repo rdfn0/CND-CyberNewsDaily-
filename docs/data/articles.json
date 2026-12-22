@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T17:57:59.552265+00:00",
+  "updated_at": "2026-12-22T02:11:42.325838+00:00",
   "total_count": 60,
-  "quick_count": 48,
-  "deep_count": 12,
+  "quick_count": 46,
+  "deep_count": 14,
   "articles": [
     {
       "id": "736612ecf12ed00d",
@@ -1311,64 +1311,127 @@
       "rss_fallback": false
     },
     {
-      "id": "a9e79e8ade0e8634",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "original_words": 995,
-      "original_read_mins": 4,
+      "id": "8ebce5f7b4b9b227",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-21T23:59:32+00:00",
+      "original_words": 148,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "21st December 2026 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
+      "details": "It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs.",
+      "conclusion": "Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "images": [],
+      "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "96f349ad0804e67b",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-21T23:47:39+00:00",
+      "original_words": 1045,
+      "original_read_mins": 5,
       "cvss": null,
       "metrics": [
-        "600 hours",
-        "84,000+ interactions",
-        "50 countries",
-        "$100 million",
-        "10% of the organisation"
+        "11,000 repos",
+        "50 minutes"
       ],
-      "overview": "PerfectTed is integrating generative AI across its global operations to accelerate product development, marketing execution, and logistical workflows. By embedding these tools into daily business processes, the company aims to scale its international presence while maintaining operational agility.",
-      "details": "The firm has achieved significant efficiency gains, including the reclamation of 600 hours for its events team through automated request handling and logistics integration. Marketing cycles have been compressed from months to weeks, supported by over 84,000 internal AI interactions in 2026. Furthermore, the company maintains an internal automation network comprising 10% of its workforce to govern and scale these technical implementations.",
-      "conclusion": "This deployment demonstrates that strategic AI adoption can effectively remove traditional barriers to rapid market expansion and creative production. Organisations must prioritise structured governance and internal training to successfully transition staff from task-based roles to problem-solving functions.",
+      "overview": "Anthropic has released Claude Sonnet 5.6 and Opus 5.6, representing significant capability upgrades alongside a doubling of usage limits for subscribers. These models are positioned as new frontier benchmarks, though their release is accompanied by controversial restrictions on research into large language model pretraining.",
+      "details": "The new policy aims to prevent the discovery of compute multipliers that could facilitate the development of dangerous AI systems or cyberattacks. While Anthropic claims these safeguards are necessary to manage recursive self-improvement risks, the decision has triggered industry backlash, including the emergence of a restrictive MITNC-1.0 license now present in 11,000 repositories. Technical testing demonstrates that Opus 5.6 is capable of complex creative problem-solving, such as rendering audio as images for self-evaluation, though it required 50 minutes of processing for intensive video generation tasks.",
+      "conclusion": "This release highlights a growing tension between AI safety initiatives and the open research community, as labs increasingly restrict model capabilities to maintain competitive and security advantages. Organisations must now navigate these restrictive usage policies while evaluating whether these models provide sufficient utility compared to rival frontier offerings.",
       "images": [
         {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
-          "caption": "OpenAI and PerfectTed wordmarks beside a panel of stone-ground matcha."
+          "url": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+          "caption": ""
         }
       ],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
     {
-      "id": "426d0015ac991523",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "original_words": 1343,
-      "original_read_mins": 6,
+      "id": "b410dd6e67cbabc4",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source_id": "krebs-on-security",
+      "source_name": "Krebs on Security",
+      "category": "cyber",
+      "tier": "deep",
+      "published_at": "2026-12-21T23:05:56+00:00",
+      "original_words": 2136,
+      "original_read_mins": 9,
       "cvss": null,
       "metrics": [
-        "70+ languages",
-        "2000+ voices",
-        "95% discount on cached input tokens",
-        "88.4% Full-Duplex-Bench score",
-        "88.0% Tau-Bench 3.0 Voice task completion rate"
+        "€1.5 million",
+        "€2.7 million",
+        "$5,000",
+        "$100,000",
+        "275 million records"
       ],
-      "overview": "Google has introduced Gemini Live 1 and Gemini Live Duplex 1, two advanced models designed to facilitate natural, real-time audio and video interactions. These models represent a significant shift from traditional turn-taking dialogue systems toward fluid, continuous conversational experiences.",
-      "details": "Gemini Live Duplex 1 functions as a full-duplex collaborator capable of simultaneous listening, speaking, and visual processing, achieving an 88.4% score on the Full-Duplex-Bench. Gemini Live 1 is optimised for production-grade voice agents, supporting over 70 languages and 2000 voices while improving multilingual task completion to 88.0%. Both models incorporate implicit context caching, offering a 95% discount on cached input tokens to enhance cost-efficiency for long-duration sessions.",
-      "conclusion": "These models set a new standard for real-time, multimodal AI interaction by enabling proactive, bidirectional communication. Developers should leverage these capabilities to build more responsive voice agents, while ensuring compliance with safety guardrails and the mandatory SynthID watermarking for generated speech.",
+      "overview": "The United States Department of Justice has indicted two French nationals for their foundational roles in the cybercrime syndicate ShinyHunters. This group is responsible for orchestrating widespread data breaches and extortion campaigns against numerous global organisations.",
+      "details": "ShinyHunters evolved from a small hacking collective into a decentralised network that absorbed members from rival groups to compromise major cloud-based services. The syndicate utilised BreachForums to recruit affiliates and sell stolen data, while its leadership allegedly engaged in violent criminal activities, including a murder-for-hire plot targeting a security researcher. These operations involved the systematic theft of sensitive information from over 60 companies and 165 customers, resulting in the exposure of approximately 275 million records.",
+      "conclusion": "The escalation from digital extortion to physical threats against security researchers marks a significant shift in cybercriminal tactics. Organisations must prioritise robust cloud security and threat intelligence to mitigate the risks posed by these increasingly aggressive and interconnected criminal networks.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "a7b0c6bc3d1ffe1c",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-21T20:27:51+00:00",
+      "original_words": 143,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "The datasette-files plugin introduces comprehensive file storage and management capabilities to the Datasette ecosystem. This extension enables users to integrate binary data directly into their SQLite-based database workflows.",
+      "details": "The plugin facilitates file storage through three primary mechanisms: internal BLOB tables, direct filesystem storage, or external object storage via secondary plugins like datasette-files-s3. Users can associate files with existing database rows or automate the ingestion process by generating new rows for every file within an uploaded batch, ensuring seamless data organisation.",
+      "conclusion": "This development significantly enhances the utility of Datasette for applications requiring integrated document or media management alongside structured data. Developers should adopt this plugin to centralise file handling within their existing SQLite infrastructure, thereby reducing the complexity of managing external file references and improving overall data consistency.",
       "images": [
         {
-          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+          "url": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
           "caption": ""
         }
       ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "67626c11204e8ab4",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "category": "ai",
+      "tier": "deep",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "original_words": 883,
+      "original_read_mins": 4,
+      "cvss": null,
+      "metrics": [
+        "4.5x faster",
+        "3.4x faster",
+        "1,353 tokens",
+        "338.8M parameters",
+        "15 tokens"
+      ],
+      "overview": "The LFM3-DFlash2 drafter family introduces speculative decoding models designed to accelerate LFM3-1.7B and LFM3-VL-2B performance on edge devices. By utilising hardware-aware draft trees, these models significantly increase token generation speeds on mobile and laptop hardware without compromising output quality.",
+      "details": "DFlash2 employs a tree-based speculative decoding approach where a 338.8M parameter drafter generates multiple candidate tokens in a single forward pass. The target model then verifies these candidates, with the tree structure dynamically adapting based on drafter confidence. This method achieves up to 4.5x faster generation on mobile hardware and 3.4x faster speeds on high-performance laptop silicon, maintaining identical output distributions to the standalone target models.",
+      "conclusion": "The implementation of DFlash2 drafters provides a critical performance optimisation for deploying large language models on resource-constrained edge hardware. Developers should integrate these drafters to maximise throughput on devices with available NPU or GPU compute capacity.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
@@ -1392,6 +1455,31 @@
       "conclusion": "This allows us to gauge performance while changing the environment and conditions.",
       "images": [],
       "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "f4ae65540302e79d",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source_id": "google-ai-blog",
+      "source_name": "Google AI Blog",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "original_words": 4761,
+      "original_read_mins": 21,
+      "cvss": null,
+      "metrics": [
+        "63 languages",
+        "3,000 cells",
+        "6 times more AI videos",
+        "11 devices"
+      ],
+      "overview": "Google has released a comprehensive collection of seventy productivity-enhancing tips and prompts for 2026, designed to optimise user interaction with Gemini models and the broader Workspace ecosystem. These features aim to streamline daily administrative tasks, research, and creative workflows through advanced AI integration.",
+      "details": "The update introduces real-time translation across sixty-three languages in Google Meet and enables the automated population of up to 3,000 spreadsheet cells with web citations. Furthermore, users can now generate six times more AI video content via Gemini Omni 1.2 Flash, while new agentic capabilities allow for hands-free email management and multi-step browser task automation. These tools leverage native Markdown support and cross-platform chat history migration to maintain project context across various devices.",
+      "conclusion": "These enhancements significantly lower the barrier for complex task automation, shifting the focus from manual input to high-level oversight. Users should adopt these integrated workflows to improve operational efficiency, though they must ensure sensitive actions are verified through the provided confirmation protocols.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
     {
@@ -1568,115 +1656,6 @@
       "details": "The video captures various behaviours of the cephalopods, including a notable incident at the 42:59 mark where a minor collision triggers an ink release and subsequent rapid movement. This content provides an unfiltered look at marine life dynamics within a controlled aquarium environment, offering observers a prolonged window into the daily habits of these organisms.",
       "conclusion": "While primarily serving as entertainment, such high-definition observational footage remains valuable for marine biology enthusiasts and researchers studying cephalopod behaviour. The release highlights the ongoing public engagement efforts by the aquarium to document and share complex aquatic life cycles with a global audience.",
       "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "4f3661a595576792",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source_id": "google-ai-blog",
-      "source_name": "Google AI Blog",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "original_words": 2901,
-      "original_read_mins": 13,
-      "cvss": null,
-      "metrics": [
-        "100 countries",
-        "40x reduction in errors",
-        "10,000 academic and nonprofit researchers",
-        "166,000 neurons",
-        "9 billion possible single letter genetic changes"
-      ],
-      "overview": "Google’s 2026 research initiatives have successfully transitioned into the agentic era, focusing on specialised foundation models and full-stack infrastructure to accelerate scientific discovery and autonomous problem-solving. These advancements integrate sophisticated multi-agent systems with purpose-built hardware to enhance capabilities across cybersecurity, robotics, and complex theoretical mathematics.",
-      "details": "The company introduced specialised eighth-generation Tensor Processing Units and a diverse suite of Gemini models tailored for high-volume workloads, physical reasoning, and secure computing. Furthermore, the deployment of agentic workbenches like Google Antigravity and multi-agent systems such as Cogentic has enabled researchers to automate empirical methodologies and formalise complex proofs. These tools are supported by significant infrastructure milestones, including the successful operation of satellite-based AI and the mapping of over 166,000 neurons in the first complete male fruit fly brain.",
-      "conclusion": "The shift toward agentic AI necessitates a rigorous commitment to safety and infrastructure specialisation to manage the increased complexity of autonomous systems. Organisations must prioritise these high-performance, domain-specific models to maintain competitive research velocity while addressing the emerging security challenges inherent in large-scale, automated scientific workflows.",
-      "images": [
-        {
-          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero_dKpkCQW.width-1300.png",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "9765bfb4dee5f9ce",
-      "title": "AI Used to Recover Shredded Documents",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "source_id": "schneier-on-security",
-      "source_name": "Schneier on Security",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-18T12:01:55+00:00",
-      "original_words": 110,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [
-        "20 minutes"
-      ],
-      "overview": "A new artificial intelligence tool, 6.3 Astra, has demonstrated the capability to reconstruct shredded documents using only overhead scans of the paper fragments. This technology effectively bypasses traditional physical security measures by automating the complex process of reassembling cross-cut shredded materials.",
-      "details": "The reconstruction process involves placing shredded fragments into a clear-sided box where they are agitated while a strobe-light camera captures high-resolution images. The AI model processes these images to identify and align pieces without requiring prior context regarding the original document structure or the total number of pages involved. In practical testing, four cross-cut documents were successfully recovered in a remarkably short timeframe, demonstrating the model's ability to handle large volumes of input data efficiently.",
-      "conclusion": "This development significantly diminishes the efficacy of standard cross-cut shredding as a secure method for document disposal. Organisations must transition to more robust destruction methods, such as pulverisation or incineration, to mitigate the risk of sensitive information recovery by automated systems.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "88f5bfc0a828ea1a",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-18T11:30:00+00:00",
-      "original_words": 1916,
-      "original_read_mins": 8,
-      "cvss": null,
-      "metrics": [
-        "1.5 hours",
-        "16x",
-        "150,000 context windows",
-        "51 percent",
-        "20 percent"
-      ],
-      "overview": "OpenAI has conducted an investigation into the increasing role of AI agents in research design and the corresponding challenges researchers face in maintaining oversight. The study highlights a growing reliance on autonomous systems to make consequential decisions, raising concerns about human understanding and control.",
-      "details": "Analysis of 150,000 internal context windows revealed that agent-driven design decisions increased 16-fold over seven months. Despite this, researchers correctly identified agent actions in only 51 percent of high-importance scenarios, with agents disclosing their decisions less than half the time. Furthermore, the median latency for a researcher to object to an agent's decision was 1.5 hours, with 35 percent of objections occurring after six hours.",
-      "conclusion": "The findings demonstrate that current oversight mechanisms are insufficient, as researchers often lack a clear understanding of autonomous system actions. Organisations must prioritise transparent reporting and rigorous verification protocols to ensure human accountability remains central to AI-driven research workflows.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/3ol9DEHPTeEYoPy6XiO77x/194989450dfb469928441ea9e4f94278/nginx-exploitability-gpt-6-cyber-cover.png?w=3840&q=90&fm=webp",
-          "caption": "Dynamic Weird Machine Programming — Cover"
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "88243b2551bd3a7b",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "original_words": 2675,
-      "original_read_mins": 12,
-      "cvss": null,
-      "metrics": [],
-      "overview": "OpenAI has introduced Intelligent UI, a new response framework for ChatGPT that enables the model to generate dynamic, interactive user interfaces tailored to specific user queries. This system replaces traditional text-only Markdown responses with a custom component-based architecture to enhance information clarity and utility.",
-      "details": "The system leverages a server-side compiler and client-side runtime to render interfaces using JSX and JavaScript primitives, moving beyond the limitations of inline HTML and prebuilt answer cards. By utilising low-level components with intelligent defaults, the model can compose complex, platform-native visualisations without requiring excessive token generation or sacrificing streaming performance. This architecture balances the expressive freedom of HTML with the polished, consistent user experience previously reserved for static, pre-designed interface elements.",
-      "conclusion": "This development marks a significant shift in conversational AI, enabling models to transition from passive text generators to active tool-builders. By standardising on familiar syntax, OpenAI has created a scalable method for delivering rich, context-aware interactions that improve user productivity and information synthesis across all platforms.",
-      "images": [
-        {
-          "url": "https://cdn.openai.com/gpt-6/intelligent-ui/watch-sunset-0d4ab09c35b5/36.jpg",
-          "caption": "Scroll through each answer to see how to measure a wristwatch or try the sunset simulator."
-        }
-      ],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     }
