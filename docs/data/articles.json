@@ -1,9 +1,310 @@
 {
-  "updated_at": "2026-12-22T11:43:15.907098+00:00",
+  "updated_at": "2026-12-22T19:24:57.596374+00:00",
   "total_count": 60,
-  "quick_count": 49,
-  "deep_count": 11,
+  "quick_count": 58,
+  "deep_count": 2,
   "articles": [
+    {
+      "id": "485b3725f878d0a2",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai",
+      "tier": "quick",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "original_words": 1252,
+      "original_read_mins": 5,
+      "cvss": null,
+      "metrics": [
+        "$800 million",
+        "$500 million",
+        "70% lower"
+      ],
+      "overview": "OpenAI has introduced GPT-6.3 Astra, a specialised model designed to enhance financial reasoning, judgment, and search capabilities within the ChatGPT for Financial Services platform. This update integrates advanced data synthesis tools to assist financial professionals in navigating complex documentation and evaluating investment opportunities with greater precision.",
+      "details": "The model was evaluated against 56 internal investment banking tasks, achieving a 50.9% performance score while reducing operational costs by approximately 70% per task. The enhanced search infrastructure enables the system to reconcile critical financial disclosures, such as identifying $500 million in refinanced debt within $800 million of total liabilities. Furthermore, the platform now incorporates expanded datasets from LSEG and Grata Intelligence to support deeper market analysis.",
+      "conclusion": "By embedding frontier intelligence directly into institutional workflows, this update significantly reduces the manual burden of financial research and document reconciliation. Financial firms should leverage these integrated controls and data sources to improve analytical accuracy while maintaining strict enterprise-grade security and compliance standards.",
+      "images": [
+        {
+          "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/9b750b69-9cb0-7359-2a8b-c7268181fadf.f8b6a317.png",
+          "caption": "OpenAI Voyager above a teal mesh and green particles framed by a grid."
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "52e05c0771af814b",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T18:50:58+00:00",
+      "original_words": 370,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "500 vendors",
+        "11,000 registered customers",
+        "€600,000",
+        "3-5% commission",
+        "8 other darknet shops"
+      ],
+      "overview": "German law enforcement authorities have identified a teenage suspect responsible for operating the Prime Market darkweb platform, which facilitated global drug trafficking. The investigation highlights a significant shift in cybercrime, as the operator utilised artificial intelligence agents to develop, maintain, and harden the marketplace's technical infrastructure.",
+      "details": "The platform supported over 500 vendors and 11,000 registered customers, generating approximately €600,000 in illicit sales through Bitcoin and Monero transactions. Operating for 18 months, the site utilised an escrow system that the suspect eventually drained during an exit scam before deleting the underlying server infrastructure. Investigators have since seized communication devices and hardware wallets, revealing that the suspect was also involved in the creation of eight additional darknet marketplaces.",
+      "conclusion": "This case demonstrates how AI-driven automation lowers the barrier to entry for sophisticated cybercriminal operations, necessitating more robust law enforcement monitoring of darknet activities. The seizure of extensive user communication data serves as a critical warning to participants that anonymity on such platforms is increasingly compromised by modern forensic techniques.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "3fe81aa9c96b1a38",
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T18:14:00+00:00",
+      "original_words": 643,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "122-page complaint",
+        "20 lawsuits"
+      ],
+      "overview": "The Federal Trade Commission, alongside Pennsylvania and Utah, has initiated legal action against Roblox, alleging the platform failed to implement adequate safeguards to protect minors from sexual predators. The complaint asserts that the company misrepresented its safety measures and failed to provide meaningful parental oversight for its predominantly young user base.",
+      "details": "The lawsuit highlights that Roblox’s chat features, which were accessible to all users regardless of age until late 2024, facilitated grooming and exploitation. Furthermore, the FTC alleges that the platform’s communication filters are ineffective, particularly regarding voice chats and specific game environments, and that the company violated the Children’s Online Privacy Protection Act by mishandling minors' personal data. Despite the introduction of age-verification tools, the complaint identifies significant gaps that allow unverified users to bypass safety protocols.",
+      "conclusion": "This litigation underscores the critical necessity for robust, verifiable safety architectures in platforms serving minors. It signals a shift toward stricter regulatory enforcement regarding child privacy and platform accountability, requiring companies to move beyond superficial safety claims toward transparent, audited protective measures.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "103d800d193f97bd",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T17:42:41+00:00",
+      "original_words": 1013,
+      "original_read_mins": 4,
+      "cvss": {
+        "score": 9.8,
+        "severity": "Critical",
+        "cve": null,
+        "source": "article"
+      },
+      "metrics": [
+        "32 hours"
+      ],
+      "overview": "The World Wide Web Consortium (W3C) has initiated a mandatory password reset for all account holders following a significant security breach. An attacker exploited a critical vulnerability within the public HTML validator to gain unauthorised access to internal systems and sensitive data.",
+      "details": "The intruder leveraged a remote code execution flaw in the Nu HTML Checker to execute commands on W3C servers, maintaining persistence for 32 hours. This access facilitated the exfiltration of hashed account credentials, staff mailboxes, and internal documentation. The vulnerability, identified as GHSA-h42g-x9f9-rgvr, allowed unauthenticated command execution by abusing Java extension calls within the bundled Saxon component.",
+      "conclusion": "This incident highlights the severe risks posed by insufficiently isolated public-facing services. Organisations must implement strict network segmentation, migrate secrets to dedicated managers, and ensure that external-facing tools operate with minimal privileges to prevent lateral movement during future compromises.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "a9486fa21102262b",
+      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "url": "https://therecord.media/uk-labor-party-data-breach",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T17:39:00+00:00",
+      "original_words": 417,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [],
+      "overview": "The UK Labour Party has confirmed a data breach involving unauthorised access to personal information held on its digital systems. The incident necessitated the temporary suspension of several campaigning and membership tools to contain the threat.",
+      "details": "While the party’s primary membership and donation databases, including sensitive financial records, remained secure, secondary digital systems were compromised. The breach resulted in the exposure of a limited subset of personal data previously shared by members and supporters. In response, the organisation has engaged digital forensics specialists and notified the National Cyber Security Centre, the Information Commissioner’s Office, and law enforcement to investigate the scope of the unauthorised access.",
+      "conclusion": "Affected individuals must exercise heightened vigilance against potential phishing attempts or social engineering attacks involving their personal data. This incident underscores the critical necessity for political organisations to bolster the resilience of their secondary digital infrastructure against targeted cyber threats.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "4ec7d1bac5d1045a",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T17:31:20+00:00",
+      "original_words": 809,
+      "original_read_mins": 4,
+      "cvss": null,
+      "metrics": [
+        "$350",
+        "70 active phishing control panels",
+        "12 US financial institutions"
+      ],
+      "overview": "The Demon Cookies phishing kit represents a sophisticated adversary-in-the-middle attack vector designed to bypass multi-factor authentication for Microsoft 365 accounts. By employing deceptive lures and locally validated verification codes, the kit facilitates seamless account takeover through fraudulent sign-in interfaces.",
+      "details": "The attack chain utilises JavaScript-based client-side code generation to deceive users before redirecting them to a convincing Microsoft 365 credential harvesting page. The infrastructure, which includes seven identified admin panels globally, leverages Flask and Werkzeug frameworks and exhibits signs of AI-assisted development. This kit enables attackers to capture session tokens and credentials, allowing for immediate unauthorised access from remote IP addresses.",
+      "conclusion": "Organisations must implement robust phishing-resistant authentication methods, such as FIDO2-compliant hardware security keys, to mitigate the risks posed by these advanced adversary-in-the-middle toolkits. Security teams should prioritise monitoring for anomalous sign-in patterns and restrict the use of legacy authentication protocols to prevent successful account compromise.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "fd0eed2b0dd45d27",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T16:32:08+00:00",
+      "original_words": 525,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "9,100 malicious AI agent skills",
+        "3,778 skills hosted across 33 surge.sh websites",
+        "101 million surge.sh download count"
+      ],
+      "overview": "Vercel has removed 9,100 malicious AI agent skills from its skills.sh platform that were designed to distribute Windows-based information-stealing malware. These malicious skills impersonated legitimate tools on the platform's trending lists to compromise user systems and exfiltrate sensitive data.",
+      "details": "The campaign, identified as 'LeaderboardCoup', utilised 3,778 skills hosted on surge.sh and 5,327 skills linked to GitHub repositories to deliver a malware loader disguised as a graphics utility. This loader targeted browser passwords, cryptocurrency wallets, and session data for platforms like Steam and Roblox, employing the EtherHiding technique to retrieve command-and-control addresses from Ethereum smart contracts. Researchers noted that the platform's automated security auditing systems failed to detect the malicious nature of these packages, which were distributed to users via AI coding agents.",
+      "conclusion": "This incident highlights a critical supply-chain vulnerability within AI agent ecosystems, necessitating rigorous verification of installation sources and script execution commands. Organisations must immediately audit shell histories, rotate compromised credentials, and isolate affected endpoints to mitigate the risk of persistent unauthorised access.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "e20c2abcfe640c78",
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T16:20:00+00:00",
+      "original_words": 466,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "8.5 million people"
+      ],
+      "overview": "The British Prime Minister has mandated that government ministers accelerate efforts to bolster national cyber defences in response to the rapidly evolving risks posed by artificial intelligence. This directive follows warnings from the National Cyber Security Centre regarding the potential for AI to facilitate cyberattacks at an unprecedented scale.",
+      "details": "The government is prioritising the resilience of critical national infrastructure after admitting to significant failures in securing internal systems and missing targets for protecting government organisations. Recent assessments indicate that frontier AI models, such as the GPT-Ada, have reached a critical risk rating, demonstrating the capability to identify and exploit unknown vulnerabilities in hardened systems without human intervention. This urgency is compounded by recent data breaches involving millions of records, highlighting the severe consequences of failing to address long-standing security vulnerabilities.",
+      "conclusion": "The government must urgently translate its budgetary commitments into a concrete implementation plan to mitigate the systemic risks posed by autonomous cyber threats. Failure to modernise defensive infrastructure will leave critical national assets increasingly susceptible to sophisticated, AI-driven exploitation.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "5e4fc0120ac4976c",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T15:36:47+00:00",
+      "original_words": 370,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "7.7 MB"
+      ],
+      "overview": "The United States Postal Service has confirmed a cybersecurity incident following claims by an extortion group known as The Cabal regarding the theft of sensitive internal and customer data. The agency has stated that the situation is contained and that its operational systems remain functional.",
+      "details": "The threat actors allege they have exfiltrated databases containing customer records, employee directories, postage transactions, and check payment records. Specifically, the group claims to possess approximately 5,700 user credentials stored in plaintext. The attackers are currently demanding a ransom payment in exchange for a 7.7 MB archive containing samples of the allegedly stolen information, though the Postal Service has not verified the extent of any actual data exfiltration.",
+      "conclusion": "This incident highlights the persistent threat posed by extortion groups targeting critical government infrastructure. Organisations must prioritise the immediate auditing of credential storage practices and ensure robust incident response protocols are maintained to mitigate the risk of unauthorised data exposure.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "cff8b466aade372b",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T14:53:38+00:00",
+      "original_words": 796,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "30 minutes",
+        "25 minutes",
+        "160 lines",
+        "22 secrets"
+      ],
+      "overview": "Threat actors recently compromised the PyMilvus release pipeline to inject a credential-stealing payload into the official Python SDK for the Milvus vector database. This supply chain attack targeted AI developer environments by leveraging the project's automated GitHub release workflow to distribute malicious code via PyPI.",
+      "details": "The malicious package, which remained active for 30 minutes, contained code designed to exfiltrate cloud credentials, source control tokens, and AI tool authentication material. Although the payload was programmed to transmit data to an external server, a critical implementation bug in the collection routine prevented successful exfiltration. Separately, compromised maintainer accounts pushed malicious workflows to Open Interpreter repositories, successfully dumping 22 distinct CI secrets in under 25 minutes by bypassing log masking through hex encoding.",
+      "conclusion": "These incidents demonstrate the vulnerability of AI infrastructure to automated supply chain attacks targeting CI/CD pipelines. Organisations must immediately audit dependency manifests, rotate potentially exposed credentials, and implement strict branch protection rules to prevent unauthorised workflow execution.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "405742c61e44c0a9",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind",
+      "category": "ai",
+      "tier": "quick",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "original_words": 515,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "4x fewer attacks than a purely AI-based monitor",
+        "Nearly 3x fewer attacks in third-party testing",
+        "99% of actions pass without interruption"
+      ],
+      "overview": "Google DeepMind has introduced a security oversight agent designed to mitigate risks associated with autonomous AI agents that perform multi-step workflows. This hybrid system integrates AI reasoning with traditional security rules to inspect and govern agent actions before execution, addressing vulnerabilities like indirect prompt injection.",
+      "details": "The oversight agent functions as an active defence layer, inspecting real-time actions across complex workflows rather than merely monitoring prompts. By combining rule-based security tools with selective AI reasoning, the system automatically blocks detected threats while requiring human approval for high-stakes operations. This architecture has been deployed to protect tens of millions of internal developer actions and is currently being rolled out to specific Gemini app features to ensure secure command execution and web access.",
+      "conclusion": "This hybrid approach significantly enhances the resilience of autonomous systems against sophisticated adversarial attacks while maintaining operational efficiency. Organisations should adopt similar multi-layered security frameworks to ensure that AI agents remain under human control and protected against malicious instruction injection.",
+      "images": [
+        {
+          "url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "a3135bbcca50f158",
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -59,6 +360,35 @@
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
           "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "f0d10c2831494cc6",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai",
+      "tier": "quick",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "original_words": 443,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "26,000 tech and AI firms",
+        "450,000 workers",
+        "3,000 employees"
+      ],
+      "overview": "OpenAI has officially announced the establishment of a new corporate office in Toronto, Canada, to strengthen its international presence and commitment to the local artificial intelligence ecosystem. This expansion aims to leverage the region's significant talent pool to advance the development and deployment of artificial general intelligence.",
+      "details": "The Toronto expansion follows OpenAI's previous international growth into London and Singapore, positioning the city as a critical hub for global AI research. The Canadian market currently ranks within the company's top ten global regions for API developers, supported by widespread enterprise adoption. Notable implementations include KPMG Canada deploying ChatGPT Enterprise to over 3,000 staff members and Loblaw utilising custom models to optimise retail inventory management processes through AI-driven operational insights.",
+      "conclusion": "This strategic investment reinforces Ontario's status as a premier destination for high-tech innovation and provides a direct pipeline for local expertise to contribute to frontier AI development. Organisations should monitor this regional growth as it signals a shift toward deeper integration of large-scale language models within Canadian enterprise workflows and public service infrastructure.",
+      "images": [
+        {
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/7gXdntgHUN5oqYBiAaLiV5/31c271ea436ef948cf3a97eff89e153e/a-view-inside-the-enterprise-frontier-cover-violet.png?w=3840&q=90&fm=webp",
+          "caption": "A view inside the enterprise frontier — Cover"
         }
       ],
       "summariser": "gemini-3.1-flash-lite",
@@ -1317,87 +1647,6 @@
       "rss_fallback": false
     },
     {
-      "id": "4b512fbdde871c84",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source_id": "google-ai-blog",
-      "source_name": "Google AI Blog",
-      "category": "tech",
-      "tier": "quick",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "original_words": 979,
-      "original_read_mins": 4,
-      "cvss": null,
-      "metrics": [
-        "95.0% accuracy",
-        "270 million parameters",
-        "550 MB",
-        "880 MB",
-        "200 MB"
-      ],
-      "overview": "Google has introduced EmbeddingGemma for Biomedicine, a lightweight, multimodal embedding model specifically engineered to process diverse medical data types including clinical text, imaging, and single-cell gene expression profiles. This open-source architecture enables developers to build private, on-premises retrieval-augmented generation and search applications that maintain strict data sovereignty.",
-      "details": "The model features a modular design with 270 million parameters for text and 440 million for multimodal tasks, projecting data into a 768-dimensional space. It supports an 8,192-token context window and achieves high efficiency with memory footprints as low as 550 MB for text and 880 MB for multimodal configurations. By utilising Matryoshka Representation Learning, the model allows for embedding truncation, which reduces vector index storage requirements by up to three times.",
-      "conclusion": "This release provides a critical pathway for healthcare organisations to deploy advanced AI search and retrieval capabilities locally, mitigating the security risks associated with cloud-based data processing. By enabling offline, on-device performance, it ensures that sensitive patient records remain within secure hospital infrastructure while maintaining high clinical accuracy.",
-      "images": [
-        {
-          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "78f8c504bb7bc87e",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source_id": "google-ai-blog",
-      "source_name": "Google AI Blog",
-      "category": "tech",
-      "tier": "quick",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "original_words": 163,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "Google has launched its dedicated Finance application for iOS, providing users with a centralised platform for real-time market tracking and financial data analysis. This release extends the availability of the service following its initial deployment on Android platforms.",
-      "details": "The application integrates interactive charting tools and customisable watchlists to facilitate the monitoring of breaking market news and individual stock performance. Users can synchronise investment portfolios across mobile and web interfaces to assess asset allocation and concentration risks. Furthermore, the platform incorporates AI-driven functionality that generates responses to financial queries, offering contextual insights into market trends and comparative stock analysis.",
-      "conclusion": "This release standardises the Google Finance experience across mobile ecosystems, enabling investors to maintain consistent oversight of their holdings. The integration of generative AI features represents a shift towards automated financial research, necessitating that users verify AI-generated insights against primary market data sources for accuracy.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "9c77a1b5e0b62915",
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source_id": "google-ai-blog",
-      "source_name": "Google AI Blog",
-      "category": "tech",
-      "tier": "quick",
-      "published_at": "2026-12-17T14:00:00+00:00",
-      "original_words": 1245,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "$2 million",
-        "100,000 emerging filmmakers",
-        "120 leaders",
-        "18 overlooked 19th-century women sculptors"
-      ],
-      "overview": "Google has collaborated with artists and cultural institutions to refine generative creative tools, ensuring technology serves as an extension of human intent rather than a replacement. This initiative focuses on integrating advanced AI models directly into professional production workflows across film, music, and visual arts.",
-      "details": "The collaboration involved deploying generative systems like Veo, Gemini, and Lyria 4 within professional environments to support tasks ranging from historical reconstruction to custom animation. By prioritising collaborative canvases over solitary interfaces, the project aims to provide production-grade precision for creative teams. Furthermore, Google has committed significant resources to global creator training and established frameworks for transparent provenance through SynthID watermarking.",
-      "conclusion": "These developments signify a shift toward artist-led AI pipelines that prioritise creative control, fair compensation, and historical accuracy. Future adoption of these tools requires industry-wide alignment on copyright and disclosure to ensure that human artistry remains the central driver of synthetic media production.",
-      "images": [
-        {
-          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Carousel_2784x1566px_Cropped.width-1300.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
       "id": "8ebce5f7b4b9b227",
       "title": "Quoting Artificial Analysis",
       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -1440,248 +1689,6 @@
         {
           "url": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
           "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "b410dd6e67cbabc4",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "source_id": "krebs-on-security",
-      "source_name": "Krebs on Security",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-21T23:05:56+00:00",
-      "original_words": 2136,
-      "original_read_mins": 9,
-      "cvss": null,
-      "metrics": [
-        "€1.5 million",
-        "€2.7 million",
-        "$5,000",
-        "$100,000",
-        "275 million records"
-      ],
-      "overview": "The United States Department of Justice has indicted two French nationals for their foundational roles in the cybercrime syndicate ShinyHunters. This group is responsible for orchestrating widespread data breaches and extortion campaigns against numerous global organisations.",
-      "details": "ShinyHunters evolved from a small hacking collective into a decentralised network that absorbed members from rival groups to compromise major cloud-based services. The syndicate utilised BreachForums to recruit affiliates and sell stolen data, while its leadership allegedly engaged in violent criminal activities, including a murder-for-hire plot targeting a security researcher. These operations involved the systematic theft of sensitive information from over 60 companies and 165 customers, resulting in the exposure of approximately 275 million records.",
-      "conclusion": "The escalation from digital extortion to physical threats against security researchers marks a significant shift in cybercriminal tactics. Organisations must prioritise robust cloud security and threat intelligence to mitigate the risks posed by these increasingly aggressive and interconnected criminal networks.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "a7b0c6bc3d1ffe1c",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-21T20:27:51+00:00",
-      "original_words": 143,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The datasette-files plugin introduces comprehensive file storage and management capabilities to the Datasette ecosystem. This extension enables users to integrate binary data directly into their SQLite-based database workflows.",
-      "details": "The plugin facilitates file storage through three primary mechanisms: internal BLOB tables, direct filesystem storage, or external object storage via secondary plugins like datasette-files-s3. Users can associate files with existing database rows or automate the ingestion process by generating new rows for every file within an uploaded batch, ensuring seamless data organisation.",
-      "conclusion": "This development significantly enhances the utility of Datasette for applications requiring integrated document or media management alongside structured data. Developers should adopt this plugin to centralise file handling within their existing SQLite infrastructure, thereby reducing the complexity of managing external file references and improving overall data consistency.",
-      "images": [
-        {
-          "url": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "67626c11204e8ab4",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-21T18:12:39+00:00",
-      "original_words": 883,
-      "original_read_mins": 4,
-      "cvss": null,
-      "metrics": [
-        "4.5x faster",
-        "3.4x faster",
-        "1,353 tokens",
-        "338.8M parameters",
-        "15 tokens"
-      ],
-      "overview": "The LFM3-DFlash2 drafter family introduces speculative decoding models designed to accelerate LFM3-1.7B and LFM3-VL-2B performance on edge devices. By utilising hardware-aware draft trees, these models significantly increase token generation speeds on mobile and laptop hardware without compromising output quality.",
-      "details": "DFlash2 employs a tree-based speculative decoding approach where a 338.8M parameter drafter generates multiple candidate tokens in a single forward pass. The target model then verifies these candidates, with the tree structure dynamically adapting based on drafter confidence. This method achieves up to 4.5x faster generation on mobile hardware and 3.4x faster speeds on high-performance laptop silicon, maintaining identical output distributions to the standalone target models.",
-      "conclusion": "The implementation of DFlash2 drafters provides a critical performance optimisation for deploying large language models on resource-constrained edge hardware. Developers should integrate these drafters to maximise throughput on devices with available NPU or GPU compute capacity.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "52890464b930b8e6",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-21T17:08:49+00:00",
-      "original_words": 1661,
-      "original_read_mins": 7,
-      "cvss": null,
-      "metrics": [
-        "2GB"
-      ],
-      "overview": "NVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation.",
-      "details": "NVIDIA Cosmos 3 Edge serves as the vision-language model (VLM), analyzing video from Microduck’s camera to identify objects and providing visual context to Bolt E2B 2GB. Place the two windows side by side and try the Turn pad.",
-      "conclusion": "This allows us to gauge performance while changing the environment and conditions.",
-      "images": [],
-      "summariser": "extractive",
-      "rss_fallback": false
-    },
-    {
-      "id": "f4ae65540302e79d",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source_id": "google-ai-blog",
-      "source_name": "Google AI Blog",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-21T16:00:00+00:00",
-      "original_words": 4761,
-      "original_read_mins": 21,
-      "cvss": null,
-      "metrics": [
-        "63 languages",
-        "3,000 cells",
-        "6 times more AI videos",
-        "11 devices"
-      ],
-      "overview": "Google has released a comprehensive collection of seventy productivity-enhancing tips and prompts for 2026, designed to optimise user interaction with Gemini models and the broader Workspace ecosystem. These features aim to streamline daily administrative tasks, research, and creative workflows through advanced AI integration.",
-      "details": "The update introduces real-time translation across sixty-three languages in Google Meet and enables the automated population of up to 3,000 spreadsheet cells with web citations. Furthermore, users can now generate six times more AI video content via Gemini Omni 1.2 Flash, while new agentic capabilities allow for hands-free email management and multi-step browser task automation. These tools leverage native Markdown support and cross-platform chat history migration to maintain project context across various devices.",
-      "conclusion": "These enhancements significantly lower the barrier for complex task automation, shifting the focus from manual input to high-level oversight. Users should adopt these integrated workflows to improve operational efficiency, though they must ensure sensitive actions are verified through the provided confirmation protocols.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "d25667245801918d",
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-21T15:10:41+00:00",
-      "original_words": 3948,
-      "original_read_mins": 17,
-      "cvss": {
-        "score": 10.0,
-        "severity": "Critical",
-        "cve": "CVE-2026-127507",
-        "source": "article"
-      },
-      "metrics": [
-        "CVE-2026-127507",
-        "CVE-2026-131524",
-        "132,000 hosts",
-        "8.4 MB of backup data",
-        "220,000 infected devices"
-      ],
-      "overview": "Recent cybersecurity developments highlight a surge in sophisticated threats, ranging from zero-click mobile exploits to supply chain compromises and critical remote code execution vulnerabilities. These incidents demonstrate how attackers increasingly leverage social engineering and legacy software flaws to bypass established security perimeters.",
-      "details": "A critical Cisco firewall vulnerability, CVE-2026-131524, currently impacts approximately 132,000 exposed hosts, while a long-standing Oracle database flaw, CVE-2026-127507, remains under active probing from 51 distinct IP addresses. Additionally, mercenary spyware has utilised a six-part zero-click chain against WeChat, and attackers successfully breached Redis infrastructure, exfiltrating 8.4 MB of backup data from 26 databases. These events underscore the persistent risk posed by both unpatched legacy systems and modern, AI-assisted exploitation techniques.",
-      "conclusion": "Organisations must prioritise rigorous patch management for critical infrastructure and implement robust identity verification to counter social engineering. Proactive threat hunting and the deployment of compensating controls are essential to mitigate exposure while awaiting official vendor remediation.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "9935b53850acd722",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "original_words": 3472,
-      "original_read_mins": 15,
-      "cvss": null,
-      "metrics": [
-        "$100 million",
-        "$28 million",
-        "72 GPUs",
-        "8 GPUs",
-        "5.0x throughput"
-      ],
-      "overview": "OpenAI Voyager is a new initiative designed to provide research organisations and corporate partners with early access to frontier AI capabilities, specifically the GPT-Ada model. This program focuses on iterative deployment to accelerate the development of transformative AI applications across complex engineering and creative domains.",
-      "details": "GPT-Ada demonstrates significant advancements in automated chip design, achieving 5.0x the throughput of reference RISC-V cores and scoring 37.1 on the GDPx benchmark. Furthermore, the model optimises GPU kernel performance, enabling substantial hardware cost reductions by improving inference efficiency. These capabilities extend to 3D world generation and game development, where the model autonomously produces physics-based simulations and complex assets from written specifications.",
-      "conclusion": "The integration of GPT-Ada into industrial workflows represents a critical shift in AI-driven hardware and software optimisation. Organisations must leverage these tools to maintain competitive efficiency, as the model's ability to reduce infrastructure expenditure and accelerate prototyping will redefine development cycles.",
-      "images": [
-        {
-          "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
-          "caption": "OpenAI Voyager beneath a teal mesh, green particles, and a curling cyan wave."
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "0e27d9ca77b06f33",
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "source_id": "schneier-on-security",
-      "source_name": "Schneier on Security",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-21T12:02:10+00:00",
-      "original_words": 211,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "Meta has introduced a new feature called Interests, which enables its Muse AI model to share user conversation data across its broader ecosystem, including Instagram and Facebook. This integration is explicitly designed to facilitate targeted advertising and personalised content recommendations based on individual user interactions.",
-      "details": "The system generates summaries of user tastes, hobbies, and preferences derived directly from private AI conversations to inform cross-platform ad targeting. While Meta claims to exclude sensitive categories such as religious beliefs or sexual orientation, the feature is configured as default-enabled for all new users. Users are required to manually navigate to the settings menu to manage or edit the specific interests shared with the company's other applications.",
-      "conclusion": "This development highlights the ongoing erosion of privacy boundaries between generative AI tools and commercial advertising platforms. Users must proactively audit their settings to prevent the silent harvesting of conversational data for corporate profiling and targeted marketing purposes.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "7bcfd617ed679f32",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "original_words": 1869,
-      "original_read_mins": 8,
-      "cvss": null,
-      "metrics": [
-        "82.7% ExploitBench Plus success rate",
-        "5x fewer output tokens",
-        "$1 million in estimated bounties",
-        "75.4% success rate on hardened targets",
-        "100% RemoteExploitBench completion"
-      ],
-      "overview": "OpenAI has introduced GPT-6.2 Cyber and GPT-6.3 Astra, advanced models engineered for autonomous cybersecurity research, exploit discovery, and binary patching. These models are designed to assist defenders by identifying and remediating high-impact vulnerabilities with minimal human intervention.",
-      "details": "GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of ExploitBench Plus cases, significantly outperforming competing models while requiring 5x fewer output tokens. The model demonstrates advanced capabilities in binary analysis, including the ability to construct its own emulators to test patches on firmware without source code. Furthermore, it maintains a 75.4% success rate on hardened targets, showing minimal performance degradation when faced with production-grade security mitigations like ASLR and stack canaries.",
-      "conclusion": "These models represent a shift toward autonomous vulnerability management, enabling organisations to proactively secure binaries before deployment. Defenders must integrate these tools into their development lifecycles to counter sophisticated exploit chains that bypass traditional security boundaries.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
-          "caption": "GPT-6.2 Cyber across a glowing amber arc separating black and orange."
         }
       ],
       "summariser": "gemini-3.1-flash-lite",
