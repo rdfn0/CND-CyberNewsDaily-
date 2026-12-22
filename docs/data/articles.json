@@ -1,9 +1,69 @@
 {
-  "updated_at": "2026-12-22T02:11:42.325838+00:00",
+  "updated_at": "2026-12-22T11:43:15.907098+00:00",
   "total_count": 60,
-  "quick_count": 46,
-  "deep_count": 14,
+  "quick_count": 49,
+  "deep_count": 11,
   "articles": [
+    {
+      "id": "a3135bbcca50f158",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T11:11:31+00:00",
+      "original_words": 662,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "Storm-3429"
+      ],
+      "overview": "Ivanti has suspended all IT Service Management (ITSM) cloud environments following a sophisticated, AI-driven cyberattack that compromised multiple regional data centres. The incident involved the abuse of legitimate ITSM functionality to facilitate unauthorised access and persistence within customer environments.",
+      "details": "Threat actors utilised the ARTEX penetration testing framework to automate malicious activities, including the exploitation of stolen client secrets to compromise Microsoft Entra ID tenants. This campaign, attributed to the group Storm-3429, enabled attackers to conduct reconnaissance, search mailboxes, and establish persistent access via Microsoft Graph. While the breach appears limited to a small number of customers, the use of agentic offensive frameworks highlights a significant escalation in the automation of cyberattacks against enterprise infrastructure.",
+      "conclusion": "Organisations must immediately disable Anonymous User functionality and monitor for unauthorised service principal activity to mitigate further exposure. This incident underscores the critical risk posed by AI-enabled automation in bypassing traditional security controls, necessitating a shift towards more robust identity-centric defensive strategies.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "5afb29413c9a6b4e",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-22T08:51:20+00:00",
+      "original_words": 726,
+      "original_read_mins": 3,
+      "cvss": {
+        "score": 9.8,
+        "severity": "Critical",
+        "cve": "CVE-2026-53921",
+        "source": "nvd"
+      },
+      "metrics": [
+        "16 MiB",
+        "CVE-2026-53921"
+      ],
+      "overview": "OpenWrt has released a critical security update to address a long-standing vulnerability within the uhttpd web server component. This flaw permits unauthenticated remote attackers to execute arbitrary commands with root privileges on affected router hardware.",
+      "details": "The vulnerability stems from improper memory handling within the uhttpd-mod-ubus module, where specifically crafted requests trigger a buffer overflow by exceeding a 16 MiB response limit. Because the affected code has been present since 2013, the vulnerability impacts a vast range of historical and current OpenWrt releases. Attackers can exploit this by sending malicious requests to the /ubus endpoint, which bypasses authentication mechanisms entirely to achieve full system compromise.",
+      "conclusion": "Given the severity of potential root-level exploitation, administrators must prioritise upgrading to the latest firmware immediately. Where immediate patching is unfeasible, network access to the web interface should be strictly restricted or disabled in favour of secure SSH management.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "736612ecf12ed00d",
       "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
@@ -314,6 +374,33 @@
         {
           "url": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
           "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "8d12fe1fc95325c9",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai",
+      "tier": "quick",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "original_words": 367,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "40% fewer steps"
+      ],
+      "overview": "Hebbia has integrated the GPT-6.3 Astra model into its AI agent platform to streamline complex financial analysis for mergers and acquisitions. This integration enables professional users to derive verifiable answers from extensive document sets with significantly improved operational efficiency.",
+      "details": "Internal testing demonstrates that the new model architecture reduces the number of steps required to complete complex financial analyses from nine to five. By leveraging the model's enhanced capability to apply definitions across disparate documents, such as loan agreements and quarterly compliance reports, the system can accurately recalculate leverage ratios under amended terms. This allows the platform to process larger volumes of source material while maintaining high-fidelity citations and analytical precision for investment banking workflows.",
+      "conclusion": "The adoption of this model represents a significant advancement in automated financial due diligence, reducing the manual burden of cross-referencing complex contractual obligations. Organisations should prioritise such agentic workflows to accelerate decision-making cycles and improve the accuracy of covenant monitoring in high-stakes financial environments.",
+      "images": [
+        {
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+          "caption": "OpenAI and Hebbia logos flank a navy rectangle with a narrowing cream gap."
         }
       ],
       "summariser": "gemini-3.1-flash-lite",
@@ -1570,92 +1657,33 @@
       "rss_fallback": false
     },
     {
-      "id": "13aad096794888b0",
-      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
+      "id": "7bcfd617ed679f32",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai",
       "tier": "deep",
-      "published_at": "2026-12-20T22:50:17+00:00",
-      "original_words": 179,
-      "original_read_mins": 1,
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "original_words": 1869,
+      "original_read_mins": 8,
       "cvss": null,
-      "metrics": [],
-      "overview": "The newly released datasette-lite npm package transforms the Datasette Lite platform into a reusable Web Component, enabling seamless integration of browser-based SQLite database exploration into any web application. This development simplifies the previously complex process of self-hosting Datasette Lite by providing a standardised, modular interface for developers.",
-      "details": "The component leverages Pyodide and WebAssembly to execute the Datasette engine entirely within the client-side browser environment, eliminating the need for server-side infrastructure. A dedicated configuration tool generates the necessary HTML snippets, allowing users to load the component directly from a Content Delivery Network such as UNPKG. This architecture ensures that data remains local to the user's browser session, facilitating high-performance, private data analysis without backend overheads.",
-      "conclusion": "This release significantly lowers the barrier to entry for embedding interactive data exploration tools into static websites and web applications. By abstracting the underlying complexity of WebAssembly execution, it enables developers to deploy robust, serverless database interfaces with minimal configuration, enhancing the portability and accessibility of structured data on the web.",
+      "metrics": [
+        "82.7% ExploitBench Plus success rate",
+        "5x fewer output tokens",
+        "$1 million in estimated bounties",
+        "75.4% success rate on hardened targets",
+        "100% RemoteExploitBench completion"
+      ],
+      "overview": "OpenAI has introduced GPT-6.2 Cyber and GPT-6.3 Astra, advanced models engineered for autonomous cybersecurity research, exploit discovery, and binary patching. These models are designed to assist defenders by identifying and remediating high-impact vulnerabilities with minimal human intervention.",
+      "details": "GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of ExploitBench Plus cases, significantly outperforming competing models while requiring 5x fewer output tokens. The model demonstrates advanced capabilities in binary analysis, including the ability to construct its own emulators to test patches on firmware without source code. Furthermore, it maintains a 75.4% success rate on hardened targets, showing minimal performance degradation when faced with production-grade security mitigations like ASLR and stack canaries.",
+      "conclusion": "These models represent a shift toward autonomous vulnerability management, enabling organisations to proactively secure binaries before deployment. Defenders must integrate these tools into their development lifecycles to counter sophisticated exploit chains that bypass traditional security boundaries.",
       "images": [
         {
-          "url": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
-          "caption": ""
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+          "caption": "GPT-6.2 Cyber across a glowing amber arc separating black and orange."
         }
       ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "5602dab254674f2c",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-19T23:56:01+00:00",
-      "original_words": 127,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "19th December 2026 - Link Blog How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19).",
-      "details": "See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Recent articles - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
-      "conclusion": "A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code.",
-      "images": [
-        {
-          "url": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "extractive",
-      "rss_fallback": false
-    },
-    {
-      "id": "8033923ccfbafa08",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-19T21:53:24+00:00",
-      "original_words": 162,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "19th December 2026 There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text.",
-      "details": "Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.",
-      "conclusion": "It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski, Notes From Atop the AI Summit Recent articles - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
-      "images": [],
-      "summariser": "extractive",
-      "rss_fallback": false
-    },
-    {
-      "id": "e698f58969368666",
-      "title": "Friday Squid Blogging: Two Hours of Squid",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "source_id": "schneier-on-security",
-      "source_name": "Schneier on Security",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-18T22:03:46+00:00",
-      "original_words": 60,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The Monterey Bay Aquarium has released a two-hour continuous video recording featuring the activities within their squid tank. This footage serves as a curated visual resource for ambient background viewing.",
-      "details": "The video captures various behaviours of the cephalopods, including a notable incident at the 42:59 mark where a minor collision triggers an ink release and subsequent rapid movement. This content provides an unfiltered look at marine life dynamics within a controlled aquarium environment, offering observers a prolonged window into the daily habits of these organisms.",
-      "conclusion": "While primarily serving as entertainment, such high-definition observational footage remains valuable for marine biology enthusiasts and researchers studying cephalopod behaviour. The release highlights the ongoing public engagement efforts by the aquarium to document and share complex aquatic life cycles with a global audience.",
-      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     }
