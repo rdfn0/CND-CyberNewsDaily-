@@ -1,9 +1,68 @@
 {
-  "updated_at": "2026-12-23T00:32:14.794004+00:00",
-  "total_count": 60,
-  "quick_count": 54,
+  "updated_at": "2026-12-23T11:34:13.562050+00:00",
+  "total_count": 55,
+  "quick_count": 49,
   "deep_count": 6,
   "articles": [
+    {
+      "id": "4270f7b19581c110",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T10:40:05+00:00",
+      "original_words": 515,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$1.19 trillion",
+        "18 million customers",
+        "8,400 advisors"
+      ],
+      "overview": "Voya Financial has disclosed a significant cybersecurity breach involving unauthorised access to two of its online portals. The incident resulted in the exfiltration of sensitive personal data belonging to a substantial number of the firm's financial advisors.",
+      "details": "The attackers successfully accessed internal systems, leading to the theft of names and Social Security numbers for more than 8,400 financial advisors. While the firm manages $1.19 trillion in assets and serves 18 million customers, Voya confirmed that the breach was contained without impacting customer funds or disrupting core operational services. The company is currently conducting a forensic investigation and has initiated mandatory notifications to affected individuals and relevant state regulatory authorities.",
+      "conclusion": "This breach highlights the persistent targeting of financial services infrastructure, necessitating rigorous access controls and continuous monitoring of portal security. Organisations must prioritise the protection of advisor credentials to prevent downstream identity theft and mitigate the risk of further unauthorised data exposure.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "06bbdc7dd2993926",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T10:00:46+00:00",
+      "original_words": 1056,
+      "original_read_mins": 5,
+      "cvss": null,
+      "metrics": [
+        "11 customers",
+        "21 minutes",
+        "15 hours",
+        "17 hours"
+      ],
+      "overview": "ScyllaDB experienced a security breach where an attacker gained unauthorised access to its cloud database service via a server-side request forgery vulnerability in an internal Jenkins tool. The intruder successfully re-entered the environment using stolen credentials that remained active despite being deleted from the build server.",
+      "details": "The attacker exploited an internet-facing tool to extract Jenkins administrator tokens, subsequently decrypting bulk credentials to access customer database clusters. Although ScyllaDB initiated containment procedures, including rotating secrets and blocking malicious IP addresses, the attacker leveraged persistent session tokens to maintain access for over 15 hours. The breach impacted 11 customers, resulting in unauthorised data exposure, though no evidence suggests data modification or deletion occurred during the incident.",
+      "conclusion": "This incident highlights the critical danger of failing to revoke session tokens alongside credential deletion, as stolen credentials remain valid until the issuing service explicitly invalidates them. Organisations must implement robust identity lifecycle management and ensure that internal tools are strictly isolated from public networks to prevent similar lateral movement and persistent unauthorised access.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "485b3725f878d0a2",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -1294,238 +1353,6 @@
       "images": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "f820ea709164325d",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T11:25:19+00:00",
-      "original_words": 1293,
-      "original_read_mins": 6,
-      "cvss": null,
-      "metrics": [
-        "98% confidence classification",
-        "OWASP LLM Top 10 rank 1 prompt injection",
-        "OWASP LLM Top 10 rank 3 excessive agency"
-      ],
-      "overview": "Organisations currently lack robust methods to verify the effectiveness of AI guardrails, often relying on static configurations that fail to account for evolving adversarial tactics. Implementing continuous security control validation is essential to ensure that AI applications remain resilient against sophisticated prompt injection and exploitation attempts.",
-      "details": "Security teams must transition from static testing to dynamic validation by simulating motivated attackers who iteratively rephrase prompts to bypass safety filters. This process involves testing the entire system architecture, including system prompts, tool permissions, and Model Context Protocol servers, rather than focusing solely on the foundation model. High-signal testing reveals that even when guardrails identify initial payloads, attackers can successfully extract sensitive data or backend instructions by exploiting model vulnerabilities through social engineering or hypothetical framing.",
-      "conclusion": "To mitigate risks such as unauthorised privilege escalation and data leakage, security teams must adopt automated, iterative testing that adapts to adversarial feedback loops. Validating AI controls against frameworks like OWASP and MITRE ATLAS is critical for maintaining operational security as AI agents gain increased autonomy.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "b5d062c88caff7d0",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T11:24:48+00:00",
-      "original_words": 553,
-      "original_read_mins": 2,
-      "cvss": {
-        "score": 9.2,
-        "severity": "Critical",
-        "cve": "CVE-2026-151754",
-        "source": "nvd"
-      },
-      "metrics": [
-        "CVE-2026-151754",
-        "CVE-2023-7102",
-        "CVE-2023-2868",
-        "CVE-2026-116606",
-        "CVE-2026-111560"
-      ],
-      "overview": "Barracuda Networks has issued urgent security patches for its Email Security Gateway (ESG) appliances to remediate a critical command injection vulnerability currently being exploited in the wild. This flaw allows unauthenticated remote attackers to execute arbitrary operating-system commands with root-level privileges on vulnerable hardware.",
-      "details": "The vulnerability, tracked as CVE-2026-151754, stems from a failure in the ESG web interface to properly authenticate and sanitise data processed from internal log files. By injecting crafted content into these logs, threat actors can trigger command execution, install persistent malware, and manipulate system logs to obfuscate their presence. With over 200,000 customers globally, the potential attack surface is significant, and the Cybersecurity and Infrastructure Security Agency has mandated that federal agencies apply the necessary patches immediately to prevent further exploitation.",
-      "conclusion": "Organisations must prioritise the immediate deployment of the provided security patch to mitigate the risk of full system compromise and persistent unauthorised access. Administrators should also conduct thorough forensic audits for indicators of compromise, such as unexpected files or gaps in logs, as patching alone does not remove existing malicious backdoors.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Barracuda.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "45fe1c412d6498bc",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T11:13:35+00:00",
-      "original_words": 679,
-      "original_read_mins": 3,
-      "cvss": {
-        "score": 10.0,
-        "severity": "Critical",
-        "cve": "CVE-2026-150577",
-        "source": "article"
-      },
-      "metrics": [
-        "39 Vulnerabilities",
-        "CVE-2026-150577",
-        "CVE-2026-150543",
-        "CVE-2026-150536",
-        "8 vulnerabilities with scores 9.0 or higher"
-      ],
-      "overview": "The Apache Software Foundation has released critical security updates addressing 39 vulnerabilities within the Apache Traffic Server, an open-source caching proxy. These flaws include significant risks related to request smuggling and the bypass of IP-based access control mechanisms.",
-      "details": "The vulnerabilities include two critical flaws scoring 10.0, which facilitate request smuggling by misinterpreting chunked transfer-encoding headers or exploiting header name collisions. A third high-severity issue allows attackers to circumvent IP-based access control lists by manipulating plugin-based subject configurations. These defects stem from improper request parsing and validation logic, potentially allowing unauthorised access to backend resources by desynchronising traffic between the proxy and internal systems.",
-      "conclusion": "Organisations must immediately upgrade to the latest patched versions to mitigate the risk of request smuggling and unauthorised access. Given the potential for remote exploitation, administrators should prioritise these updates to ensure the integrity of their caching infrastructure and prevent bypass of security policies.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "a7f4d78e53b2dc5d",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T08:56:08+00:00",
-      "original_words": 1476,
-      "original_read_mins": 6,
-      "cvss": {
-        "score": 9.5,
-        "severity": "Critical",
-        "cve": "CVE-2026-133146",
-        "source": "article"
-      },
-      "metrics": [
-        "CVE-2026-133146",
-        "CVE-2026-151754",
-        "CVE-2026-154269",
-        "3440 ESG appliances",
-        "980 U.S. appliances"
-      ],
-      "overview": "The U.S. Cybersecurity and Infrastructure Security Agency has updated its Known Exploited Vulnerabilities catalog to include 21 security flaws currently under active exploitation. These vulnerabilities span critical enterprise software, including Ping Identity, Barracuda Email Security Gateway, and Drupal, alongside various browser and mobile system components.",
-      "details": "The Barracuda ESG vulnerability allows unauthenticated remote attackers to execute arbitrary operating system commands, potentially granting root access to the appliance. Meanwhile, the Ping Identity flaw enables attackers to register reserved identities for elevated access, and the Drupal JSON:API module issue permits unauthorized information disclosure. These additions follow reports of AI-assisted exploitation campaigns and the use of sophisticated zero-day exploit chains by mercenary spyware providers to target journalists and political activists.",
-      "conclusion": "Organisations must prioritise patching these identified vulnerabilities to mitigate the risk of remote code execution and unauthorised data access. Failure to address these flaws exposes infrastructure to persistent threats, including advanced persistent threat actors and mercenary spyware operators.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "59a3bc9939b05d6b",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "original_words": 1451,
-      "original_read_mins": 6,
-      "cvss": null,
-      "metrics": [
-        "41 unique voices",
-        "11 languages",
-        "40 API voices",
-        "50.6% ProactiveVideoQA score"
-      ],
-      "overview": "OpenAI has introduced GPT-Live-1.2, a multimodal voice model featuring native full-duplex video and screen-sharing capabilities. This update enables the model to process audio and visual inputs simultaneously, facilitating real-time interaction and environmental awareness.",
-      "details": "The model architecture allows for continuous processing of speech and video frames, enabling the system to provide step-by-step guidance, translate text, and offer visual feedback. It supports 41 unique voices across 11 languages and is integrated into both the ChatGPT consumer platform and the OpenAI API for developer use. Performance evaluations indicate the model outperforms competitors on 4 out of 5 video and voice benchmarks, while incorporating enhanced safety training for video-input processing.",
-      "conclusion": "The integration of full-duplex video expands the utility of AI agents into physical-world problem solving and accessibility support. Organisations should evaluate these capabilities for operational workflows while noting the model's current limitations regarding visual accuracy and rapid movement tracking.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/33PMzwxcS4kNQxyaUA4jJD/076ee1da8158351851dbe8fa017a4fa4/full-duplex-video-native-poster.svg?w=3840&q=50",
-          "caption": "Full-duplex video — Opening frame for CDN playback"
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "2bd2e75cb227c591",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T06:04:58+00:00",
-      "original_words": 1226,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "21 minutes",
-        "24 minutes",
-        "3 GitHub App private keys",
-        "11 attempts"
-      ],
-      "overview": "A sophisticated social engineering attack against a 1Password developer led to the unauthorised deployment of malicious code into a production environment. This breach resulted in the exfiltration of specific customer account metadata, though encrypted user vaults remained secure.",
-      "details": "The attacker utilised a fake job interview to deliver malicious code to a developer's personal machine, subsequently pivoting to a corporate Linux device to steal a GitHub token. This token enabled the attacker to bypass review processes and deploy malicious code, which remained active for 24 minutes before responders initiated a rollback. The incident exposed database rows containing names, email addresses, and account identifiers, though the company confirmed that no master keys or encrypted vault contents were accessed during the intrusion.",
-      "conclusion": "This incident highlights the critical necessity of enforcing strict, automated code-signing policies and multi-party review requirements for all production deployment pipelines. Organisations must ensure that developer workstations are fully protected by comprehensive security stacks to prevent lateral movement from compromised personal devices.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "5a1980c1988ffc52",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T06:00:54+00:00",
-      "original_words": 647,
-      "original_read_mins": 3,
-      "cvss": {
-        "score": 8.8,
-        "severity": "High",
-        "cve": "CVE-2026-152070",
-        "source": "nvd"
-      },
-      "metrics": [
-        "CVE-2026-152070",
-        "CVE-2026-152079",
-        "CVE-2026-87886",
-        "CVE-2026-87887"
-      ],
-      "overview": "Acronis has confirmed active exploitation of two high-severity privilege escalation vulnerabilities within its Backup plugin for cPanel and WHM. These flaws allow attackers with low-privileged access to escalate their permissions on compromised Linux hosting servers.",
-      "details": "The vulnerabilities, identified as CVE-2026-152070 and CVE-2026-152079, stem from improper authorisation in system log collection and an operating system command injection flaw, respectively. These security gaps enable local attackers to execute arbitrary commands or manipulate system logs without requiring further user interaction. This incident marks the third and fourth exploited vulnerabilities reported in the plugin since September, following previous issues involving incorrect file permissions and sensitive information exposure.",
-      "conclusion": "Organisations must immediately update to the patched build or downgrade to secure versions to mitigate the risk of unauthorised server control. Administrators should also rotate API client credentials and audit backup configurations to ensure no persistent malicious access remains following potential exploitation.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
           "caption": ""
         }
       ],
