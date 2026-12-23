@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T19:24:57.596374+00:00",
+  "updated_at": "2026-12-23T00:32:14.794004+00:00",
   "total_count": 60,
-  "quick_count": 58,
-  "deep_count": 2,
+  "quick_count": 54,
+  "deep_count": 6,
   "articles": [
     {
       "id": "485b3725f878d0a2",
@@ -1533,114 +1533,90 @@
       "rss_fallback": false
     },
     {
-      "id": "5bd559d3620895a8",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "original_words": 1401,
-      "original_read_mins": 6,
-      "cvss": null,
-      "metrics": [
-        "15 DocuSign envelopes"
-      ],
-      "overview": "Abundance Wealth Counselors has integrated generative AI tools, including ChatGPT, Codex, and custom AI agents known as dots, to automate administrative workflows and enhance operational efficiency. This technological adoption allows a small firm to manage complex financial planning tasks and client communications with significantly reduced manual intervention.",
-      "details": "The firm utilises ChatGPT to automate document processing, such as splitting tax forms and transferring data between administrative systems, while Codex enables staff to build bespoke software tools without extensive development expertise. Additionally, AI agents monitor incoming communications and project management platforms to proactively flag time-sensitive issues, reconcile meeting availability, and track financial documentation. These systems maintain strict operational continuity by ensuring all AI-generated outputs undergo human review and compliance verification before reaching clients.",
-      "conclusion": "By leveraging AI for routine data management and proactive monitoring, the firm successfully shifts staff focus from administrative overhead to high-value client relationship management. This model demonstrates that small organisations can achieve enterprise-grade operational resilience and scalability through targeted AI integration and rigorous human-in-the-loop oversight.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/20Fc8jtshi3xDix8DkIKFh/82a40d90bf56b3eb8c2d2cd7ada354ae/abundance-wealth-counselors-cover.png?w=3840&q=90&fm=webp",
-          "caption": "The Abundance wordmark in white over green and ivory sheets of ruled paper."
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "cafa28babd98a68f",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "original_words": 1065,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "20% Higher share of bug findings acted on",
-        "50% Fewer tokens per review",
-        "1.5x Faster review speed",
-        "450,000 hours saved annually",
-        "100,000 hours saved annually"
-      ],
-      "overview": "Qodo has integrated advanced OpenAI models into its governance platform to accelerate automated code reviews while significantly reducing computational overhead. This technological shift enables enterprises to maintain rigorous software standards despite the rapid increase in AI-generated code.",
-      "details": "By transitioning to newer model iterations, Qodo achieved a 1.5x increase in review speed and a 50% reduction in token usage per pull request. Furthermore, the implementation of GPT-6 models resulted in a 20% relative increase in the proportion of bug findings that developers actively address. These efficiencies allow large-scale organisations to process millions of pull requests monthly while maintaining high precision and recall for security and rule violations.",
-      "conclusion": "The integration of these models demonstrates that AI-driven orchestration can effectively bridge the gap between rapid code generation and necessary quality assurance. Organisations should adopt these agentic review frameworks to mitigate production risks and reclaim significant engineering hours previously lost to manual oversight.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/1YFM9mFKP6ZzABichElFUi/9a6569f02f982f80d80941019f522a99/coderabbit-art-card-1080x1080.png?w=3840&q=90&fm=webp",
-          "caption": "CodeRabbit — Indigo texture art card"
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "d83a856607b58afd",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "original_words": 513,
-      "original_read_mins": 2,
+      "id": "c25c9f08a59442b5",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-22T23:57:20+00:00",
+      "original_words": 69,
+      "original_read_mins": 1,
       "cvss": null,
       "metrics": [],
-      "overview": "OpenAI has introduced ChatGPT for Marketing, a new plugin designed to integrate generative AI directly into existing marketing workflows. This tool enables teams to leverage their own brand guidelines, customer research, and campaign assets to execute more ambitious projects with current resources.",
-      "details": "The plugin functions by connecting ChatGPT to a wide array of third-party platforms, including project management, design, and analytics software. By centralising context from sources like Slack, Notion, and various CRM tools, the system ensures that generated content remains consistent with established brand identity and specific campaign requirements. Users can automate tasks ranging from initial customer research and campaign planning to the creation of visual assets, video content, and performance measurement across multiple digital channels.",
-      "conclusion": "This integration significantly reduces the operational friction typically associated with scaling marketing output by automating the synthesis of disparate data sources. Organisations should implement this tool to enhance productivity, though they must ensure strict oversight of data permissions and brand alignment to maintain output quality.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/F3z6m5mVqvte3AVFRqB6a/642857bbda70b98be29a1530eec25f75/chatgpt-for-marketing-research-desktop.png?w=3840&q=90&fm=webp",
-          "caption": "Illustrative audience research compares a fictional customer interview and public review, then suggests testing a 15-second cut with footage the team already has."
-        }
-      ],
+      "overview": "The recent release of datasette-export-database 0.3a3 introduces new functionality for managing and exporting SQLite database structures. This update facilitates improved data portability and interoperability within the Datasette ecosystem, enabling users to extract and share database contents more efficiently.",
+      "details": "The tool integrates directly with the Datasette framework to streamline the conversion and export processes for SQLite-based datasets. By leveraging existing database schemas, it allows for the rapid generation of portable files, reducing the manual overhead typically associated with database migration and external sharing tasks. This development aligns with broader trends in decentralised data publishing, mirroring recent advancements in protocols like AT Protocol for database distribution.",
+      "conclusion": "This release enhances the operational utility of SQLite databases by simplifying data extraction workflows for developers and researchers. Users should evaluate these export capabilities to ensure their data management pipelines remain compatible with evolving decentralised sharing standards and cross-platform requirements.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
     {
-      "id": "30bc467cf00aa228",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "50cf734ff5980a81",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-22T23:53:09+00:00",
+      "original_words": 69,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "The recent release of Claude 5.6 Sonnet and Opus models by Anthropic marks a significant advancement in large language model capabilities. These updates provide enhanced performance and utility for users leveraging Anthropic's generative AI ecosystem.",
+      "details": "The deployment of these models follows a rapid succession of industry-wide AI developments, including the release of GPT-6.3 Astra, which demonstrates advanced proficiency in video generation and 3D modelling tasks. These updates reflect a broader trend of increasing model complexity and specialised functionality across major AI platforms, enabling more sophisticated automated workflows and creative outputs for enterprise and individual users alike.",
+      "conclusion": "Organisations must evaluate these latest model iterations to determine their suitability for production environments and potential integration into existing AI pipelines. Continuous monitoring of these rapid technological shifts is essential for maintaining competitive advantage and ensuring that security and operational standards remain aligned with evolving model capabilities.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "0f2acb62b22c7ce9",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-22T23:49:26+00:00",
+      "original_words": 120,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "The asgi-gzip library has been updated to synchronise its compression logic with the latest implementation found in the Starlette framework. This update ensures that the library maintains feature parity by adopting current upstream methods for handling response compression.",
+      "details": "The primary technical enhancement involves offloading compression tasks for large HTTP responses to a separate thread, thereby improving performance and responsiveness. A conditional logic check has been implemented to disable multi-threading when the library is executed within the Pyodide environment, which lacks native support for additional threads.",
+      "conclusion": "This update is essential for developers relying on asgi-gzip to ensure consistent compression behaviour across diverse deployment environments. Users should upgrade to maintain compatibility with modern Starlette standards and to benefit from the improved asynchronous handling of large data payloads.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "bcb138e2775990be",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "original_words": 421,
-      "original_read_mins": 2,
+      "tier": "deep",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "original_words": 2022,
+      "original_read_mins": 9,
       "cvss": null,
       "metrics": [
-        "97% of roofline",
-        "28 hours",
-        "14.2% prefill throughput increase",
-        "30 hours",
-        "116% decode performance improvement"
+        "10,000 agents",
+        "24 hours",
+        "64 concurrent agents",
+        "2,048 agents"
       ],
-      "overview": "OpenAI and Etched have demonstrated that AI models can autonomously develop and optimise inference kernels for novel hardware architectures. This collaboration highlights the capability of models to generalise across heterogeneous compute platforms without prior training on specific hardware specifications.",
-      "details": "By leveraging provided documentation, the models generated a numerically accurate Gated MLA kernel, achieving 97% of the hardware roofline performance within 28 hours. Furthermore, the models improved prefill throughput by 14.2% and significantly boosted decode performance for large-scale models like DeepSeek-V3.1, achieving up to 116% improvement at high concurrency levels. These optimisations were realised in 30 hours, maintaining high output fidelity with cosine similarity scores exceeding 0.999.",
-      "conclusion": "This breakthrough signifies a shift in kernel engineering, where AI-driven automation replaces weeks of manual effort with rapid, high-performance software development. Organisations can expect accelerated deployment cycles for new silicon, reducing the barrier to entry for custom hardware adoption.",
+      "overview": "OpenAI has implemented a mandatory safety case framework for all novel research workloads to ensure rigorous alignment, monitoring, and security oversight. This structured approach requires researchers to validate safeguards before initiating training or deployment, effectively formalising risk management across high-risk experimental environments.",
+      "details": "Each safety case necessitates evidence-based responses regarding model alignment, perimeter containment, and behaviour monitoring, subject to review by internal governance bodies. The process has led to significant operational changes, including the temporary suspension of large-scale agent fleet experiments and the remediation of critical vulnerabilities identified during red-teaming exercises. These measures ensure that potential egress risks are mitigated and that monitoring systems are capable of detecting undesired model behaviours before workloads proceed.",
+      "conclusion": "The adoption of safety cases represents a critical shift towards proactive risk governance in AI development, prioritising operational security over rapid experimentation. This framework serves as a necessary standard for managing frontier model risks and ensuring accountability in safety-critical research.",
       "images": [
         {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/1DseiFoVtbmhws33JLAEer/45e5e0720e1952f4076029fd4759ee8e/measuring-human-oversight-of-agent-mediated-ai-research-cover.png?w=3840&q=90&fm=webp",
-          "caption": "Staying in the loop: Measuring human oversight of agent-mediated AI research — Cover"
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/23s2pSZ60PKgbkG92NT6XU/960a38d10c0056d6925a5fad62e63a50/how-we-measure-alignment-cover.png?w=3840&q=90&fm=webp",
+          "caption": "How we measure alignment — Cover"
         }
       ],
       "summariser": "gemini-3.1-flash-lite",
