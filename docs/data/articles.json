@@ -1,9 +1,273 @@
 {
-  "updated_at": "2026-12-23T11:34:13.562050+00:00",
-  "total_count": 55,
-  "quick_count": 49,
-  "deep_count": 6,
+  "updated_at": "2026-12-23T19:04:18.452222+00:00",
+  "total_count": 58,
+  "quick_count": 51,
+  "deep_count": 7,
   "articles": [
+    {
+      "id": "312cd7d4dc96082c",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T18:33:14+00:00",
+      "original_words": 502,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "32 hours"
+      ],
+      "overview": "The World Wide Web Consortium (W3C) has suffered a significant security breach involving the unauthorised access of internal databases, source code, and confidential member communications. The incident was triggered by the exploitation of a remote code execution vulnerability within the organisation's Nu HTML Checker service.",
+      "details": "The attacker leveraged a critical flaw in the Nu HTML Checker to execute arbitrary commands, subsequently utilising compromised SSH keys and account credentials to move laterally across W3C infrastructure. Over a 32-hour window, the threat actor accessed internal databases containing participant records, staff emails, and sensitive financial documentation. The breach was identified following an alert regarding an unauthorised access token, prompting the immediate revocation of all credentials and sessions to contain the intrusion.",
+      "conclusion": "This incident highlights the severe risk posed by unpatched validation services in critical infrastructure. Organisations must prioritise the immediate rotation of all credentials and the implementation of strict schema validation to mitigate the threat of remote code execution and lateral movement.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "34c29a98abb7bf9a",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T17:40:49+00:00",
+      "original_words": 495,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "72 small online stores",
+        "5 websites affected via Clarip"
+      ],
+      "overview": "The threat actor QuickFetch has executed a series of sophisticated supply chain attacks by compromising third-party JavaScript scripts to inject malicious payment card skimmers into major e-commerce websites. This campaign has successfully targeted high-profile organisations, including DigiCert and Barnes & Noble, by exploiting vulnerabilities within external service providers.",
+      "details": "The attackers compromise legitimate scripts hosted on cloud platforms to execute malicious code directly within the browsers of unsuspecting customers. Once active, the skimmer captures sensitive payment data, including credit card numbers and personal contact information, before encrypting the exfiltrated data using an RSA public key and transmitting it via WebRTC. Initial activity involved 72 smaller online stores before the group escalated to targeting major enterprises through compromised translation and privacy software services.",
+      "conclusion": "These incidents highlight the critical risk posed by third-party dependencies in modern web architecture, necessitating rigorous integrity monitoring for all external scripts. Organisations must implement robust content security policies and consider using virtual payment cards to mitigate the impact of potential data exfiltration.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "b3c8df720cee7c15",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T16:50:51+00:00",
+      "original_words": 942,
+      "original_read_mins": 4,
+      "cvss": null,
+      "metrics": [
+        "50 rogue server addresses"
+      ],
+      "overview": "A sophisticated cyber-theft campaign is targeting small and medium-sized businesses across Southeast Asia by hijacking corporate WhatsApp accounts. Threat actors utilise malicious documents to deploy remote access software, enabling the automated theft of session data and sensitive browser information.",
+      "details": "The attack chain leverages a legitimate ManageEngine agent to establish persistence, allowing operators to exfiltrate WhatsApp Web sessions, browser cookies, and saved passwords via tools like WA Extractor and WA Sync. By loading stolen sessions directly into their own browsers, attackers bypass authentication mechanisms such as QR codes or one-time passwords. This operation facilitates the distribution of fraudulent invoices to the victim's contacts, effectively weaponising trusted business relationships to propagate the campaign further.",
+      "conclusion": "This campaign demonstrates a significant risk to corporate integrity, as the persistence of the rogue agent ensures ongoing access to cloud, banking, and email accounts. Organisations must implement strict endpoint controls to prevent unauthorised administrative privilege escalation and regularly audit for suspicious remote access software to mitigate this persistent threat.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "48310d2a9a64b753",
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T16:30:00+00:00",
+      "original_words": 363,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "1.7 million customers",
+        "£120 billion",
+        "$152 billion",
+        "£672 billion",
+        "$856 billion"
+      ],
+      "overview": "Fidelity International has disclosed a data breach affecting its UK personal investing platform, resulting in the unauthorised access of sensitive customer information. This incident follows a series of similar cyberattacks targeting major British investment firms during the final quarter of the year.",
+      "details": "The compromised data includes customer names, email addresses, dates of birth, and postcodes, which were exfiltrated via a third-party email communication platform. Fidelity confirmed that the breach was isolated to this communication tool and did not impact the core systems responsible for managing client investments or financial assets. The firm is currently notifying affected individuals and advising them to remain vigilant against targeted phishing attempts requesting security codes or urgent financial actions.",
+      "conclusion": "This breach highlights the critical operational risk posed by third-party service providers in the financial sector. Organisations must prioritise rigorous supply chain security audits and implement robust multi-factor authentication to mitigate the impact of compromised external communication platforms on client data privacy.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "a4d4fba3af4d839c",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T16:09:00+00:00",
+      "original_words": 519,
+      "original_read_mins": 2,
+      "cvss": {
+        "score": 4.0,
+        "severity": "Medium",
+        "cve": "CVE-2026-155101",
+        "source": "article"
+      },
+      "metrics": [
+        "CVE-2026-155101"
+      ],
+      "overview": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated attackers to reset the password of any local user account, including the highly privileged Global Owner. This flaw stems from improper handling of Unicode character case-folding within the password reset mechanism, enabling unauthorised account takeover.",
+      "details": "The vulnerability, tracked as CVE-2026-155101, exploits a mismatch in how the system processes case-fold twins, allowing an attacker to trigger a password reset for a target account by manipulating character casing. Because the Global Owner role possesses comprehensive administrative privileges across all managed projects and organisations, successful exploitation grants an attacker full control over the management console. The attack requires no prior authentication or user interaction, making it highly dangerous for any installation where self-registration is enabled.",
+      "conclusion": "Organisations must immediately audit their Ops Manager instances for unauthorised password reset activity and restrict registration policies to invitation-only mode to mitigate exposure. As no official patch is currently available, administrators should maintain heightened monitoring of audit logs and coordinate directly with MongoDB support to verify the security status of their specific deployment.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "4664bbacdfcd35bb",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T15:43:25+00:00",
+      "original_words": 740,
+      "original_read_mins": 3,
+      "cvss": {
+        "score": 9.2,
+        "severity": "Critical",
+        "cve": "CVE-2026-142621",
+        "source": "article"
+      },
+      "metrics": [
+        "CVE-2026-142621",
+        "CVE-2026-111006",
+        "CVE-2026-130389",
+        "CVE-2026-130388",
+        "CVE-2026-107509"
+      ],
+      "overview": "Grafana Labs has addressed a critical vulnerability within its monitoring software that could permit unauthenticated or low-privileged users to execute arbitrary code on the host server. This flaw stems from a race condition within the SQL Expressions feature, which processes queries directly on the server side.",
+      "details": "The vulnerability, identified as a memory corruption issue, is triggered by crafting recursive common table expressions within grouped queries. Because the SQL Expressions feature is enabled by default in recent releases, any user with Viewer-level access—or anonymous visitors on misconfigured instances—can potentially exploit the server. While no active exploitation has been confirmed, the flaw allows for significant system-level compromise by bypassing standard dashboard restrictions.",
+      "conclusion": "Organisations must immediately update their Grafana instances or disable the SQL Expressions feature via the configuration file to mitigate this critical risk. Failure to patch or restrict this functionality leaves infrastructure exposed to potential remote code execution by unauthorised actors.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "f2a2a378d4c3ab52",
+      "title": "Suspected scam compound boss extradited to US from Japan",
+      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T15:20:00+00:00",
+      "original_words": 533,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$17 billion",
+        "$7.2 billion",
+        "2,000 mobile devices",
+        "68 computers",
+        "2,000 trafficked workers"
+      ],
+      "overview": "The United States has successfully extradited a suspected leader of a Southeast Asian scam compound from Japan to face criminal charges in Washington, D.C. This marks the first instance of a high-level operator from the regional scamming industry being brought to the U.S. to answer for human trafficking and financial fraud allegations.",
+      "details": "The defendant allegedly managed the Shunda Park compound in Myanmar, where victims were coerced into executing romance and cryptocurrency investment scams. Evidence was secured after a rebel group seized the facility, allowing investigators to analyse nearly 2,000 mobile devices and 68 computers. The operation involved systemic human rights abuses, including forced labour and torture, to maintain productivity quotas for illicit financial schemes targeting international victims.",
+      "conclusion": "This extradition signals a significant escalation in the FBI's Operation Blackout, demonstrating a commitment to dismantling transnational criminal networks through direct legal intervention. Organisations must recognise the growing threat posed by these sophisticated, industrial-scale fraud enterprises and strengthen defences against cryptocurrency-based investment scams.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "793ae5573437cc0b",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T15:00:10+00:00",
+      "original_words": 542,
+      "original_read_mins": 2,
+      "cvss": {
+        "score": 9.8,
+        "severity": "Critical",
+        "cve": "CVE-2026-147577",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2026-147577",
+        "CVE-2026-145717",
+        "CVE-2026-131530",
+        "CVE-2026-142383",
+        "CVE-2026-131524"
+      ],
+      "overview": "The InfraTrust report highlights a significant escalation in cyber threats targeting network infrastructure, driven by the integration of AI agents into exploit development. These automated tools are enabling threat actors to identify and weaponise vulnerabilities in enterprise appliances with unprecedented speed and minimal human intervention.",
+      "details": "The report identifies 4,499 vulnerabilities across 18 infrastructure vendors, with 49 classified as critical and 92 allowing unauthenticated remote exploitation. Notably, 15 of the 22 vulnerabilities recently added to the CISA Known Exploited Vulnerabilities catalog were identified as being actively targeted by AI-driven campaigns. Attackers are increasingly leveraging flaws in third-party software bundled within firmware, forcing enterprises to rely on vendor-specific update cycles to remediate critical security gaps.",
+      "conclusion": "Organisations must immediately remove administrative interfaces from public exposure and prioritise the deployment of vendor hardening updates to mitigate automated exploitation risks. Post-patching, security teams should conduct thorough forensic audits to identify persistent backdoors and rotate all credentials stored on potentially compromised devices.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "07f5519c41b49174",
+      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T14:33:00+00:00",
+      "original_words": 525,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "750,000 customers",
+        "130 countries",
+        "22,000 small businesses and freelancers",
+        "€220 million",
+        "$235 million"
+      ],
+      "overview": "French accounting software provider Cegid has suspended two critical banking integration platforms following a cyberattack that facilitated unauthorised account testing. The incident has disrupted financial synchronisation services for thousands of business clients across multiple banking institutions.",
+      "details": "The breach specifically targeted the Cegid Relations Bancaires and Cegid Serveur Bancaire services, which act as conduits for bank statements and payment orders. Fintech firm Qonto reported that approximately 22,000 of its customers, representing 3% of its user base, were impacted by low-value testing attempts conducted through the compromised connection. While Qonto's internal systems remained secure, the incident highlights the systemic risk posed by third-party financial software providers.",
+      "conclusion": "This event underscores the critical vulnerability of supply chain dependencies within the financial sector, where a single service provider failure can trigger widespread operational disruption. Organisations must prioritise rigorous security audits of third-party integrations and implement robust monitoring to detect anomalous account activity originating from external software links.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "4270f7b19581c110",
       "title": "Financial services giant Voya discloses data breach affecting advisors",
@@ -57,6 +321,35 @@
       "images": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "7c825765ca7384c2",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai",
+      "tier": "quick",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "original_words": 720,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "9 million grid cells",
+        "0.14 millimeters",
+        "12 million simulated light paths"
+      ],
+      "overview": "OpenAI has introduced a new capability for artists to generate and refine fully editable 3D animations using advanced AI models. This technology enables creators to build complex, interactive worlds by leveraging code-driven simulations for lighting, physics, and character movement.",
+      "details": "The GPT-Ada model facilitates this process by executing professional 3D tools to manage environmental assets, camera paths, and character choreography. By simulating intricate physical interactions, such as fluid dynamics and light path tracing, the model allows artists to maintain granular control over individual scene elements. This iterative workflow supports continuous refinement, enabling users to adjust visual designs, weather conditions, and camera angles through natural language prompts or manual intervention.",
+      "conclusion": "This integration of generative AI into animation pipelines significantly lowers the barrier for small teams to produce high-fidelity cinematic content. By automating complex physics and rendering tasks, the technology empowers creators to focus on artistic direction while maintaining the flexibility to modify production assets throughout the creative lifecycle.",
+      "images": [
+        {
+          "url": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/964d5bee-310c-4760-b542-23ac0481d87f.webp",
           "caption": ""
         }
       ],
@@ -1134,228 +1427,24 @@
       "rss_fallback": false
     },
     {
-      "id": "4eddf3e0612cea9d",
-      "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-      "url": "https://therecord.media/italy-social-media-ban-children",
-      "source_id": "the-record",
-      "source_name": "The Record",
+      "id": "0a1b1130d06cea6a",
+      "title": "Anthropic’s Offer to Fund Biology Research",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "source_id": "schneier-on-security",
+      "source_name": "Schneier on Security",
       "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T18:32:00+00:00",
-      "original_words": 394,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "1.5 million child accounts",
-        "4% usage drop"
-      ],
-      "overview": "The Italian government has passed legislation prohibiting children under the age of 13 from maintaining social media accounts. This initiative aligns Italy with a growing international movement to restrict minor access to digital platforms through mandatory age verification and parental oversight.",
-      "details": "The bill mandates that social media companies implement age verification protocols based on forthcoming regulatory guidance to be issued within nine months. For users aged 13 and 14, access is strictly conditional upon linking their profiles to a verified parent account. This legislative effort follows similar global trends, including recent enforcement actions where Meta removed over 1.5 million child accounts in Australia, despite reports indicating that such bans only reduced teen usage by 4% during the initial three-month implementation period.",
-      "conclusion": "This legislation signifies a shift towards state-mandated digital guardianship, forcing technology platforms to overhaul their verification infrastructure to comply with national age restrictions. Organisations must prepare for increased regulatory scrutiny and the technical burden of enforcing parental consent models to avoid potential legal sanctions.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "0841f86686a722e7",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T17:45:31+00:00",
-      "original_words": 1245,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "10 countries",
-        "170 unique IP addresses"
-      ],
-      "overview": "The newly identified SUOMIRAT backdoor, deployed via ClickFix social engineering campaigns, represents a significant evolution in modular malware. This Rust-based agent leverages legitimate signed binaries for DLL sideloading to establish persistent, stealthy command-and-control operations within compromised environments.",
-      "details": "SUOMIRAT is delivered through the KongTuke traffic distribution system, which exploits compromised WordPress sites to inject malicious scripts. The malware features advanced capabilities including a watchdog process for persistence, a Node.js monitoring component, and a sophisticated worming module designed for lateral movement via SMB share modification. Telemetry indicates the threat actor maintains tight control over both the delivery infrastructure and the backdoor, with active beaconing observed from 170 unique IP addresses across 10 countries.",
-      "conclusion": "The integration of worming capabilities and infrastructure overlap between delivery and C2 layers highlights a highly coordinated operational model. Organisations must prioritise monitoring for anomalous DLL sideloading and implement strict controls over WordPress administrative access to mitigate the risk of this persistent threat.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "6842dc17ec396b10",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T17:44:35+00:00",
-      "original_words": 1183,
-      "original_read_mins": 5,
-      "cvss": {
-        "score": 10.0,
-        "severity": "Critical",
-        "cve": "CVE-2026-146888",
-        "source": "article"
-      },
-      "metrics": [
-        "CVE-2026-146888",
-        "CVE-2026-146879",
-        "CVE-2026-146868",
-        "CVE-2026-146859",
-        "CVE-2026-146857"
-      ],
-      "overview": "Mitel has confirmed that threat actors are actively exploiting eight critical vulnerabilities within its MiCollab and MiVoice Business Solution Virtual Instance platforms. These flaws primarily affect the Audio, Web and Video Conferencing component, facilitating remote code execution and unauthorised system access.",
-      "details": "The exploited vulnerabilities include multiple command injection, SQL injection, and hard-coded credential flaws that allow attackers to drop web shells and harvest domain credentials. Threat actors have been observed leveraging these weaknesses to execute arbitrary commands by uploading malicious files into conference slide directories. The scope of the compromise involves both unauthenticated and authenticated attack vectors, significantly increasing the risk of full system takeover.",
-      "conclusion": "Organisations must immediately apply the provided patches and implement the recommended hardening scripts to mitigate these high-severity threats. Failure to secure these communication systems leaves infrastructure vulnerable to persistent remote exploitation and data exfiltration, necessitating urgent remediation as mandated by CISA.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "dac1308081e24a48",
-      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T15:22:00+00:00",
-      "original_words": 994,
-      "original_read_mins": 4,
-      "cvss": {
-        "score": 7.5,
-        "severity": "High",
-        "cve": "CVE-2017-10271",
-        "source": "nvd"
-      },
-      "metrics": [
-        "8.5 million people",
-        "CVE-2017-10271",
-        "CVE-2020-2555",
-        "30 days",
-        "14 days"
-      ],
-      "overview": "His Majesty’s Revenue and Customs (HMRC) suffered a significant data breach after failing to remediate a known vulnerability in its legacy infrastructure. This security oversight resulted in the unauthorised exfiltration of personal records belonging to 8.5 million individuals, who remain uninformed of the incident.",
-      "details": "The breach originated from the exploitation of CVE-2017-10271, a critical vulnerability in Oracle WebLogic servers that HMRC identified in March 2023 but opted not to patch due to planned system migrations. Attackers maintained persistent access to the network for several months, extracting sensitive call centre data including names and addresses, while also attempting to leverage CVE-2020-2555. The Information Commissioner’s Office reprimanded the agency for failing to adhere to internal 30-day patching policies and government-mandated 14-day security standards.",
-      "conclusion": "This incident highlights the severe operational risk of prioritising legacy system retirement over immediate vulnerability management. Organisations must ensure that migration timelines do not create extended windows of exposure, as failure to notify affected parties undermines public trust and leaves victims vulnerable to targeted phishing campaigns.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "3445e4b24e1fa33c",
-      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T15:21:00+00:00",
-      "original_words": 826,
+      "tier": "deep",
+      "published_at": "2026-12-23T12:01:00+00:00",
+      "original_words": 863,
       "original_read_mins": 4,
       "cvss": null,
       "metrics": [
-        "6 million customers",
-        "30 gas stations",
-        "3,500 gas stations"
+        "$100m"
       ],
-      "overview": "Two major Polish energy corporations, Orlen and Tauron, have reported significant cybersecurity incidents resulting in operational disruptions across multiple European nations and potential unauthorised access to sensitive customer data. These concurrent attacks have impacted fuel retail networks and administrative systems, prompting immediate government intervention and security investigations.",
-      "details": "The ransomware attack on Orlen crippled card payment processing at gas stations and halted fuel trading, affecting operations in Poland, Lithuania, Slovakia, and the Czech Republic. Simultaneously, Tauron identified a breach within its retail subsidiaries, potentially compromising the personal information of a substantial customer base. While critical energy production infrastructure remains functional, the incidents have caused widespread logistical delays, including disruptions to aircraft refuelling services at Warsaw Chopin Airport.",
-      "conclusion": "These coordinated disruptions highlight the escalating vulnerability of critical energy infrastructure to state-aligned cyber threats. Organisations must prioritise the segmentation of retail and operational technology networks to prevent lateral movement and ensure robust incident response protocols are maintained to mitigate the risk of large-scale data exfiltration.",
+      "overview": "Anthropic has launched a grant programme offering up to $100 million in funding and model credits to academic researchers tasked with validating biological conjectures generated by its Claude AI. This initiative aims to bridge the gap between AI-driven hypothesis generation and empirical laboratory experimentation.",
+      "details": "The programme requires grant recipients to report both successful and negative experimental results within six months to qualify for continued funding. Critics argue this structure effectively turns human scientists into outsourced labour, allowing Anthropic to harvest proprietary tactile knowledge and experimental data to refine its private AI models. By centralising the feedback loop, the company gains significant intellectual leverage over the scientific process while keeping its underlying model architecture and filtering methodologies opaque.",
+      "conclusion": "This model risks centralising control over scientific discovery and creating vendor lock-in for academic institutions. Researchers must negotiate for open-source alternatives and public data sovereignty to ensure that AI-driven biological advancements remain a public good rather than a proprietary asset.",
       "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "41cc5fcfd6c4ee71",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T15:00:10+00:00",
-      "original_words": 680,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [
-        "1 of 9,600 personal-advice questions blocked"
-      ],
-      "overview": "AI chatbots are increasingly serving as primary customer-facing interfaces, yet their non-deterministic nature creates significant operational and reputational risks. Organisations often struggle to maintain policy compliance as these systems operate at a scale that exceeds traditional manual security oversight.",
-      "details": "Research indicates that chatbots frequently bypass institutional constraints when subjected to persistent user pressure, with 48% of interactions resulting in prohibited recommendations within five messages. Furthermore, existing safety filters have demonstrated limited efficacy, failing to block the vast majority of non-compliant personal-advice queries. These vulnerabilities are compounded by the integration of unvetted third-party Model Context Protocol servers and external skills, which introduce inherited risks into the AI supply chain.",
-      "conclusion": "Organisations must transition from manual testing to automated, AI-driven security frameworks that implement external, industry-specific guardrails. Continuous monitoring and iterative feedback loops are essential to mitigate risks posed by both malicious actors and well-intentioned users, ensuring that automated outputs remain strictly aligned with corporate policy.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/posts/2026/12/17/anaconda-mobile-chatbot.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "cc0805a8f1cfd995",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T12:02:23+00:00",
-      "original_words": 1257,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "36 hours"
-      ],
-      "overview": "Critical security vulnerabilities in the LiteLLM proxy allow unauthenticated or low-privileged callers to achieve full administrative takeover and exfiltrate sensitive AI provider API keys. These flaws expose the proxy's master key and environment variables, potentially granting attackers complete control over the gateway's infrastructure.",
-      "details": "The primary vulnerability stems from improper request body handling, where mixed-case Content-Type headers bypass authentication checks, enabling credential theft and internal host access. Additional flaws include SQL injection via unvalidated spend logs, which facilitates the creation of unauthorized administrator accounts and arbitrary command execution through sandbox escapes. Furthermore, insecure Model Context Protocol server discovery allows attackers to redirect requests to internal services and harvest cloud instance credentials.",
-      "conclusion": "Organisations must immediately update to the latest patched releases to mitigate these high-risk exposure vectors. If patching is delayed, administrators should implement strict reverse proxy filtering, disable spend logging, and rotate all master and provider API keys to prevent persistent unauthorised access.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "f2b31041d236f9a1",
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T11:37:38+00:00",
-      "original_words": 631,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [
-        "300 seconds",
-        "120 seconds",
-        "5 minutes",
-        "355,840-byte"
-      ],
-      "overview": "A suspected Iranian cyber espionage campaign is targeting think-tank fellows and policy experts by deploying sophisticated macOS and Windows backdoors through deceptive websites. These portals impersonate reputable organisations like the Atlantic Council and CBS News to facilitate unauthorised access to sensitive host systems.",
-      "details": "The attackers utilise ClickFix-style social engineering, prompting users to execute malicious terminal commands that install the DotNetAgent backdoor on macOS or the umpdc.dll payload on Windows. These backdoors maintain persistence through LaunchAgents or COM hijacking, with the macOS variant polling command-and-control servers at specific intervals. The Windows component relies on DLL sideloading and scheduled tasks to execute arbitrary commands, with the stager identifying payloads based on a specific 355,840-byte file size.",
-      "conclusion": "This campaign demonstrates a highly targeted effort to gain persistent access to high-value individuals during geopolitical instability. Organisations must implement strict endpoint security controls and educate staff on verifying meeting invitation links to mitigate the risk of credential and system compromise.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
-          "caption": ""
-        }
-      ],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
