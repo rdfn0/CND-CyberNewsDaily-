@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T19:04:18.452222+00:00",
-  "total_count": 58,
-  "quick_count": 51,
-  "deep_count": 7,
+  "updated_at": "2026-12-24T00:27:42.187107+00:00",
+  "total_count": 57,
+  "quick_count": 47,
+  "deep_count": 10,
   "articles": [
     {
       "id": "312cd7d4dc96082c",
@@ -1314,119 +1314,6 @@
       "rss_fallback": false
     },
     {
-      "id": "fcd8bf9322510167",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T22:41:27+00:00",
-      "original_words": 322,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [
-        "2.45 million patients",
-        "$11 billion"
-      ],
-      "overview": "Clinical laboratory provider Quest Diagnostics has confirmed a significant data breach involving its Quanum Lab Services Manager platform. The incident resulted in the unauthorised exposure of sensitive personal and medical information belonging to millions of patients.",
-      "details": "The breach originated from unauthorised access to the Quanum LSM system, a portal utilised by healthcare providers for managing laboratory tests and patient results. Compromised data includes full names, dates of birth, Social Security numbers, diagnosis codes, and health insurance identification details. Quest Diagnostics has initiated direct notification procedures for the affected individuals and is providing complimentary identity monitoring services to mitigate potential fraud risks arising from the exposure.",
-      "conclusion": "This incident underscores the critical necessity for robust access controls and continuous monitoring of third-party healthcare management platforms. Organisations must prioritise the encryption of sensitive medical records and implement stringent identity verification protocols to prevent large-scale data exfiltration and protect patient privacy.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "fa68a445c1673ca2",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T21:11:31+00:00",
-      "original_words": 447,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "24 hours"
-      ],
-      "overview": "FreshBooks has proactively taken its cloud-based accounting and invoicing platform offline following the detection of a security threat. This emergency measure has resulted in a significant service disruption, preventing users from accessing critical financial records and business tools.",
-      "details": "The outage, which has persisted for over 24 hours, affects the company's core accounting, payment processing, payroll, and mobile application services. While the firm has initiated a comprehensive review of the incident, it has not yet disclosed the specific nature of the threat or confirmed if any systems were compromised. Current internal assessments indicate no evidence that customer account information has been impacted, though restoration efforts remain ongoing.",
-      "conclusion": "This incident highlights the operational risks inherent in relying on centralised cloud platforms for essential business functions. Organisations must maintain robust contingency plans and offline data backups to ensure business continuity when primary service providers experience prolonged security-related downtime.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/18/freshbooks-red-header.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "31a2dfeae00ed0c9",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T20:12:09+00:00",
-      "original_words": 421,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "$71.2 billion",
-        "$9.1 billion",
-        "3,500 fuel stations",
-        "18.5% of Poland's territory",
-        "six million customers"
-      ],
-      "overview": "Major Polish energy corporations Orlen and Tauron have suffered significant cyberattacks that disrupted critical operational infrastructure and retail services. These separate incidents have triggered state-level crisis management responses due to the potential compromise of sensitive customer data and fuel distribution networks.",
-      "details": "Orlen, which manages 3,500 fuel stations, experienced widespread card payment failures and wholesale distribution delays across multiple countries. Simultaneously, Tauron reported unauthorised access to its sales subsidiaries' IT systems, forcing the company to take customer service operations offline to contain the breach. Preliminary investigations suggest that a significant number of customer records, including national identification numbers, may have been accessed by the attackers.",
-      "conclusion": "These attacks highlight the vulnerability of critical national infrastructure to targeted digital disruption and data theft. Organisations must prioritise immediate system isolation and customer identity protection, while the potential for state-sponsored involvement necessitates heightened vigilance across the European energy sector.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/18/energy.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "5b22ccd64b12dc8b",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-18T19:54:51+00:00",
-      "original_words": 600,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [
-        "15-30 seconds"
-      ],
-      "overview": "A side-channel vulnerability in the 1Password browser extension allows malicious websites to infer sensitive user data by observing the autofill menu's behaviour. This flaw enables attackers to reconstruct personal information when the password vault is unlocked.",
-      "details": "The attack exploits the dynamic resizing of the autofill menu, which is rendered within a shadow DOM. By programmatically injecting characters into form fields and measuring fluctuations in the menu's height, an attacker can brute-force sensitive fields character by character. This technique successfully retrieves email addresses, names, and partial credit card details within a short timeframe, as the extension filters suggestions based on user input in real-time.",
-      "conclusion": "Users remain at risk of email address exposure despite recent updates, necessitating manual configuration changes to mitigate the threat. To secure their accounts, individuals should disable the autofill suggestions for emails and usernames within the extension settings immediately.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1password.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
       "id": "0a1b1130d06cea6a",
       "title": "Anthropic’s Offer to Fund Biology Research",
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
@@ -1445,6 +1332,55 @@
       "details": "The programme requires grant recipients to report both successful and negative experimental results within six months to qualify for continued funding. Critics argue this structure effectively turns human scientists into outsourced labour, allowing Anthropic to harvest proprietary tactile knowledge and experimental data to refine its private AI models. By centralising the feedback loop, the company gains significant intellectual leverage over the scientific process while keeping its underlying model architecture and filtering methodologies opaque.",
       "conclusion": "This model risks centralising control over scientific discovery and creating vendor lock-in for academic institutions. Researchers must negotiate for open-source alternatives and public data sovereignty to ensure that AI-driven biological advancements remain a public good rather than a proprietary asset.",
       "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "fde318c80e4b4db0",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-23T10:29:47+00:00",
+      "original_words": 184,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [
+        "nearly 100% current code contribution"
+      ],
+      "overview": "Anthropic has achieved a near-total automation of its internal software development lifecycle using the Claude Code agent. This transition marks a significant shift from human-authored code to AI-generated systems within the organisation's production environment.",
+      "details": "The adoption of Claude Code accelerated rapidly, moving from a low single-digit percentage of merged code in early 2025 to nearly 100% within fifteen months. This shift has rendered traditional long-term roadmapping obsolete, as the team transitioned from six-month planning cycles to an agile, iterative process that focuses on immediate development needs rather than static, multi-month projections.",
+      "conclusion": "This development signals a software singularity where AI agents autonomously manage complex engineering workflows, fundamentally altering the role of human developers. Organisations must now prioritise integrating autonomous coding agents into their operational pipelines to maintain competitive velocity as manual coding becomes increasingly redundant.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "09e764d8e7ce7bb5",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-22T23:58:27+00:00",
+      "original_words": 159,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [
+        "7 million flights"
+      ],
+      "overview": "The integration of OpenTelemetry into Datasette provides a robust framework for monitoring and debugging database performance. This capability allows developers to visualise execution paths and identify latency bottlenecks within complex SQL queries.",
+      "details": "By utilising the datasette-otel-viewer plugin, developers can perform local debugging of traces to pinpoint inefficient query execution. The implementation supports exporting telemetry data via OTLP endpoints or directly to file formats such as JSON and Parquet, facilitating analysis on datasets containing 7 million records. This diagnostic approach enables the precise identification of missing indexes that cause significant performance degradation in large-scale data dashboards.",
+      "conclusion": "Adopting OpenTelemetry for SQL performance monitoring is essential for maintaining operational efficiency in data-intensive applications. Implementing these tracing tools allows for proactive database optimisation, ensuring that query latency remains within acceptable thresholds as data volumes scale.",
+      "images": [
+        {
+          "url": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
+          "caption": ""
+        }
+      ],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
@@ -1583,6 +1519,26 @@
           "caption": ""
         }
       ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "521b7c3410a36b94",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-21T04:55:00+00:00",
+      "original_words": 209,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "The safehttpx library provides a robust mechanism for executing user-initiated HTTP requests within web applications while mitigating critical security vulnerabilities. It addresses the inherent risks associated with fetching external URLs by implementing defensive layers against common exploitation techniques.",
+      "details": "The library is specifically engineered to neutralise server-side request forgery attacks, such as unauthorised access to cloud metadata endpoints. It further incorporates safeguards against resource exhaustion caused by maliciously large payloads or tarpit URLs designed to induce latency. Additionally, the implementation includes protections against DNS rebinding, ensuring that resolved addresses remain consistent throughout the request lifecycle by preventing malicious switching between initial validation and final execution.",
+      "conclusion": "Adopting safehttpx is essential for developers handling untrusted user input to prevent server compromise and resource depletion. Implementing these hardened request patterns is a critical operational requirement for maintaining secure infrastructure when proxying external content.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     }
