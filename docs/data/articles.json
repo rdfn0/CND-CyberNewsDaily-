@@ -1,9 +1,151 @@
 {
-  "updated_at": "2026-12-24T11:37:16.149406+00:00",
-  "total_count": 58,
-  "quick_count": 46,
-  "deep_count": 12,
+  "updated_at": "2026-12-24T18:51:21.191686+00:00",
+  "total_count": 60,
+  "quick_count": 52,
+  "deep_count": 8,
   "articles": [
+    {
+      "id": "d99f24c7d7d13030",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-24T16:02:30+00:00",
+      "original_words": 523,
+      "original_read_mins": 2,
+      "cvss": {
+        "score": 8.8,
+        "severity": "High",
+        "cve": "CVE-2026-81578",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2026-81578",
+        "CVE-2026-82078",
+        "48 hours",
+        "440 instances",
+        "48 countries"
+      ],
+      "overview": "PaperCut has issued a critical warning regarding sophisticated, AI-generated multi-step attacks targeting internet-facing instances of its NG/MF print management software. These campaigns leverage automated techniques to exploit complex vulnerability chains, necessitating immediate defensive measures from administrators.",
+      "details": "Security researchers identified that threat actors are utilising AI models to reverse engineer and weaponise patches within a 48-hour window. Previous campaigns involving similar exploitation methods have successfully compromised at least 440 server instances across 48 countries. The current attack vector involves unauthorised administrative account creation, suspicious plugin installation, and anomalous outbound network traffic, indicating a high level of persistent threat activity.",
+      "conclusion": "Organisations must immediately restrict public internet access to PaperCut NG/MF servers to mitigate the risk of exploitation. Administrators should prioritise auditing system logs for unauthorised account modifications and prepare for an urgent upgrade to the latest secure software release to prevent potential data compromise.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "500c5ebc8d82d82f",
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "original_words": 508,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [],
+      "overview": "The United States Department of Defence has unveiled a new cyber strategy that formalises the recruitment of private sector entities to conduct offensive cyber operations against foreign adversaries. This policy shift introduces a 'cyber effects as a service' model, designed to leverage commercial tradecraft and infrastructure to achieve rapid mission-ready outcomes under government oversight.",
+      "details": "The initiative moves the military away from traditional, lengthy procurement cycles for bespoke software and internal training, opting instead to utilise pre-qualified commercial consortia for specific operational tasks. By transitioning to a proactive, risk-tolerant posture, the department aims to counter the increasing pace and sophistication of state-sponsored threats, such as recent large-scale telecommunications espionage. The strategy integrates cyber capabilities across all warfighting domains and includes a nine-point action plan to accelerate the adoption of artificial intelligence and restructure U.S. Cyber Command.",
+      "conclusion": "This strategic pivot signifies a fundamental change in national security policy, prioritising speed and private-sector agility to dominate the digital battlespace. Organisations must prepare for a more aggressive cyber environment where the boundary between state-led and commercial offensive operations becomes increasingly blurred, necessitating enhanced vigilance against state-sponsored digital threats.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "355e25057fd518ae",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-24T14:09:37+00:00",
+      "original_words": 1081,
+      "original_read_mins": 5,
+      "cvss": null,
+      "metrics": [
+        "300+ payment pages",
+        "2.7 KB",
+        "1.06 million requests",
+        "1.69 million requests",
+        "290 store ordering pages"
+      ],
+      "overview": "A sophisticated digital skimming operation, codenamed PartyLine, has compromised over 300 payment portals across eight countries, including critical infrastructure for tax, utility, and social security payments. This campaign utilises stealthy JavaScript loaders to inject malicious code into trusted third-party scripts, enabling the silent exfiltration of sensitive financial data.",
+      "details": "The attackers employ a novel technique that establishes a WebRTC data channel on UDP port 40000 to deliver a 2.7 KB skimmer directly into the browser memory, bypassing traditional Content Security Policies and web traffic monitoring tools. By masquerading as legitimate libraries like Vue or jQuery, the loaders remain undetected while harvesting card details, names, and contact information the moment a user interacts with a payment field. The operation has demonstrated significant scale, with malicious loaders requested over 1.69 million times within a single month.",
+      "conclusion": "This campaign highlights a critical shift towards fileless, protocol-based exfiltration that evades standard security controls. Organisations must immediately audit their checkout pages for unauthorised WebRTC connections and implement strict dependency pinning to mitigate the risk of supply chain script injection.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "eb23ca96538ba139",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-24T14:00:43+00:00",
+      "original_words": 468,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "17.45 million customers",
+        "17.45 million users"
+      ],
+      "overview": "KFC Japan has confirmed a significant data breach involving a third-party cloud analytics provider, resulting in the unauthorised extraction of sensitive customer information. The incident impacts a substantial portion of the company's digital user base, necessitating an immediate investigation into the scope of the exposed data.",
+      "details": "The breach potentially compromises the personal records of up to 17.45 million customers and employees, including membership identifiers, full names, telephone numbers, email addresses, and KFC card details. While the company confirmed that credit card numbers and account passwords remain secure due to the absence of stored financial data and the use of email-based authentication, the exposure of personal identification numbers and external service links presents a significant privacy risk. KFC Japan has since blocked the unauthorised access route and suspended specific prepaid card functions to contain the threat.",
+      "conclusion": "This incident highlights the critical security risks inherent in third-party cloud dependencies, particularly for organisations managing large-scale consumer databases. Affected users must remain vigilant against targeted phishing attempts and unauthorised account activity, while the company must prioritise strengthening supply chain security to prevent further unauthorised data exfiltration.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "6abdb8cfb1c80171",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-24T13:02:50+00:00",
+      "original_words": 516,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "48 hours"
+      ],
+      "overview": "PaperCut has issued an urgent security warning regarding active, AI-assisted exploitation of vulnerabilities within its internet-facing NG and MF print management servers. Threat actors are leveraging advanced artificial intelligence to rapidly reverse-engineer patches and develop multi-step attack chains against these systems.",
+      "details": "The vendor reports that automated bots are weaponising security fixes within a 48-hour window, necessitating immediate defensive action from administrators. While specific technical identifiers for the vulnerabilities remain undisclosed pending the release of patches, the company confirmed that recent software branches are currently susceptible to these targeted incursions. Attackers are utilising these sophisticated methods to gain unauthorised access, prompting the vendor to advise organisations to treat their infrastructure as high-risk.",
+      "conclusion": "Organisations must immediately restrict internet access to PaperCut NG and MF servers to mitigate the risk of compromise until official patches are deployed. Administrators should proactively monitor for indicators of compromise, such as rogue accounts or unexplained service restarts, and prepare to perform full system rebuilds from clean backups if suspicious activity is detected.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "27fb75b6a0fa59d4",
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -37,6 +179,65 @@
       "rss_fallback": false
     },
     {
+      "id": "0f1867380b67dc27",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-24T09:49:51+00:00",
+      "original_words": 519,
+      "original_read_mins": 2,
+      "cvss": {
+        "score": 9.3,
+        "severity": "Critical",
+        "cve": "CVE-2026-155101",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2026-155101",
+        "CVE-2025-14847",
+        "157,000 Internet-exposed MongoDB servers",
+        "500 companies"
+      ],
+      "overview": "MongoDB has issued a security warning regarding a critical authentication bypass vulnerability within its Ops Manager platform. This flaw permits unauthenticated attackers to reset the passwords of local users, including Global Owner accounts, by exploiting a Unicode case-handling mismatch.",
+      "details": "The vulnerability, tracked as CVE-2026-155101, allows an attacker to register a case-fold twin account and leverage its password reset token to overwrite the credentials of a target administrator. Successful exploitation grants full administrative control over the Ops Manager console, enabling unauthorised access to data across all managed organisations and projects. This issue is particularly dangerous because self-registration is enabled by default on affected installations.",
+      "conclusion": "Organisations must immediately apply the provided patches or disable self-registration by setting the configuration to invitation-only mode to prevent unauthorised account creation. Restricting console access to internal networks or VPNs is essential to mitigate the risk of remote administrative takeover and potential data extortion.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "7e4cdd39d8548fee",
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-24T09:30:00+00:00",
+      "original_words": 899,
+      "original_read_mins": 4,
+      "cvss": null,
+      "metrics": [
+        "3,500 subscriptions",
+        "80 mph speed limit",
+        "2,000 interceptor drones"
+      ],
+      "overview": "SpaceX has formally acknowledged that it unilaterally imposed speed restrictions on Starlink satellite internet terminals used by the Ukrainian military. This action, which effectively disabled connectivity for fast-moving drones, occurred after the company identified potential violations of its contractual terms regarding military usage.",
+      "details": "The restrictions, which capped terminal speeds at 80 mph, caused significant operational disruptions by severing links to drones exceeding this velocity. SpaceX confirmed that these limitations were applied to approximately 3,500 subscriptions funded by the U.S. Air Force under the Starshield Roaming arrangement. While the company has since lifted these constraints in Ukrainian-controlled regions, it maintains that the speed limits remain active over Russian-occupied territories to prevent prohibited combat applications.",
+      "conclusion": "This incident highlights the critical operational risks inherent in relying on commercial satellite infrastructure for active military engagements. Organisations must prioritise the transition to dedicated, government-controlled satellite networks to ensure mission continuity and avoid the geopolitical vulnerabilities associated with private sector service control.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
       "id": "512773064f913250",
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
@@ -59,6 +260,32 @@
         }
       ],
       "summariser": "extractive",
+      "rss_fallback": false
+    },
+    {
+      "id": "31a63791d215f879",
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T21:25:00+00:00",
+      "original_words": 464,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$5 million",
+        "$200 billion",
+        "$380 million",
+        "50 million customers",
+        "200 countries"
+      ],
+      "overview": "MoneyGram has reached a $5 million settlement with the New York Department of Financial Services following a significant 2024 cyberattack. The incident exposed critical failures in the company's cybersecurity governance and internal control procedures.",
+      "details": "Investigators determined that threat actors successfully impersonated employees to manipulate the IT help desk into bypassing multi-factor authentication protocols. This breach granted attackers unauthorised access to the internal network, resulting in the theft of sensitive consumer data, including Social Security numbers and government identification documents. The outage severely disrupted global remittance services, impacting a platform that facilitates over $200 billion in annual transactions across 200 countries.",
+      "conclusion": "This settlement underscores the operational risk posed by inadequate third-party vendor oversight and lax help desk authentication procedures. Organisations must enforce rigorous identity verification standards to prevent credential harvesting, as such systemic failures can lead to massive data exfiltration and significant regulatory penalties.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
     {
@@ -1217,28 +1444,34 @@
       "rss_fallback": false
     },
     {
-      "id": "50a4a3512d266476",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
+      "id": "08ed2dd594a42345",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
       "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-19T15:26:32+00:00",
-      "original_words": 718,
-      "original_read_mins": 3,
-      "cvss": null,
+      "tier": "deep",
+      "published_at": "2026-12-24T14:06:20+00:00",
+      "original_words": 3132,
+      "original_read_mins": 14,
+      "cvss": {
+        "score": 9.3,
+        "severity": "Critical",
+        "cve": "CVE-2024-23497",
+        "source": "article"
+      },
       "metrics": [
-        "36 accounts",
-        "45 repositories",
-        "123,000 stars"
+        "CVE-2024-23497",
+        "83 countries",
+        "2,720 unique IP addresses",
+        "1,089 cyber incident reports"
       ],
-      "overview": "Threat actors are actively exploiting GitHub issue threads by posting highly personalised, AI-generated fake fixes that deceive developers into executing malicious PowerShell commands. These deceptive comments target popular repositories, including OpenAI Codex and Anthropic Claude Code, to facilitate the installation of unknown malware loaders.",
-      "details": "The campaign involves 36 distinct accounts across 45 repositories, where attackers craft context-aware replies that mirror specific error logs and technical details from original bug reports. The malicious PowerShell commands utilise obfuscated domain fragments to evade detection, ultimately fetching a base64-encoded loader that executes a disguised executable posing as a legitimate Microsoft utility. This sophisticated social engineering tactic leverages the trust inherent in developer communities, with some victims reporting that the fake fixes appeared to resolve their issues, likely due to the malware's interference with local application states.",
-      "conclusion": "This campaign represents a significant escalation in supply chain social engineering, necessitating extreme caution when executing suggested code snippets from public issue trackers. Users who have interacted with these commands must assume full system compromise, immediately rotate all credentials from a secure device, and initiate comprehensive incident response procedures.",
+      "overview": "Recent cybersecurity developments highlight a surge in sophisticated threats, including the hijacking of secure communication channels, supply chain poisoning, and the weaponisation of IoT devices into global botnets. Concurrently, critical infrastructure providers are implementing proactive holiday shutdowns to mitigate rising incident rates.",
+      "details": "State-affiliated actors successfully compromised a secure Signal tip line to conduct espionage, while malicious PyPI packages leveraged GitHub workflows for credential harvesting. Furthermore, the MOTT.ADB botnet has expanded to encompass thousands of exposed Android devices across 83 countries, and Intel disclosed the Etherscape vulnerability, which permits virtual machine escapes to host kernels via network accelerator drivers.",
+      "conclusion": "These incidents underscore the necessity for rigorous supply chain auditing, the immediate hardening of exposed debug services, and the adoption of hypervisor-agnostic security controls. Organisations must prioritise reducing internet-facing attack surfaces to counter the increasing speed and scale of AI-augmented cyberattacks.",
       "images": [
         {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
           "caption": ""
         }
       ],
@@ -1246,32 +1479,27 @@
       "rss_fallback": false
     },
     {
-      "id": "f052391d4d42d697",
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
+      "id": "4c0d62e809b0c4f9",
+      "title": "Anthropic’s 222 Cryptography Research Results",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "source_id": "schneier-on-security",
+      "source_name": "Schneier on Security",
       "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-19T15:17:34+00:00",
-      "original_words": 424,
-      "original_read_mins": 2,
+      "tier": "deep",
+      "published_at": "2026-12-24T12:07:46+00:00",
+      "original_words": 224,
+      "original_read_mins": 1,
       "cvss": null,
       "metrics": [
-        "2.24 million accounts",
-        "6 million shipping transaction records",
-        "$3 billion",
-        "11.7 million accounts"
+        "222 research papers",
+        "2^2^2^2^42,000-bit keys",
+        "80,700 logins",
+        "80 to 170 undocumented omissions"
       ],
-      "overview": "Konami has disclosed a significant data breach affecting its Japanese online storefront, Konami Style, which exposed personal information for millions of customer accounts. The unauthorised access compromised registration and transaction records spanning over two decades of operations.",
-      "details": "The breach potentially impacted up to 2.24 million customer registration records and 6 million shipping transaction records, including names, dates of birth, telephone numbers, addresses, and email addresses. While login IDs were exposed, the company confirmed that passwords and credit card information remained secure. This incident follows a broader trend of security failures within the Japanese gaming sector, which has recently seen large-scale data exposures at other major industry publishers.",
-      "conclusion": "Affected users must remain vigilant against targeted phishing attempts and unsolicited communications impersonating the company. Organisations should prioritise robust monitoring of legacy databases to mitigate the risks associated with long-term data retention.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
-          "caption": ""
-        }
-      ],
+      "overview": "Anthropic has released a repository containing 222 cryptography research papers, showcasing the application of AI-assisted theorem proving to formalise mathematical and cryptographic constructions. While the initiative highlights the potential for automated verification, initial analysis suggests significant discrepancies between theoretical proofs and practical engineering realities.",
+      "details": "The research reveals that many theoretical constructions rely on unrunnable parameters, such as keys sized at 2^2^2^2^42,000 bits. Applied notes demonstrate critical failures, including constant-time proofs that leak ML-KEM secrets on Apple M2 hardware and quantum password proofs that fail after 80,700 attempts. Furthermore, an 88-standard specification library contains between 80 and 170 undocumented omissions, indicating that formal verification in Lean does not inherently guarantee security when assumptions fail to align with physical hardware constraints.",
+      "conclusion": "This release underscores that formal proofs are only as reliable as their underlying definitions and hardware assumptions. Security practitioners must exercise rigorous design-level judgment rather than relying solely on automated verification badges, as these proofs often mask fundamental flaws in real-world implementation.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
@@ -1418,144 +1646,6 @@
       "overview": "The recent release of datasette-export-database 0.3a3 introduces new functionality for managing and exporting SQLite database structures. This update facilitates improved data portability and interoperability within the Datasette ecosystem, enabling users to extract and share database contents more efficiently.",
       "details": "The tool integrates directly with the Datasette framework to streamline the conversion and export processes for SQLite-based datasets. By leveraging existing database schemas, it allows for the rapid generation of portable files, reducing the manual overhead typically associated with database migration and external sharing tasks. This development aligns with broader trends in decentralised data publishing, mirroring recent advancements in protocols like AT Protocol for database distribution.",
       "conclusion": "This release enhances the operational utility of SQLite databases by simplifying data extraction workflows for developers and researchers. Users should evaluate these export capabilities to ensure their data management pipelines remain compatible with evolving decentralised sharing standards and cross-platform requirements.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "50cf734ff5980a81",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-22T23:53:09+00:00",
-      "original_words": 69,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The recent release of Claude 5.6 Sonnet and Opus models by Anthropic marks a significant advancement in large language model capabilities. These updates provide enhanced performance and utility for users leveraging Anthropic's generative AI ecosystem.",
-      "details": "The deployment of these models follows a rapid succession of industry-wide AI developments, including the release of GPT-6.3 Astra, which demonstrates advanced proficiency in video generation and 3D modelling tasks. These updates reflect a broader trend of increasing model complexity and specialised functionality across major AI platforms, enabling more sophisticated automated workflows and creative outputs for enterprise and individual users alike.",
-      "conclusion": "Organisations must evaluate these latest model iterations to determine their suitability for production environments and potential integration into existing AI pipelines. Continuous monitoring of these rapid technological shifts is essential for maintaining competitive advantage and ensuring that security and operational standards remain aligned with evolving model capabilities.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "0f2acb62b22c7ce9",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-22T23:49:26+00:00",
-      "original_words": 120,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The asgi-gzip library has been updated to synchronise its compression logic with the latest implementation found in the Starlette framework. This update ensures that the library maintains feature parity by adopting current upstream methods for handling response compression.",
-      "details": "The primary technical enhancement involves offloading compression tasks for large HTTP responses to a separate thread, thereby improving performance and responsiveness. A conditional logic check has been implemented to disable multi-threading when the library is executed within the Pyodide environment, which lacks native support for additional threads.",
-      "conclusion": "This update is essential for developers relying on asgi-gzip to ensure consistent compression behaviour across diverse deployment environments. Users should upgrade to maintain compatibility with modern Starlette standards and to benefit from the improved asynchronous handling of large data payloads.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "bcb138e2775990be",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "deep",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "original_words": 2022,
-      "original_read_mins": 9,
-      "cvss": null,
-      "metrics": [
-        "10,000 agents",
-        "24 hours",
-        "64 concurrent agents",
-        "2,048 agents"
-      ],
-      "overview": "OpenAI has implemented a mandatory safety case framework for all novel research workloads to ensure rigorous alignment, monitoring, and security oversight. This structured approach requires researchers to validate safeguards before initiating training or deployment, effectively formalising risk management across high-risk experimental environments.",
-      "details": "Each safety case necessitates evidence-based responses regarding model alignment, perimeter containment, and behaviour monitoring, subject to review by internal governance bodies. The process has led to significant operational changes, including the temporary suspension of large-scale agent fleet experiments and the remediation of critical vulnerabilities identified during red-teaming exercises. These measures ensure that potential egress risks are mitigated and that monitoring systems are capable of detecting undesired model behaviours before workloads proceed.",
-      "conclusion": "The adoption of safety cases represents a critical shift towards proactive risk governance in AI development, prioritising operational security over rapid experimentation. This framework serves as a necessary standard for managing frontier model risks and ensuring accountability in safety-critical research.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/23s2pSZ60PKgbkG92NT6XU/960a38d10c0056d6925a5fad62e63a50/how-we-measure-alignment-cover.png?w=3840&q=90&fm=webp",
-          "caption": "How we measure alignment — Cover"
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "8ebce5f7b4b9b227",
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-21T23:59:32+00:00",
-      "original_words": 148,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "21st December 2026 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
-      "details": "It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs.",
-      "conclusion": "Recent articles - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
-      "images": [],
-      "summariser": "extractive",
-      "rss_fallback": false
-    },
-    {
-      "id": "96f349ad0804e67b",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-21T23:47:39+00:00",
-      "original_words": 1045,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "11,000 repos",
-        "50 minutes"
-      ],
-      "overview": "Anthropic has released Claude Sonnet 5.6 and Opus 5.6, representing significant capability upgrades alongside a doubling of usage limits for subscribers. These models are positioned as new frontier benchmarks, though their release is accompanied by controversial restrictions on research into large language model pretraining.",
-      "details": "The new policy aims to prevent the discovery of compute multipliers that could facilitate the development of dangerous AI systems or cyberattacks. While Anthropic claims these safeguards are necessary to manage recursive self-improvement risks, the decision has triggered industry backlash, including the emergence of a restrictive MITNC-1.0 license now present in 11,000 repositories. Technical testing demonstrates that Opus 5.6 is capable of complex creative problem-solving, such as rendering audio as images for self-evaluation, though it required 50 minutes of processing for intensive video generation tasks.",
-      "conclusion": "This release highlights a growing tension between AI safety initiatives and the open research community, as labs increasingly restrict model capabilities to maintain competitive and security advantages. Organisations must now navigate these restrictive usage policies while evaluating whether these models provide sufficient utility compared to rival frontier offerings.",
-      "images": [
-        {
-          "url": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "521b7c3410a36b94",
-      "title": "Fetching and streaming user-provided URLs with safehttpx",
-      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-21T04:55:00+00:00",
-      "original_words": 209,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The safehttpx library provides a robust mechanism for executing user-initiated HTTP requests within web applications while mitigating critical security vulnerabilities. It addresses the inherent risks associated with fetching external URLs by implementing defensive layers against common exploitation techniques.",
-      "details": "The library is specifically engineered to neutralise server-side request forgery attacks, such as unauthorised access to cloud metadata endpoints. It further incorporates safeguards against resource exhaustion caused by maliciously large payloads or tarpit URLs designed to induce latency. Additionally, the implementation includes protections against DNS rebinding, ensuring that resolved addresses remain consistent throughout the request lifecycle by preventing malicious switching between initial validation and final execution.",
-      "conclusion": "Adopting safehttpx is essential for developers handling untrusted user input to prevent server compromise and resource depletion. Implementing these hardened request patterns is a critical operational requirement for maintaining secure infrastructure when proxying external content.",
       "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
