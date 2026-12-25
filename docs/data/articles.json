@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T18:51:21.191686+00:00",
+  "updated_at": "2026-12-25T00:19:34.766187+00:00",
   "total_count": 60,
-  "quick_count": 52,
-  "deep_count": 8,
+  "quick_count": 53,
+  "deep_count": 7,
   "articles": [
     {
       "id": "d99f24c7d7d13030",
@@ -284,6 +284,30 @@
       "overview": "MoneyGram has reached a $5 million settlement with the New York Department of Financial Services following a significant 2024 cyberattack. The incident exposed critical failures in the company's cybersecurity governance and internal control procedures.",
       "details": "Investigators determined that threat actors successfully impersonated employees to manipulate the IT help desk into bypassing multi-factor authentication protocols. This breach granted attackers unauthorised access to the internal network, resulting in the theft of sensitive consumer data, including Social Security numbers and government identification documents. The outage severely disrupted global remittance services, impacting a platform that facilitates over $200 billion in annual transactions across 200 countries.",
       "conclusion": "This settlement underscores the operational risk posed by inadequate third-party vendor oversight and lax help desk authentication procedures. Organisations must enforce rigorous identity verification standards to prevent credential harvesting, as such systemic failures can lead to massive data exfiltration and significant regulatory penalties.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "2acac6b73ab1058d",
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T20:00:00+00:00",
+      "original_words": 733,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "488,000 residents in Omaha",
+        "150,000 residents in Douglas County",
+        "6 days ransom deadline"
+      ],
+      "overview": "The City of Omaha and Douglas County have confirmed a significant ransomware attack by the INC gang, resulting in the theft of sensitive resident data and widespread disruption to municipal services. Simultaneously, multiple U.S. states, including Kansas, Missouri, and Maryland, have declared states of emergency following coordinated cyberattacks targeting unemployment insurance systems.",
+      "details": "The Omaha incident, which began in mid-December, compromised data belonging to nearly 500,000 residents and crippled critical police and government network infrastructure. In parallel, a separate wave of AI-powered attacks has impacted over thirty states, specifically targeting unemployment benefit platforms. In Kansas alone, these intrusions resulted in the exfiltration of Social Security numbers for claims filed over an eight-year period, leaving thousands of citizens unable to access essential financial benefits.",
+      "conclusion": "These concurrent attacks highlight a severe escalation in the targeting of public sector infrastructure, necessitating a shift toward federal-level disaster response coordination between CISA and FEMA. Municipalities and state agencies must prioritise the hardening of legacy systems and implement robust data protection measures to mitigate the cascading operational and privacy risks posed by sophisticated ransomware syndicates.",
       "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
@@ -1444,6 +1468,31 @@
       "rss_fallback": false
     },
     {
+      "id": "8fa5dc6547451b69",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-24T22:58:15+00:00",
+      "original_words": 137,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "The dbshare.town platform introduces a decentralised method for publishing and sharing SQLite databases by leveraging the AT Protocol, the underlying technology powering the Bluesky social network. This approach facilitates seamless data distribution without requiring the service operator to host the actual database files.",
+      "details": "By integrating with Datasette Lite, the service enables users to publish structured data directly to the AT Protocol ecosystem. This architecture shifts the storage burden away from the central service provider, as the protocol handles the decentralised propagation of the database content. Consequently, the platform functions as a discovery and interface layer rather than a traditional centralised hosting repository, ensuring that data remains accessible through the distributed network infrastructure.",
+      "conclusion": "This model represents a significant shift toward decentralised data sharing, reducing operational costs and infrastructure dependencies for developers. Organisations should evaluate this protocol-based approach as a viable alternative for lightweight, distributed data publication that prioritises user-controlled hosting over traditional server-side management.",
+      "images": [
+        {
+          "url": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
       "id": "08ed2dd594a42345",
       "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
       "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
@@ -1600,53 +1649,6 @@
           "caption": "A Sonnet for Another Machine, in white text over peach and violet abstract floral artwork."
         }
       ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "09e764d8e7ce7bb5",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-22T23:58:27+00:00",
-      "original_words": 159,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [
-        "7 million flights"
-      ],
-      "overview": "The integration of OpenTelemetry into Datasette provides a robust framework for monitoring and debugging database performance. This capability allows developers to visualise execution paths and identify latency bottlenecks within complex SQL queries.",
-      "details": "By utilising the datasette-otel-viewer plugin, developers can perform local debugging of traces to pinpoint inefficient query execution. The implementation supports exporting telemetry data via OTLP endpoints or directly to file formats such as JSON and Parquet, facilitating analysis on datasets containing 7 million records. This diagnostic approach enables the precise identification of missing indexes that cause significant performance degradation in large-scale data dashboards.",
-      "conclusion": "Adopting OpenTelemetry for SQL performance monitoring is essential for maintaining operational efficiency in data-intensive applications. Implementing these tracing tools allows for proactive database optimisation, ensuring that query latency remains within acceptable thresholds as data volumes scale.",
-      "images": [
-        {
-          "url": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "c25c9f08a59442b5",
-      "title": "datasette-export-database 0.3a3",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-22T23:57:20+00:00",
-      "original_words": 69,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The recent release of datasette-export-database 0.3a3 introduces new functionality for managing and exporting SQLite database structures. This update facilitates improved data portability and interoperability within the Datasette ecosystem, enabling users to extract and share database contents more efficiently.",
-      "details": "The tool integrates directly with the Datasette framework to streamline the conversion and export processes for SQLite-based datasets. By leveraging existing database schemas, it allows for the rapid generation of portable files, reducing the manual overhead typically associated with database migration and external sharing tasks. This development aligns with broader trends in decentralised data publishing, mirroring recent advancements in protocols like AT Protocol for database distribution.",
-      "conclusion": "This release enhances the operational utility of SQLite databases by simplifying data extraction workflows for developers and researchers. Users should evaluate these export capabilities to ensure their data management pipelines remain compatible with evolving decentralised sharing standards and cross-platform requirements.",
-      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     }
