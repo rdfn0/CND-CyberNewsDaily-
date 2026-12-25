@@ -1,9 +1,141 @@
 {
-  "updated_at": "2026-12-25T11:36:59.953878+00:00",
+  "updated_at": "2026-12-25T18:46:03.658814+00:00",
   "total_count": 60,
-  "quick_count": 56,
-  "deep_count": 4,
+  "quick_count": 59,
+  "deep_count": 1,
   "articles": [
+    {
+      "id": "b06e0d0936265cd6",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-25T18:28:52+00:00",
+      "original_words": 1220,
+      "original_read_mins": 5,
+      "cvss": {
+        "score": 9.8,
+        "severity": "Critical",
+        "cve": "CVE-2026-0740",
+        "source": "nvd"
+      },
+      "metrics": [
+        "351,000 sites scanned",
+        "54,029 sites targeted for Forminator",
+        "24,995 sites targeted for File Manager",
+        "1,103 publicly accessible attacker files"
+      ],
+      "overview": "A threat actor has leveraged a compromised university firewall to orchestrate a large-scale scanning and exploitation campaign targeting vulnerable WordPress plugins. This operation utilised AI-assisted tooling to automate the identification and compromise of thousands of websites globally.",
+      "details": "The attacker scanned over 351,000 sites, specifically targeting vulnerabilities in plugins such as Contact Form 7, Forminator, and File Manager to deploy Alfa Team web shells. By exploiting 14 distinct vulnerabilities and various unpatched flaws, the operator established persistent remote access, with evidence suggesting the use of AI coding agents to rapidly iterate on attack scripts and bypass security measures.",
+      "conclusion": "This campaign highlights the increasing efficacy of AI-augmented offensive frameworks in scaling web application attacks. Organisations must prioritise automated vulnerability management and robust endpoint monitoring to counter the rapid, relentless nature of these automated intrusion attempts.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "29356c40f4d45a35",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-25T17:19:21+00:00",
+      "original_words": 388,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$80 million",
+        "$86 million",
+        "$85.6 million",
+        "$8.6 billion",
+        "$4.46 billion"
+      ],
+      "overview": "Coinbase recently identified and patched a critical deposit processing vulnerability that allowed unauthorised actors to misappropriate corporate funds. The incident was isolated to the exchange's internal capital, ensuring that customer accounts and broader system integrity remained uncompromised throughout the event.",
+      "details": "The flaw resided within the deposit service logic, which governs the automated crediting of incoming payments, enabling attackers to trigger erroneous withdrawals. On-chain analysis indicates that approximately $85.6 million in assets, primarily stablecoins, were extracted and subsequently converted into 42,454 ether and 18.68 million DAI. While the exchange maintains significant liquidity, including $8.6 billion in cash reserves and $4.46 billion in customer custodial funds, this breach highlights the systemic risks inherent in automated financial processing services.",
+      "conclusion": "This incident underscores the necessity for rigorous validation of automated deposit reconciliation logic to prevent direct financial loss. Organisations must prioritise the decoupling of internal treasury operations from public-facing transaction services to mitigate the impact of potential logic flaws.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "6db379bbc81eb79d",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-25T15:53:47+00:00",
+      "original_words": 868,
+      "original_read_mins": 4,
+      "cvss": {
+        "score": 7.2,
+        "severity": "High",
+        "cve": "CVE-2021-21311",
+        "source": "nvd"
+      },
+      "metrics": [
+        "100 million pulls",
+        "CVE-2021-21311"
+      ],
+      "overview": "Adminer has released a critical security update to address a pre-authentication remote code execution vulnerability that allows unauthenticated visitors to execute arbitrary code on web servers. This flaw stems from improper handling of database connection strings within the PostgreSQL driver, bypassing standard login authentication mechanisms.",
+      "details": "The vulnerability exploits a NUL byte injection in the database name parameter, which manipulates connection options to force OpenSSL to load malicious program libraries. This attack vector is effective when the pdo_pgsql driver is present and the server allows outbound connections to attacker-controlled hosts. Although the maintainer released a patch, the official Docker image remained vulnerable at the time of disclosure, as the latest tags continued to point to unpatched builds despite over 100 million total image pulls.",
+      "conclusion": "Organisations must manually verify their container versions and replace deployed PHP files, as standard image updates may not immediately resolve the risk. Given the potential for persistent web directory tampering, administrators should conduct integrity checks on existing files and rotate all database credentials exposed during the period of vulnerability.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "70af9ebc88de0d38",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-25T15:21:32+00:00",
+      "original_words": 636,
+      "original_read_mins": 3,
+      "cvss": {
+        "score": 7.0,
+        "severity": "High",
+        "cve": "CVE-2026-159651",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2026-159651",
+        "4KB"
+      ],
+      "overview": "Google security researchers have identified a malicious backdoor embedded within the Anacron utility, a tool used for scheduling tasks on Linux systems. This vulnerability allows an attacker with limited system access to escalate their privileges to root level.",
+      "details": "The backdoor, tracked as CVE-2026-159651, was introduced through a deceptive commit that claimed to improve integrity verification but instead concealed malicious logic across configuration parsing and job execution functions. The mechanism triggers when a specific 4KB file is detected in the /tmp directory, prompting the utility to decode a Base64-encoded string and execute the resulting payload with root privileges. This compromise affected specific versions of Debian, Ubuntu, and Kali Linux, potentially exposing systems to arbitrary command execution by unprivileged users.",
+      "conclusion": "Organisations running affected Linux distributions must immediately update their Anacron packages to the latest patched versions to eliminate this privilege escalation vector. Administrators should also conduct thorough audits of their systems for any unauthorised files in the /tmp directory to ensure no exploitation has occurred.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "1a034c3c76a420e8",
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -372,6 +504,34 @@
       "rss_fallback": false
     },
     {
+      "id": "bad2fc5bfb10b555",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T20:19:22+00:00",
+      "original_words": 370,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "1,089 cyber incident reports",
+        "70% increase in cyber incidents"
+      ],
+      "overview": "Multiple Australian federal agencies are proactively suspending non-essential online services during the holiday period to mitigate cybersecurity risks. This strategic measure follows official guidance from the Australian Signals Directorate, which advises critical infrastructure operators to reduce their internet-facing attack surface while IT staffing levels are reduced.",
+      "details": "The Australian Securities and Investments Commission and the Department of Employment and Workplace Relations are among the entities taking systems offline, impacting corporate registrations, recruitment portals, and vocational training services. This decision is informed by a significant rise in cyber incident reports, which increased by 70% compared to the previous year. Agencies are implementing an 'assume breach' posture, which includes blocking unknown traffic and lowering thresholds for suspicious activity to prevent potential exploitation during the holiday window.",
+      "conclusion": "These planned outages represent a defensive posture designed to protect sensitive government data when monitoring capabilities are constrained. Organisations should adopt similar risk-reduction strategies by isolating non-essential systems and tightening traffic filtering protocols to maintain security integrity during periods of reduced operational oversight.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
       "id": "2acac6b73ab1058d",
       "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
       "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
@@ -656,6 +816,36 @@
       "details": "The breach specifically targeted the Cegid Relations Bancaires and Cegid Serveur Bancaire services, which act as conduits for bank statements and payment orders. Fintech firm Qonto reported that approximately 22,000 of its customers, representing 3% of its user base, were impacted by low-value testing attempts conducted through the compromised connection. While Qonto's internal systems remained secure, the incident highlights the systemic risk posed by third-party financial software providers.",
       "conclusion": "This event underscores the critical vulnerability of supply chain dependencies within the financial sector, where a single service provider failure can trigger widespread operational disruption. Organisations must prioritise rigorous security audits of third-party integrations and implement robust monitoring to detect anomalous account activity originating from external software links.",
       "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "afe66a280596cf9f",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-23T13:54:39+00:00",
+      "original_words": 601,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "10 accounts",
+        "43,000 accounts",
+        "11.7 million customers",
+        "575 old purchases"
+      ],
+      "overview": "The indie game marketplace itch.io has disclosed a significant data breach involving the theft of account information and source code from a legacy server. The incident specifically impacts user data and purchase records associated with accounts registered prior to April 2015.",
+      "details": "Attackers utilised stolen credentials to access profile details, game lists, and earnings information, while also compromising 10 accounts via legacy email verification links. The breach exposed usernames, email addresses, bcrypt-hashed passwords, and sensitive financial records, including partial payment card numbers and bank details for a subset of sellers. In response, the platform invalidated compromised API keys, revoked access tokens, and forced password resets for approximately 43,000 accounts to mitigate further unauthorised activity.",
+      "conclusion": "Users with accounts established before April 2015 must immediately update their credentials and enable two-factor authentication to prevent potential credential stuffing attacks. This incident underscores the critical necessity of decommissioning legacy infrastructure and maintaining robust cryptographic standards to protect historical user data from modern exploitation.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg",
+          "caption": ""
+        }
+      ],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
@@ -1480,183 +1670,27 @@
       "rss_fallback": false
     },
     {
-      "id": "9193ca2e1f6046be",
-      "title": "Senate approves FISA renewal, sending it to Trump",
-      "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-20T16:43:00+00:00",
-      "original_words": 361,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "73-25"
-      ],
-      "overview": "The United States Senate has approved a short-term renewal of Section 702 of the Foreign Intelligence Surveillance Act, authorising the continuation of a significant national security surveillance programme. This legislative action follows an overwhelming approval by the House of Representatives, ensuring the statute remains active as the government prepares for future policy debates.",
-      "details": "The legislation enables the intelligence community to conduct surveillance on non-Americans located overseas, a process that inherently collects data from an unspecified number of American citizens. Although the programme technically lapsed earlier this year, a secretive intelligence court had previously certified its operation until March 2027. The recent vote occurred after intense internal negotiations regarding potential warrant requirements for searching the surveillance database, with executive branch officials committing to future reform discussions.",
-      "conclusion": "This renewal maintains the operational status of critical intelligence gathering capabilities while deferring substantive privacy reforms to future legislative sessions. Organisations and privacy advocates must monitor upcoming certification processes and potential warrant-related amendments to understand the evolving legal constraints on data access and civil liberties.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "3886ac6ee9803454",
-      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-20T16:22:00+00:00",
-      "original_words": 507,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The nomination of Kirsten Davies for the position of National Cyber Director faces significant uncertainty following the adjournment of the 119th Congress. Lawmakers concluded their legislative session without confirming her appointment, leaving the critical leadership role in a state of administrative limbo.",
-      "details": "Senate Republicans attempted to expedite the confirmation process via a parliamentary hotline procedure, but the effort stalled due to potential objections and shifting legislative priorities. Although the Senate Homeland Security Committee previously approved the nomination in a party-line vote, the transition of power to a Democratic majority in January complicates the path forward. Furthermore, the nomination of Michael LoSapio to lead the Cybersecurity and Infrastructure Security Agency has been effectively terminated due to bipartisan opposition regarding his past political statements.",
-      "conclusion": "The failure to confirm these key cybersecurity officials creates a leadership vacuum within federal agencies responsible for national digital defence. Unless the administration secures re-nominations or reconvenes for emergency sessions, the lack of confirmed leadership will likely impede the execution of urgent cybersecurity policy and infrastructure protection strategies.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "b8008332caaf6ce2",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-20T15:26:44+00:00",
-      "original_words": 502,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "$600,000",
-        "$150,000",
-        "100 months"
-      ],
-      "overview": "A hacker has been sentenced to 100 months in prison for collaborating with a Russian state-sponsored group to target critical energy infrastructure in the United States. The individual facilitated cyberattacks against industrial control systems while simultaneously orchestrating a large-scale hotel reservation fraud scheme.",
-      "details": "The perpetrator worked with the Sector16 hacking group to compromise SCADA systems at oil and gas facilities, specifically aiming to cause physical damage, including potential fires and explosions. In a separate operation, he distributed tens of thousands of stolen credentials to exploit travel booking platforms and deployed malware via fraudulent websites to harvest financial data. These coordinated efforts targeted significant operational disruption and illicit financial gain, with documented objectives to inflict $600,000 in infrastructure damage and secure $150,000 through fraudulent booking activities.",
-      "conclusion": "This sentencing underscores the severe national security risks posed by state-aligned actors targeting critical infrastructure. Organisations must prioritise the hardening of industrial control systems and implement robust identity verification to mitigate the threat of credential-based fraud and state-sponsored sabotage.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "ab31e03bd1d23021",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "id": "6808078777b57734",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "tech",
       "tier": "deep",
-      "published_at": "2026-12-25T11:31:54+00:00",
-      "original_words": 139,
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "original_words": 113,
       "original_read_mins": 1,
       "cvss": null,
       "metrics": [],
-      "overview": "This article outlines a streamlined development and deployment workflow for creating Datasette plugins. It demonstrates the practical application of automated tooling to transform raw JSON numerical data into visual inline charts.",
-      "details": "The development process leverages the datasette-plugin cookiecutter template to standardise project structure and ensure compatibility. Integration with GitHub Actions facilitates continuous deployment, while AI-assisted coding via Claude Code accelerates the implementation of specific plugin features. The resulting datasette-sparklines plugin is successfully published to the Python Package Index, enabling immediate integration into existing Datasette environments and web-based instances like Datasette Lite.",
-      "conclusion": "Adopting standardised templates and automated CI/CD pipelines significantly reduces the overhead associated with plugin maintenance and distribution. This methodology provides a scalable framework for developers to extend data exploration capabilities within the Datasette ecosystem efficiently.",
+      "overview": "This report highlights the creative application of advanced generative artificial intelligence to produce complex animated multimedia content. Specifically, it details the use of Claude Opus 5.6 to synthesise a thematic scene featuring a pelican brass band performing for an audience of harbour seals.",
+      "details": "The project demonstrates the evolving capability of large language models to orchestrate multi-layered visual narratives and character-driven animation sequences. By leveraging sophisticated prompt engineering, the system successfully integrated specific environmental elements and hidden interactive components, such as the concealed diva pelican, into a cohesive digital output. This process underscores the increasing proficiency of current generative architectures in handling nuanced creative tasks that require both spatial awareness and thematic consistency.",
+      "conclusion": "The successful execution of this animation illustrates the growing utility of generative models in rapid content creation and digital storytelling workflows. Practitioners should monitor these developments as they indicate a significant shift in the accessibility of high-fidelity animation tools for non-specialist users.",
       "images": [
         {
-          "url": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+          "url": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
           "caption": ""
         }
       ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "8fa5dc6547451b69",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-24T22:58:15+00:00",
-      "original_words": 137,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The dbshare.town platform introduces a decentralised method for publishing and sharing SQLite databases by leveraging the AT Protocol, the underlying technology powering the Bluesky social network. This approach facilitates seamless data distribution without requiring the service operator to host the actual database files.",
-      "details": "By integrating with Datasette Lite, the service enables users to publish structured data directly to the AT Protocol ecosystem. This architecture shifts the storage burden away from the central service provider, as the protocol handles the decentralised propagation of the database content. Consequently, the platform functions as a discovery and interface layer rather than a traditional centralised hosting repository, ensuring that data remains accessible through the distributed network infrastructure.",
-      "conclusion": "This model represents a significant shift toward decentralised data sharing, reducing operational costs and infrastructure dependencies for developers. Organisations should evaluate this protocol-based approach as a viable alternative for lightweight, distributed data publication that prioritises user-controlled hosting over traditional server-side management.",
-      "images": [
-        {
-          "url": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "08ed2dd594a42345",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-24T14:06:20+00:00",
-      "original_words": 3132,
-      "original_read_mins": 14,
-      "cvss": {
-        "score": 9.3,
-        "severity": "Critical",
-        "cve": "CVE-2024-23497",
-        "source": "article"
-      },
-      "metrics": [
-        "CVE-2024-23497",
-        "83 countries",
-        "2,720 unique IP addresses",
-        "1,089 cyber incident reports"
-      ],
-      "overview": "Recent cybersecurity developments highlight a surge in sophisticated threats, including the hijacking of secure communication channels, supply chain poisoning, and the weaponisation of IoT devices into global botnets. Concurrently, critical infrastructure providers are implementing proactive holiday shutdowns to mitigate rising incident rates.",
-      "details": "State-affiliated actors successfully compromised a secure Signal tip line to conduct espionage, while malicious PyPI packages leveraged GitHub workflows for credential harvesting. Furthermore, the MOTT.ADB botnet has expanded to encompass thousands of exposed Android devices across 83 countries, and Intel disclosed the Etherscape vulnerability, which permits virtual machine escapes to host kernels via network accelerator drivers.",
-      "conclusion": "These incidents underscore the necessity for rigorous supply chain auditing, the immediate hardening of exposed debug services, and the adoption of hypervisor-agnostic security controls. Organisations must prioritise reducing internet-facing attack surfaces to counter the increasing speed and scale of AI-augmented cyberattacks.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "4c0d62e809b0c4f9",
-      "title": "Anthropic’s 222 Cryptography Research Results",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-      "source_id": "schneier-on-security",
-      "source_name": "Schneier on Security",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-24T12:07:46+00:00",
-      "original_words": 224,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [
-        "222 research papers",
-        "2^2^2^2^42,000-bit keys",
-        "80,700 logins",
-        "80 to 170 undocumented omissions"
-      ],
-      "overview": "Anthropic has released a repository containing 222 cryptography research papers, showcasing the application of AI-assisted theorem proving to formalise mathematical and cryptographic constructions. While the initiative highlights the potential for automated verification, initial analysis suggests significant discrepancies between theoretical proofs and practical engineering realities.",
-      "details": "The research reveals that many theoretical constructions rely on unrunnable parameters, such as keys sized at 2^2^2^2^42,000 bits. Applied notes demonstrate critical failures, including constant-time proofs that leak ML-KEM secrets on Apple M2 hardware and quantum password proofs that fail after 80,700 attempts. Furthermore, an 88-standard specification library contains between 80 and 170 undocumented omissions, indicating that formal verification in Lean does not inherently guarantee security when assumptions fail to align with physical hardware constraints.",
-      "conclusion": "This release underscores that formal proofs are only as reliable as their underlying definitions and hardware assumptions. Security practitioners must exercise rigorous design-level judgment rather than relying solely on automated verification badges, as these proofs often mask fundamental flaws in real-world implementation.",
-      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     }
