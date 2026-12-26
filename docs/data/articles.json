@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T20:10:43.095207+00:00",
-  "total_count": 57,
-  "quick_count": 53,
+  "updated_at": "2026-12-26T23:43:27.994488+00:00",
+  "total_count": 59,
+  "quick_count": 55,
   "deep_count": 4,
   "articles": [
     {
@@ -370,6 +370,68 @@
       "images": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "959925edd58a1037",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-25T06:53:34+00:00",
+      "original_words": 928,
+      "original_read_mins": 4,
+      "cvss": {
+        "score": 8.1,
+        "severity": "High",
+        "cve": "CVE-2026-114015",
+        "source": "article"
+      },
+      "metrics": [
+        "CVE-2026-114015",
+        "30 days"
+      ],
+      "overview": "A critical certificate validation flaw in Apple's implementation of the BoringSSL library allowed nearby attackers to impersonate device owners via AirDrop. This vulnerability enabled the forced, automatic opening of malicious files without requiring any user interaction, even when AirDrop settings were restricted to contacts only.",
+      "details": "The vulnerability, tracked as CVE-2026-114015, occurred because the system silently ignored malformed certificates, allowing a forged identity to be accepted as a trusted same-account device. By exploiting this TLS handshake failure, attackers could bypass consent prompts to deliver PDFs that triggered secondary exploits, including sandbox escapes and kernel-level compromises. While the primary patch forces a fatal error upon certificate parsing failure, researchers noted that stolen RSA keys stored outside the Secure Enclave remain a persistent risk for account-linked devices.",
+      "conclusion": "Users must immediately apply the latest security updates across all devices linked to their Apple Account to mitigate this impersonation vector. Given that alternative exploitation paths involving stolen credentials persist, users should disable AirDrop entirely on unpatchable hardware and remain vigilant against unexpected file transfers.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "7817774d5d0affaa",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-25T06:09:38+00:00",
+      "original_words": 1167,
+      "original_read_mins": 5,
+      "cvss": null,
+      "metrics": [
+        "46 minutes",
+        "35%",
+        "61 commits"
+      ],
+      "overview": "The Eclipse Adoptium project experienced a significant security breach after compromised bot accounts leaked sensitive CI secrets and manipulated a marketplace listing for Eclipse Temurin 17. This incident highlights critical vulnerabilities in automated supply chain workflows and the risks associated with exposed credentials in public logs.",
+      "details": "Attackers utilised leaked marketplace signing keys to redirect a Linux build download link to an external host for approximately four minutes. Although the archive name and checksum remained unchanged, the breach exposed various credentials, including Artifactory, Docker Hub, and Jenkins tokens, across 11 repositories. Researchers identified 61 commits during the intrusion, noting that the compromised identity held broad contributor rights across the project's Azure subscription.",
+      "conclusion": "Organisations must immediately verify the integrity of any Temurin downloads fetched during the exposure window and enforce strict GPG signature validation. This event underscores the necessity of implementing robust secret masking and restricting CI/CD permissions to prevent automated credential exfiltration.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
           "caption": ""
         }
       ],
