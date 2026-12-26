@@ -1,9 +1,69 @@
 {
-  "updated_at": "2026-12-26T14:56:22.822348+00:00",
+  "updated_at": "2026-12-26T20:10:43.095207+00:00",
   "total_count": 57,
   "quick_count": 53,
   "deep_count": 4,
   "articles": [
+    {
+      "id": "4eab40438d6eb0ba",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-26T16:49:38+00:00",
+      "original_words": 740,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "60 days",
+        "400 Chromebooks",
+        "1.1 million people"
+      ],
+      "overview": "Orlando Health has confirmed that a significant IT disruption across its healthcare network was caused by an ARTEX AI-powered cyberattack. The incident necessitated the proactive disconnection of technology systems to safeguard patient data and operational integrity.",
+      "details": "The ARTEX framework leverages autonomous AI agents to automate vulnerability discovery, privilege escalation, and data exfiltration with minimal human intervention. This surge in AI-driven offensive activity has resulted in a thirty-fold increase in exploit alerts for some organisations, with attackers executing thousands of attempts within minutes. The breach forced Orlando Health to revert to manual paper-based workflows for patient care and imaging services while deploying 400 additional Chromebooks to maintain essential electronic health record access.",
+      "conclusion": "This incident highlights the critical threat posed by high-velocity AI-automated exploitation tools against essential infrastructure. Organisations must urgently prioritise zero-trust security principles and network hardening to mitigate the risk of rapid, large-scale automated breaches.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "7139de57a9bedc75",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-26T15:32:34+00:00",
+      "original_words": 564,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$80 million",
+        "$86 million",
+        "$5.76 million",
+        "$66.79 million",
+        "41,791 ETH"
+      ],
+      "overview": "Coinbase has confirmed that threat actors exploited a deposit processing vulnerability on its platform during Christmas Day to misappropriate corporate funds. The exchange successfully patched the identified bug and maintains that the incident did not compromise customer accounts or broader corporate operations.",
+      "details": "Blockchain analytics indicate that approximately 40 cryptocurrency wallets were involved in the unauthorised withdrawal of over $86 million in assets, primarily consisting of USDC and cbBTC. The stolen capital was subsequently converted into 41,791 ETH and 18.68 million DAI, with some funds traced to deposit addresses at other exchanges. While the company characterises the loss as a small portion of its $8.6 billion in cash reserves, the exploit appears to have been the result of a sophisticated operation prepared over two months.",
+      "conclusion": "This incident highlights the critical risks associated with automated deposit processing logic in high-value financial platforms. Organisations must implement rigorous validation protocols for transaction processing to prevent similar exploitation of corporate liquidity.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "c16b5a12d18b4f18",
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -55,6 +115,66 @@
       "images": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "ae7e46dbea821d3f",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-26T06:46:11+00:00",
+      "original_words": 669,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "32,000 customers",
+        "AES-256-GCM",
+        "RSA-1024"
+      ],
+      "overview": "Australian retailer Supré has confirmed a significant data breach involving a WebRTC-based digital skimming attack that compromised the payment information of over 32,000 customers. The malicious script operated undetected on the checkout page for several weeks, bypassing traditional security monitoring by leveraging browser video-call channels.",
+      "details": "The threat actor, identified as KghRtc, utilised WebRTC to establish encrypted data channels, effectively hiding stolen credit card details from standard web logs. By hijacking third-party scripts and content delivery networks, the attackers exfiltrated sensitive billing data directly through these secure tunnels. This sophisticated method ensures that malicious payloads are delivered and data is extracted without triggering conventional network-based intrusion detection systems.",
+      "conclusion": "This incident highlights the critical risk posed by supply chain vulnerabilities in third-party scripts and the emerging use of WebRTC for covert data exfiltration. Organisations must implement strict Content Security Policies and rigorous integrity monitoring for all external dependencies to mitigate these stealthy checkout-page threats.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "b1b86a7fbec937cb",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-25T22:10:54+00:00",
+      "original_words": 492,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$142 million",
+        "5,760 suspects",
+        "163,000 bank accounts",
+        "$132 million",
+        "$13 million"
+      ],
+      "overview": "Operation HAECHI-VII, a global law enforcement initiative coordinated by INTERPOL, has successfully identified 5,760 suspects and seized approximately $142 million in illicit assets. This five-month operation targeted diverse cyber-enabled financial crimes, including romance scams, investment fraud, and Business Email Compromise (BEC) schemes across 48 jurisdictions.",
+      "details": "Authorities blocked 163,000 bank accounts and froze 50 virtual asset wallets to disrupt money laundering networks. The recovered assets comprise $132 million in government-backed currency, $8 million in virtual assets, and $2 million in physical property. Additionally, private sector collaboration led to the disabling of 222,000 user accounts and 11,000 ad accounts used to facilitate scam infrastructure.",
+      "conclusion": "This operation demonstrates the critical necessity of cross-border police coordination and private sector intelligence sharing in tracking and recovering proceeds from sophisticated digital fraud. The formalisation of the Silver Notice as a permanent capability provides member states with a robust mechanism for tracing illicit funds, significantly increasing the operational risk for international cybercriminal syndicates.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
           "caption": ""
         }
       ],
@@ -215,6 +335,41 @@
       "images": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "b53c2986a4bf29d6",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-25T09:15:38+00:00",
+      "original_words": 870,
+      "original_read_mins": 4,
+      "cvss": {
+        "score": 9.1,
+        "severity": "Critical",
+        "cve": "CVE-2026-154342",
+        "source": "article"
+      },
+      "metrics": [
+        "CVE-2026-154342",
+        "CVE-2026-154343",
+        "CVE-2026-93304",
+        "19 CVEs"
+      ],
+      "overview": "Security researcher Abhinav Agarwal has identified three distinct vulnerabilities in the wolfSSL TLS library that allow attackers to bypass mutual TLS (mTLS) client certificate authentication. These flaws enable unauthorised clients to successfully authenticate against servers that should have rejected their credentials.",
+      "details": "The vulnerabilities include a state-persistence issue where failed certificate authorities remain trusted, an improper trust-store configuration allowing server-chain certificates to validate clients, and a TLS 1.3 session resumption flaw that bypasses private key verification. These defects were addressed across multiple releases, yet the vendor opted not to assign dedicated CVE identifiers to these specific bypasses, complicating vulnerability management for downstream users relying on automated security scanners.",
+      "conclusion": "Organisations utilising wolfSSL for mTLS must immediately audit their deployments and update to the latest library versions to mitigate these authentication bypasses. Because the vendor does not retroactively issue CVEs, security teams must manually verify their build versions and perform full service restarts to ensure old, vulnerable worker processes are purged from memory.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
           "caption": ""
         }
       ],
@@ -1382,121 +1537,6 @@
         }
       ],
       "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "736612ecf12ed00d",
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "url": "https://therecord.media/quest-cyberattack-data-sec",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-21T16:15:00+00:00",
-      "original_words": 452,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "2.45 million people affected",
-        "$11 billion revenue"
-      ],
-      "overview": "Quest Diagnostics has reported a significant data breach involving its Quanum Lab Services Manager system, resulting in the unauthorised exfiltration of sensitive information belonging to millions of individuals. This incident highlights the growing vulnerability of critical medical laboratory infrastructure to sophisticated cyberattacks.",
-      "details": "The breach compromised the personal and medical data of 2.45 million patients, including Social Security numbers, diagnosis codes, test results, and health insurance details. Although the company took the affected platform offline for several days to contain the unauthorised access, business operations remained functional. Quest Diagnostics noted that insurance coverage is expected to mitigate the majority of financial liabilities associated with the incident, despite the firm generating over $11 billion in annual revenue.",
-      "conclusion": "This event underscores the persistent threat landscape facing healthcare providers and the necessity for robust, multi-layered security protocols to protect highly sensitive patient records. Organisations must prioritise the hardening of patient management portals to prevent future large-scale data exfiltration events.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "85dc807b1507051d",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-21T16:01:21+00:00",
-      "original_words": 449,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [],
-      "overview": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications.",
-      "details": "On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.",
-      "conclusion": "Users who submitted their master password or authentication codes to suspicious portals are strongly recommended to change their password from a different device, terminate all active sessions, and review their MFA settings.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/06/23/lastpass.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "extractive",
-      "rss_fallback": false
-    },
-    {
-      "id": "2c1d5b6d8ab82ca3",
-      "title": "Coinbase data breach exposes customer KYC verification information",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-21T15:26:55+00:00",
-      "original_words": 468,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "$20 million"
-      ],
-      "overview": "Coinbase has confirmed that a third-party data breach at identity verification provider AU10TIX resulted in the unauthorised access of sensitive customer KYC information. The incident occurred entirely within the vendor's infrastructure, with no direct compromise of Coinbase's internal systems reported.",
-      "details": "The attackers exploited a vulnerability in the AU10TIX platform to exfiltrate identity verification records, including customer names, government-issued ID numbers, dates of birth, and associated ID images. While the total number of global victims remains undisclosed, official notifications confirm that at least 17,382 individuals in Texas were impacted. Coinbase has clarified that critical credentials, such as passwords, bank account details, and Social Security numbers, were not included in the exposed dataset.",
-      "conclusion": "This breach highlights the significant operational risks associated with third-party identity verification dependencies. Affected customers must remain vigilant against sophisticated phishing and impersonation attempts, as the stolen identity data could be leveraged to facilitate fraudulent account creation or social engineering attacks.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "bf5a683c994c6d6c",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-21T15:01:11+00:00",
-      "original_words": 957,
-      "original_read_mins": 4,
-      "cvss": null,
-      "metrics": [],
-      "overview": "In early December, threat actors launched a supply chain attack that pushed a credential stealer onto customer machines via the update channel for SerDia, the engine-diagnostic software made by German manufacturer DEUTZ AG.",
-      "details": "Others, like ALIEN TXTBASE, bundle the logs into datasets to distribute on the dark web. In June 2026, a self-described white hat hacker took over a video director's Restream account and streamed on IGN's Twitch channel.",
-      "conclusion": "In practice, mitigating the ongoing risk from an infection involves several steps: - Clean the device before resetting anything.",
-      "images": [],
-      "summariser": "extractive",
-      "rss_fallback": false
-    },
-    {
-      "id": "9715a084e8b2db60",
-      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-21T15:00:00+00:00",
-      "original_words": 442,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [],
-      "overview": "Hackers target Libyan state-owned telecom provider, disrupting government services Libyan authorities said on Sunday that a cyberattack targeting the country’s state-owned telecommunications provider had disrupted access to several government websites.",
-      "details": "The scheme reportedly allowed foreign nationals to fraudulently obtain Libyan identity documents. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.",
-      "conclusion": "The committee urged parliament to move forward with an earlier proposal to establish a national cybersecurity council to protect Libya’s telecommunications networks, government systems and databases. “Negligence in protecting telecommunications networks and government systems could result in damage extending beyond the targeted institutions, affecting citizens’ rights ... and national security as a whole,” the committee warned.",
-      "images": [],
-      "summariser": "extractive",
       "rss_fallback": false
     },
     {
