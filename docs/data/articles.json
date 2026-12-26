@@ -1,9 +1,66 @@
 {
-  "updated_at": "2026-12-26T06:03:39.257114+00:00",
-  "total_count": 58,
-  "quick_count": 55,
-  "deep_count": 3,
+  "updated_at": "2026-12-26T14:56:22.822348+00:00",
+  "total_count": 57,
+  "quick_count": 53,
+  "deep_count": 4,
   "articles": [
+    {
+      "id": "c16b5a12d18b4f18",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-26T14:31:40+00:00",
+      "original_words": 709,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "5 new tools",
+        "148 package updates"
+      ],
+      "overview": "The latest Kali Linux release introduces five new penetration testing tools and upgrades the desktop environment to GNOME 51. This update also provides critical security patches and expanded hardware support for mobile and wearable devices.",
+      "details": "The release incorporates 148 package updates and integrates five specialised tools, including cryptolyzer for protocol analysis and koi for reverse shell management. Significant mobile enhancements include wireless packet injection support for specific smartphone models and round display compatibility for smartwatches. Furthermore, the update addresses a critical privilege escalation vulnerability within the Anacron package, which previously allowed unauthorised root access.",
+      "conclusion": "Organisations and security professionals must prioritise the immediate update of the Anacron package to mitigate the identified privilege escalation risk. Maintaining this rolling-release distribution ensures that penetration testing environments remain equipped with the latest security tools and kernel-level fixes.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "e2f7fc1710f01712",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-26T08:47:44+00:00",
+      "original_words": 259,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [
+        "42,000 transactions",
+        "0.0001% of annual transactions",
+        "42 billion annual transactions"
+      ],
+      "overview": "Italian payments processor Nexi has confirmed a security breach involving unauthorised access to its internal systems. The incident resulted in the exfiltration of sensitive payment data, including card details and Card Verification Value (CVV) codes, for a subset of its customer base.",
+      "details": "The breach impacted approximately 42,000 individual transactions, representing a minute fraction of the 42 billion annual transactions processed by the organisation. While attackers successfully accessed CVV numbers and contact information for a limited number of users, Nexi maintains that robust authentication protocols, such as biometric verification and smartphone app notifications, prevent the unauthorised completion of transactions using only the stolen data.",
+      "conclusion": "This incident highlights the persistent risk of data exfiltration within large-scale financial infrastructure. Affected customers must monitor their accounts for suspicious activity and report anomalies to their issuing banks immediately, while the firm continues to enhance its anti-fraud monitoring and containment measures.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "b06e0d0936265cd6",
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -1443,122 +1500,6 @@
       "rss_fallback": false
     },
     {
-      "id": "dd92aac9d89f0160",
-      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-21T13:15:00+00:00",
-      "original_words": 520,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [],
-      "overview": "Rail operator Eurostar discloses data breach involving third-party software provider European high-speed rail operator Eurostar disclosed over the weekend that some of its customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
-      "details": "Eurostar operates Western Europe’s largest international high-speed rail network, with a fleet of 51 trains serving more than 20 destinations across the United Kingdom, France, Belgium, the Netherlands and Germany. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.",
-      "conclusion": "Daryna Antoniuk is a reporter for Recorded Future News based in Ukraine.",
-      "images": [],
-      "summariser": "extractive",
-      "rss_fallback": false
-    },
-    {
-      "id": "2d8286c6ac5c37eb",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-21T12:29:54+00:00",
-      "original_words": 999,
-      "original_read_mins": 4,
-      "cvss": null,
-      "metrics": [
-        "4,980 fake skills",
-        "101.4 million installs",
-        "216,379 installs for top entry",
-        "40 minutes",
-        "29% of Hot view entries"
-      ],
-      "overview": "A large-scale malicious campaign has flooded the skills.sh directory with nearly 5,000 fake AI agent skills designed to compromise Windows systems. These deceptive entries exploit the automated installation workflows of popular AI coding agents to execute unauthorised scripts.",
-      "details": "The attack leverages a multi-stage payload that downloads a Windows-specific information stealer disguised as a graphics utility. This malware employs EtherHiding techniques to retrieve command-and-control infrastructure from Ethereum smart contracts, subsequently harvesting browser credentials, cryptocurrency wallet data, and session tokens. Despite automated security audits integrated into the platform, the campaign successfully bypassed detection, with the directory's Hot view rankings artificially inflated by over 6,000 installs in just 40 minutes.",
-      "conclusion": "This incident highlights a critical supply chain risk where AI agents blindly execute instructions within third-party packages. Users must manually inspect installation scripts for immediate execution commands and rotate all credentials if compromise is suspected.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "bf4cbc5b8cc44b00",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-21T12:21:36+00:00",
-      "original_words": 1213,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "11 repositories",
-        "11.7 MB",
-        "19 KB"
-      ],
-      "overview": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.",
-      "details": "One account, massimotest2028, opened 20 pull requests against 11 repositories between Friday evening and Saturday evening UTC, and closed all of them, most within a minute. The script collected environment variable names and token lengths, as well as the private repository's file list, recent commits, and configuration, and uploaded an encrypted artifact of 11.7 MB, per StepSecurity's timeline reconstruction.",
-      "conclusion": "For any project whose CI or hosted previews built a fork pull request on Friday, Saturday, or yesterday, the published advice comes down to four steps: - Treat every secret those builds could read as exposed and rotate it, starting with preview environment variables, Vercel tokens, and any cloud role a preview can reach. - Search failed deployments and job logs for the script names below, and delete the workflow artifacts and caches those runs produced. - Turn on Vercel's Git Fork Protection and review the Netlify untrusted deploys setting, rather than trusting settings carried over from before November 16. - Keep secrets away from fork code: build fork pull requests without secrets, or put the privileged job behind an environment that requires a reviewer, per GitHub's security guidance.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "extractive",
-      "rss_fallback": false
-    },
-    {
-      "id": "295a25a62ac8a259",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-21T11:30:25+00:00",
-      "original_words": 1286,
-      "original_read_mins": 6,
-      "cvss": {
-        "score": 7.8,
-        "severity": "High",
-        "cve": "CVE-2026-43499",
-        "source": "nvd"
-      },
-      "metrics": [
-        "CVE-2026-43499",
-        "CVE-2026-43284",
-        "CVE-2025-43520",
-        "5,918 hosts",
-        "47 countries"
-      ],
-      "overview": "The AuroraEx investment platform is distributing sophisticated mobile malware, GhostBroker for Android and DarkSwordBroker for iOS, to facilitate romance-baiting financial scams. These malicious applications target cryptocurrency users by compromising device security to exfiltrate sensitive wallet data and credentials.",
-      "details": "GhostBroker leverages 133 exploit profiles, including CVE-2026-43499 and CVE-2026-43284, to gain root privileges and enable persistent background surveillance. Simultaneously, DarkSwordBroker utilises the CVE-2025-43520 kernel exploit to target keychain data and containers across more than 150 cryptocurrency wallet applications. These campaigns have expanded significantly, with related exploit kits affecting 5,918 hosts across 47 countries through compromised third-party scripts and malicious advertising.",
-      "conclusion": "This campaign demonstrates the high-risk integration of nation-state-grade exploit kits into common financial fraud, necessitating strict adherence to official app store installations and immediate OS patching. Users must avoid untrusted investment platforms and remain vigilant against unsolicited requests for account information to mitigate the risk of total asset loss.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
       "id": "6cd86eead6df6077",
       "title": "Quoting Sholto Douglas, Anthropic",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
@@ -1618,6 +1559,31 @@
         {
           "url": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
           "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "f5edce44daa7d00f",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-25T08:57:27+00:00",
+      "original_words": 69,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "The release of datasette-sparklines introduces a new plugin designed to facilitate the generation of compact, inline data visualisations directly within Datasette interfaces. This tool enables users to render sparklines from numerical data stored in SQLite databases, enhancing the interpretability of tabular information.",
+      "details": "The plugin leverages standard web technologies to transform raw database columns into lightweight graphical representations without requiring complex external dependencies. By integrating directly into the Datasette ecosystem, it allows for the seamless display of trends and distributions across existing datasets. This implementation focuses on minimal overhead, ensuring that visual rendering does not impede the performance of database queries or page load times during data exploration.",
+      "conclusion": "This utility provides a significant improvement for data analysts and developers who require rapid, visual insights from SQLite-backed applications. Users should integrate this plugin to streamline dashboard creation and improve the accessibility of time-series or comparative data metrics within their existing data pipelines.",
+      "images": [
+        {
+          "url": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp",
+          "caption": "A table with names of packages and sparklines showing their daily downloads."
         }
       ],
       "summariser": "gemini-3.1-flash-lite",
