@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T18:46:03.658814+00:00",
+  "updated_at": "2026-12-26T00:08:51.595754+00:00",
   "total_count": 60,
-  "quick_count": 59,
-  "deep_count": 1,
+  "quick_count": 58,
+  "deep_count": 2,
   "articles": [
     {
       "id": "b06e0d0936265cd6",
@@ -1643,29 +1643,22 @@
       "rss_fallback": false
     },
     {
-      "id": "8d12fe1fc95325c9",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "original_words": 367,
-      "original_read_mins": 2,
+      "id": "2bf3199592027363",
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "source_id": "schneier-on-security",
+      "source_name": "Schneier on Security",
+      "category": "cyber",
+      "tier": "deep",
+      "published_at": "2026-12-25T22:01:41+00:00",
+      "original_words": 40,
+      "original_read_mins": 1,
       "cvss": null,
-      "metrics": [
-        "40% fewer steps"
-      ],
-      "overview": "Hebbia has integrated the GPT-6.3 Astra model into its AI agent platform to streamline complex financial analysis for mergers and acquisitions. This integration enables professional users to derive verifiable answers from extensive document sets with significantly improved operational efficiency.",
-      "details": "Internal testing demonstrates that the new model architecture reduces the number of steps required to complete complex financial analyses from nine to five. By leveraging the model's enhanced capability to apply definitions across disparate documents, such as loan agreements and quarterly compliance reports, the system can accurately recalculate leverage ratios under amended terms. This allows the platform to process larger volumes of source material while maintaining high-fidelity citations and analytical precision for investment banking workflows.",
-      "conclusion": "The adoption of this model represents a significant advancement in automated financial due diligence, reducing the manual burden of cross-referencing complex contractual obligations. Organisations should prioritise such agentic workflows to accelerate decision-making cycles and improve the accuracy of covenant monitoring in high-stakes financial environments.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
-          "caption": "OpenAI and Hebbia logos flank a navy rectangle with a narrowing cream gap."
-        }
-      ],
+      "metrics": [],
+      "overview": "Scientific observations indicate that the current El Nino weather pattern is significantly increasing the prevalence of jumbo squid populations along the California coastline. This environmental shift suggests a notable change in marine biodiversity and distribution within the region.",
+      "details": "The phenomenon is driven by anomalous ocean warming associated with El Nino, which alters the migratory patterns and habitat suitability for Dosidicus gigas. Researchers are monitoring these shifts to understand the broader ecological implications for local marine ecosystems and the potential disruption to established aquatic food webs. The increased presence of these cephalopods serves as a biological indicator of changing sea surface temperatures and broader climatic instability affecting the Pacific coast.",
+      "conclusion": "This trend necessitates enhanced monitoring of coastal marine environments to assess the long-term impact on local fisheries and ecological stability. Stakeholders must prepare for potential shifts in marine resource availability as climatic variability continues to influence migratory species distribution.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
