@@ -1,9 +1,64 @@
 {
-  "updated_at": "2026-12-27T15:25:01.545377+00:00",
-  "total_count": 59,
-  "quick_count": 52,
+  "updated_at": "2026-12-27T20:44:03.067732+00:00",
+  "total_count": 52,
+  "quick_count": 45,
   "deep_count": 7,
   "articles": [
+    {
+      "id": "2d4b25cc824eeaca",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-27T16:40:59+00:00",
+      "original_words": 379,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "361 million customers",
+        "15 countries",
+        "28 million customers",
+        "25,000 customers"
+      ],
+      "overview": "Vodafone has confirmed a security incident involving unauthorised access to its internal systems, resulting in the exposure of sensitive personal and financial data belonging to a subset of its UK customer base. The breach highlights significant vulnerabilities within the telecommunications infrastructure, necessitating immediate disclosure and remediation efforts for those impacted.",
+      "details": "The unauthorised access compromised the personal contact details, bank account numbers, sort codes, and partial payment card information of fewer than 25,000 customers. While Vodafone confirmed that core communication services remain operational and that passwords or online banking credentials were not accessed, the exposure of financial identifiers presents a substantial risk of targeted phishing and identity fraud. The company has since taken the affected systems offline and notified the Information Commissioner's Office to address the regulatory implications of this data exfiltration.",
+      "conclusion": "This incident underscores the critical necessity for telecommunications providers to implement robust access controls and continuous monitoring to prevent unauthorised system entry. Affected individuals must remain vigilant against fraudulent communications and monitor their financial accounts for suspicious activity, as the leaked data could facilitate sophisticated social engineering attacks.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "5eefcfe0036f2622",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-27T15:37:46+00:00",
+      "original_words": 305,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Rogers Communications has confirmed a data breach involving unauthorised access to an internal system used for managing residential and business internet and television services. The incident resulted in the exposure of personal customer information across specific Canadian regions.",
+      "details": "The compromised platform contained sensitive customer details, including names, physical addresses, email addresses, telephone numbers, and internal account identifiers. While the company confirmed that financial data, passwords, and dates of birth remained secure, the breach specifically impacted customers located in Ontario, New Brunswick, and Newfoundland. Rogers has since secured the affected system and initiated a formal investigation alongside law enforcement to determine the full scope of the unauthorised access.",
+      "conclusion": "This incident highlights the critical risk of internal system exposure and the subsequent threat of targeted phishing campaigns against affected users. Customers must remain vigilant against fraudulent communications and are advised to strengthen account security protocols to mitigate the risk of identity-related exploitation.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "626a9cf1fa76876d",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -1263,248 +1318,6 @@
       "images": [
         {
           "url": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/964d5bee-310c-4760-b542-23ac0481d87f.webp",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "485b3725f878d0a2",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-22T19:00:00+00:00",
-      "original_words": 1252,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "$800 million",
-        "$500 million",
-        "70% lower"
-      ],
-      "overview": "OpenAI has introduced GPT-6.3 Astra, a specialised model designed to enhance financial reasoning, judgment, and search capabilities within the ChatGPT for Financial Services platform. This update integrates advanced data synthesis tools to assist financial professionals in navigating complex documentation and evaluating investment opportunities with greater precision.",
-      "details": "The model was evaluated against 56 internal investment banking tasks, achieving a 50.9% performance score while reducing operational costs by approximately 70% per task. The enhanced search infrastructure enables the system to reconcile critical financial disclosures, such as identifying $500 million in refinanced debt within $800 million of total liabilities. Furthermore, the platform now incorporates expanded datasets from LSEG and Grata Intelligence to support deeper market analysis.",
-      "conclusion": "By embedding frontier intelligence directly into institutional workflows, this update significantly reduces the manual burden of financial research and document reconciliation. Financial firms should leverage these integrated controls and data sources to improve analytical accuracy while maintaining strict enterprise-grade security and compliance standards.",
-      "images": [
-        {
-          "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/9b750b69-9cb0-7359-2a8b-c7268181fadf.f8b6a317.png",
-          "caption": "OpenAI Voyager above a teal mesh and green particles framed by a grid."
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "52e05c0771af814b",
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T18:50:58+00:00",
-      "original_words": 370,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "500 vendors",
-        "11,000 registered customers",
-        "€600,000",
-        "3-5% commission",
-        "8 other darknet shops"
-      ],
-      "overview": "German law enforcement authorities have identified a teenage suspect responsible for operating the Prime Market darkweb platform, which facilitated global drug trafficking. The investigation highlights a significant shift in cybercrime, as the operator utilised artificial intelligence agents to develop, maintain, and harden the marketplace's technical infrastructure.",
-      "details": "The platform supported over 500 vendors and 11,000 registered customers, generating approximately €600,000 in illicit sales through Bitcoin and Monero transactions. Operating for 18 months, the site utilised an escrow system that the suspect eventually drained during an exit scam before deleting the underlying server infrastructure. Investigators have since seized communication devices and hardware wallets, revealing that the suspect was also involved in the creation of eight additional darknet marketplaces.",
-      "conclusion": "This case demonstrates how AI-driven automation lowers the barrier to entry for sophisticated cybercriminal operations, necessitating more robust law enforcement monitoring of darknet activities. The seizure of extensive user communication data serves as a critical warning to participants that anonymity on such platforms is increasingly compromised by modern forensic techniques.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "3fe81aa9c96b1a38",
-      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T18:14:00+00:00",
-      "original_words": 643,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [
-        "122-page complaint",
-        "20 lawsuits"
-      ],
-      "overview": "The Federal Trade Commission, alongside Pennsylvania and Utah, has initiated legal action against Roblox, alleging the platform failed to implement adequate safeguards to protect minors from sexual predators. The complaint asserts that the company misrepresented its safety measures and failed to provide meaningful parental oversight for its predominantly young user base.",
-      "details": "The lawsuit highlights that Roblox’s chat features, which were accessible to all users regardless of age until late 2024, facilitated grooming and exploitation. Furthermore, the FTC alleges that the platform’s communication filters are ineffective, particularly regarding voice chats and specific game environments, and that the company violated the Children’s Online Privacy Protection Act by mishandling minors' personal data. Despite the introduction of age-verification tools, the complaint identifies significant gaps that allow unverified users to bypass safety protocols.",
-      "conclusion": "This litigation underscores the critical necessity for robust, verifiable safety architectures in platforms serving minors. It signals a shift toward stricter regulatory enforcement regarding child privacy and platform accountability, requiring companies to move beyond superficial safety claims toward transparent, audited protective measures.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "103d800d193f97bd",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T17:42:41+00:00",
-      "original_words": 1013,
-      "original_read_mins": 4,
-      "cvss": {
-        "score": 9.8,
-        "severity": "Critical",
-        "cve": null,
-        "source": "article"
-      },
-      "metrics": [
-        "32 hours"
-      ],
-      "overview": "The World Wide Web Consortium (W3C) has initiated a mandatory password reset for all account holders following a significant security breach. An attacker exploited a critical vulnerability within the public HTML validator to gain unauthorised access to internal systems and sensitive data.",
-      "details": "The intruder leveraged a remote code execution flaw in the Nu HTML Checker to execute commands on W3C servers, maintaining persistence for 32 hours. This access facilitated the exfiltration of hashed account credentials, staff mailboxes, and internal documentation. The vulnerability, identified as GHSA-h42g-x9f9-rgvr, allowed unauthenticated command execution by abusing Java extension calls within the bundled Saxon component.",
-      "conclusion": "This incident highlights the severe risks posed by insufficiently isolated public-facing services. Organisations must implement strict network segmentation, migrate secrets to dedicated managers, and ensure that external-facing tools operate with minimal privileges to prevent lateral movement during future compromises.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "a9486fa21102262b",
-      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-      "url": "https://therecord.media/uk-labor-party-data-breach",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T17:39:00+00:00",
-      "original_words": 417,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The UK Labour Party has confirmed a data breach involving unauthorised access to personal information held on its digital systems. The incident necessitated the temporary suspension of several campaigning and membership tools to contain the threat.",
-      "details": "While the party’s primary membership and donation databases, including sensitive financial records, remained secure, secondary digital systems were compromised. The breach resulted in the exposure of a limited subset of personal data previously shared by members and supporters. In response, the organisation has engaged digital forensics specialists and notified the National Cyber Security Centre, the Information Commissioner’s Office, and law enforcement to investigate the scope of the unauthorised access.",
-      "conclusion": "Affected individuals must exercise heightened vigilance against potential phishing attempts or social engineering attacks involving their personal data. This incident underscores the critical necessity for political organisations to bolster the resilience of their secondary digital infrastructure against targeted cyber threats.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "4ec7d1bac5d1045a",
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T17:31:20+00:00",
-      "original_words": 809,
-      "original_read_mins": 4,
-      "cvss": null,
-      "metrics": [
-        "$350",
-        "70 active phishing control panels",
-        "12 US financial institutions"
-      ],
-      "overview": "The Demon Cookies phishing kit represents a sophisticated adversary-in-the-middle attack vector designed to bypass multi-factor authentication for Microsoft 365 accounts. By employing deceptive lures and locally validated verification codes, the kit facilitates seamless account takeover through fraudulent sign-in interfaces.",
-      "details": "The attack chain utilises JavaScript-based client-side code generation to deceive users before redirecting them to a convincing Microsoft 365 credential harvesting page. The infrastructure, which includes seven identified admin panels globally, leverages Flask and Werkzeug frameworks and exhibits signs of AI-assisted development. This kit enables attackers to capture session tokens and credentials, allowing for immediate unauthorised access from remote IP addresses.",
-      "conclusion": "Organisations must implement robust phishing-resistant authentication methods, such as FIDO2-compliant hardware security keys, to mitigate the risks posed by these advanced adversary-in-the-middle toolkits. Security teams should prioritise monitoring for anomalous sign-in patterns and restrict the use of legacy authentication protocols to prevent successful account compromise.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "fd0eed2b0dd45d27",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T16:32:08+00:00",
-      "original_words": 525,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "9,100 malicious AI agent skills",
-        "3,778 skills hosted across 33 surge.sh websites",
-        "101 million surge.sh download count"
-      ],
-      "overview": "Vercel has removed 9,100 malicious AI agent skills from its skills.sh platform that were designed to distribute Windows-based information-stealing malware. These malicious skills impersonated legitimate tools on the platform's trending lists to compromise user systems and exfiltrate sensitive data.",
-      "details": "The campaign, identified as 'LeaderboardCoup', utilised 3,778 skills hosted on surge.sh and 5,327 skills linked to GitHub repositories to deliver a malware loader disguised as a graphics utility. This loader targeted browser passwords, cryptocurrency wallets, and session data for platforms like Steam and Roblox, employing the EtherHiding technique to retrieve command-and-control addresses from Ethereum smart contracts. Researchers noted that the platform's automated security auditing systems failed to detect the malicious nature of these packages, which were distributed to users via AI coding agents.",
-      "conclusion": "This incident highlights a critical supply-chain vulnerability within AI agent ecosystems, necessitating rigorous verification of installation sources and script execution commands. Organisations must immediately audit shell histories, rotate compromised credentials, and isolate affected endpoints to mitigate the risk of persistent unauthorised access.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "e20c2abcfe640c78",
-      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T16:20:00+00:00",
-      "original_words": 466,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "8.5 million people"
-      ],
-      "overview": "The British Prime Minister has mandated that government ministers accelerate efforts to bolster national cyber defences in response to the rapidly evolving risks posed by artificial intelligence. This directive follows warnings from the National Cyber Security Centre regarding the potential for AI to facilitate cyberattacks at an unprecedented scale.",
-      "details": "The government is prioritising the resilience of critical national infrastructure after admitting to significant failures in securing internal systems and missing targets for protecting government organisations. Recent assessments indicate that frontier AI models, such as the GPT-Ada, have reached a critical risk rating, demonstrating the capability to identify and exploit unknown vulnerabilities in hardened systems without human intervention. This urgency is compounded by recent data breaches involving millions of records, highlighting the severe consequences of failing to address long-standing security vulnerabilities.",
-      "conclusion": "The government must urgently translate its budgetary commitments into a concrete implementation plan to mitigate the systemic risks posed by autonomous cyber threats. Failure to modernise defensive infrastructure will leave critical national assets increasingly susceptible to sophisticated, AI-driven exploitation.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "5e4fc0120ac4976c",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T15:36:47+00:00",
-      "original_words": 370,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "7.7 MB"
-      ],
-      "overview": "The United States Postal Service has confirmed a cybersecurity incident following claims by an extortion group known as The Cabal regarding the theft of sensitive internal and customer data. The agency has stated that the situation is contained and that its operational systems remain functional.",
-      "details": "The threat actors allege they have exfiltrated databases containing customer records, employee directories, postage transactions, and check payment records. Specifically, the group claims to possess approximately 5,700 user credentials stored in plaintext. The attackers are currently demanding a ransom payment in exchange for a 7.7 MB archive containing samples of the allegedly stolen information, though the Postal Service has not verified the extent of any actual data exfiltration.",
-      "conclusion": "This incident highlights the persistent threat posed by extortion groups targeting critical government infrastructure. Organisations must prioritise the immediate auditing of credential storage practices and ensure robust incident response protocols are maintained to mitigate the risk of unauthorised data exposure.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg",
           "caption": ""
         }
       ],
