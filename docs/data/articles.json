@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:43:27.994488+00:00",
+  "updated_at": "2026-12-27T05:53:50.929110+00:00",
   "total_count": 59,
   "quick_count": 55,
   "deep_count": 4,
@@ -432,6 +432,39 @@
       "images": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "b9ca2ca4fb5a1a14",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-25T05:46:28+00:00",
+      "original_words": 581,
+      "original_read_mins": 3,
+      "cvss": {
+        "score": 7.0,
+        "severity": "High",
+        "cve": "CVE-2026-159651",
+        "source": "article"
+      },
+      "metrics": [
+        "CVE-2026-159651",
+        "4 KB"
+      ],
+      "overview": "Google security researchers have identified a malicious backdoor embedded within the Anacron job scheduler, a critical component used in Debian and Ubuntu Linux distributions. This vulnerability allows an unauthorised local actor to execute arbitrary code with root privileges by exploiting a hidden verification mechanism.",
+      "details": "The backdoor was introduced under the guise of a hash-checking feature, specifically targeting the readtab.c file to monitor for a 4 KB payload in the /tmp directory. When a file matching a hardcoded SHA-256 hash is detected, the system triggers a Base64-decoding process that executes the payload as an administrator. The malicious code was carefully obfuscated within the job scheduling logic and log reporting functions to evade standard detection methods during routine package audits.",
+      "conclusion": "This incident highlights a significant supply chain risk where trusted maintenance channels are leveraged to inject persistent root-level access. Organisations must immediately audit their Linux environments and apply the latest security patches to remove the compromised code and prevent potential local privilege escalation.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
           "caption": ""
         }
       ],
@@ -1567,35 +1600,6 @@
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
           "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "f0d10c2831494cc6",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "original_words": 443,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "26,000 tech and AI firms",
-        "450,000 workers",
-        "3,000 employees"
-      ],
-      "overview": "OpenAI has officially announced the establishment of a new corporate office in Toronto, Canada, to strengthen its international presence and commitment to the local artificial intelligence ecosystem. This expansion aims to leverage the region's significant talent pool to advance the development and deployment of artificial general intelligence.",
-      "details": "The Toronto expansion follows OpenAI's previous international growth into London and Singapore, positioning the city as a critical hub for global AI research. The Canadian market currently ranks within the company's top ten global regions for API developers, supported by widespread enterprise adoption. Notable implementations include KPMG Canada deploying ChatGPT Enterprise to over 3,000 staff members and Loblaw utilising custom models to optimise retail inventory management processes through AI-driven operational insights.",
-      "conclusion": "This strategic investment reinforces Ontario's status as a premier destination for high-tech innovation and provides a direct pipeline for local expertise to contribute to frontier AI development. Organisations should monitor this regional growth as it signals a shift toward deeper integration of large-scale language models within Canadian enterprise workflows and public service infrastructure.",
-      "images": [
-        {
-          "url": "https://images.ctfassets.net/kftzwdyauwt9/7gXdntgHUN5oqYBiAaLiV5/31c271ea436ef948cf3a97eff89e153e/a-view-inside-the-enterprise-frontier-cover-violet.png?w=3840&q=90&fm=webp",
-          "caption": "A view inside the enterprise frontier — Cover"
         }
       ],
       "summariser": "gemini-3.1-flash-lite",
