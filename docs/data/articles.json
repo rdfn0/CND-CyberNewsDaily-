@@ -1,9 +1,34 @@
 {
-  "updated_at": "2026-12-27T05:53:50.929110+00:00",
+  "updated_at": "2026-12-27T15:25:01.545377+00:00",
   "total_count": 59,
-  "quick_count": 55,
-  "deep_count": 4,
+  "quick_count": 52,
+  "deep_count": 7,
   "articles": [
+    {
+      "id": "626a9cf1fa76876d",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind",
+      "category": "ai",
+      "tier": "quick",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "original_words": 464,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Google DeepMind has implemented targeted safeguards within its Gemini models to prevent the use of generative AI for undermining established cryptographic standards. This initiative addresses the escalating risk posed by AI-driven cryptanalysis to global digital infrastructure and secure communications.",
+      "details": "The policy update explicitly prohibits utilising Gemini to weaken hardness assumptions or bridge computational complexity gaps that underpin modern encryption. These technical guardrails are designed to block malicious exploitation while maintaining functionality for defensive cybersecurity operations, such as migrating systems to post-quantum cryptographic standards. The implementation focuses on restricting high-risk queries while ensuring that legitimate academic research, mathematical proof verification, and defensive software security reviews remain unaffected by the new constraints.",
+      "conclusion": "These measures represent a critical proactive step in mitigating the dual-use risks of large language models in cyber warfare. Organisations must prioritise the transition to post-quantum encryption to defend against emerging AI-accelerated threats to cryptographic integrity.",
+      "images": [
+        {
+          "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "4eab40438d6eb0ba",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -1487,121 +1512,62 @@
       "rss_fallback": false
     },
     {
-      "id": "cff8b466aade372b",
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T14:53:38+00:00",
-      "original_words": 796,
-      "original_read_mins": 3,
+      "id": "bd28c6e529969bc7",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-27T12:25:25+00:00",
+      "original_words": 122,
+      "original_read_mins": 1,
       "cvss": null,
-      "metrics": [
-        "30 minutes",
-        "25 minutes",
-        "160 lines",
-        "22 secrets"
-      ],
-      "overview": "Threat actors recently compromised the PyMilvus release pipeline to inject a credential-stealing payload into the official Python SDK for the Milvus vector database. This supply chain attack targeted AI developer environments by leveraging the project's automated GitHub release workflow to distribute malicious code via PyPI.",
-      "details": "The malicious package, which remained active for 30 minutes, contained code designed to exfiltrate cloud credentials, source control tokens, and AI tool authentication material. Although the payload was programmed to transmit data to an external server, a critical implementation bug in the collection routine prevented successful exfiltration. Separately, compromised maintainer accounts pushed malicious workflows to Open Interpreter repositories, successfully dumping 22 distinct CI secrets in under 25 minutes by bypassing log masking through hex encoding.",
-      "conclusion": "These incidents demonstrate the vulnerability of AI infrastructure to automated supply chain attacks targeting CI/CD pipelines. Organisations must immediately audit dependency manifests, rotate potentially exposed credentials, and implement strict branch protection rules to prevent unauthorised workflow execution.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
-          "caption": ""
-        }
-      ],
+      "metrics": [],
+      "overview": "Alex Chan has successfully migrated public software projects from GitHub to a self-hosted static infrastructure. This approach leverages the Git dumb protocol to serve read-only repository copies via standard HTTP file hosting.",
+      "details": "The implementation relies on the inherent capability of Git to function without a dedicated server process, allowing repositories to be accessed as static files. By hosting these files directly, the author eliminates reliance on third-party platform interfaces while maintaining full version control accessibility for external users. This method effectively transforms a standard web server into a functional Git remote, ensuring that project history remains available without the overhead of complex backend services or proprietary hosting constraints.",
+      "conclusion": "This decentralised hosting strategy provides a robust mechanism for developers to maintain project autonomy and reduce dependency on centralised code platforms. It serves as a practical blueprint for organisations seeking to improve long-term repository availability and infrastructure resilience through simplified, static-first deployment patterns.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
     {
-      "id": "405742c61e44c0a9",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "original_words": 515,
+      "id": "e47576676425218a",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "original_words": 347,
       "original_read_mins": 2,
       "cvss": null,
-      "metrics": [
-        "4x fewer attacks than a purely AI-based monitor",
-        "Nearly 3x fewer attacks in third-party testing",
-        "99% of actions pass without interruption"
-      ],
-      "overview": "Google DeepMind has introduced a security oversight agent designed to mitigate risks associated with autonomous AI agents that perform multi-step workflows. This hybrid system integrates AI reasoning with traditional security rules to inspect and govern agent actions before execution, addressing vulnerabilities like indirect prompt injection.",
-      "details": "The oversight agent functions as an active defence layer, inspecting real-time actions across complex workflows rather than merely monitoring prompts. By combining rule-based security tools with selective AI reasoning, the system automatically blocks detected threats while requiring human approval for high-stakes operations. This architecture has been deployed to protect tens of millions of internal developer actions and is currently being rolled out to specific Gemini app features to ensure secure command execution and web access.",
-      "conclusion": "This hybrid approach significantly enhances the resilience of autonomous systems against sophisticated adversarial attacks while maintaining operational efficiency. Organisations should adopt similar multi-layered security frameworks to ensure that AI agents remain under human control and protected against malicious instruction injection.",
-      "images": [
-        {
-          "url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
-          "caption": ""
-        }
-      ],
+      "metrics": [],
+      "overview": "Armin Ronacher’s end-of-year review examines the evolving landscape of agentic engineering and the critical need for experienced developers to engage with the rapid integration of large language models. The analysis highlights a growing divide between traditional open-source advocates and the current trajectory of AI-driven software development.",
+      "details": "The report argues that while open-source communities successfully secured liberal software licensing, the current paradigm shift involves companies training models on public data while restricting access to the resulting proprietary systems. This transition poses significant risks to the future of collaborative software development across major programming languages like Python, Rust, and JavaScript. Ronacher emphasises that the potential reconfiguration of labour and the moral challenges inherent in these technologies necessitate active participation from seasoned engineers who are currently opting out of the discourse.",
+      "conclusion": "The industry must bridge the gap between traditional open-source values and the realities of modern AI development to ensure ethical progress. Failure to integrate experienced voices into this conversation risks leaving the future of software infrastructure to be defined solely by closed-door corporate interests.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
     {
-      "id": "a3135bbcca50f158",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T11:11:31+00:00",
-      "original_words": 662,
-      "original_read_mins": 3,
+      "id": "57aa2403c8e75b79",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-27T10:05:56+00:00",
+      "original_words": 170,
+      "original_read_mins": 1,
       "cvss": null,
-      "metrics": [
-        "Storm-3429"
-      ],
-      "overview": "Ivanti has suspended all IT Service Management (ITSM) cloud environments following a sophisticated, AI-driven cyberattack that compromised multiple regional data centres. The incident involved the abuse of legitimate ITSM functionality to facilitate unauthorised access and persistence within customer environments.",
-      "details": "Threat actors utilised the ARTEX penetration testing framework to automate malicious activities, including the exploitation of stolen client secrets to compromise Microsoft Entra ID tenants. This campaign, attributed to the group Storm-3429, enabled attackers to conduct reconnaissance, search mailboxes, and establish persistent access via Microsoft Graph. While the breach appears limited to a small number of customers, the use of agentic offensive frameworks highlights a significant escalation in the automation of cyberattacks against enterprise infrastructure.",
-      "conclusion": "Organisations must immediately disable Anonymous User functionality and monitor for unauthorised service principal activity to mitigate further exposure. This incident underscores the critical risk posed by AI-enabled automation in bypassing traditional security controls, necessitating a shift towards more robust identity-centric defensive strategies.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "5afb29413c9a6b4e",
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-22T08:51:20+00:00",
-      "original_words": 726,
-      "original_read_mins": 3,
-      "cvss": {
-        "score": 9.8,
-        "severity": "Critical",
-        "cve": "CVE-2026-53921",
-        "source": "nvd"
-      },
-      "metrics": [
-        "16 MiB",
-        "CVE-2026-53921"
-      ],
-      "overview": "OpenWrt has released a critical security update to address a long-standing vulnerability within the uhttpd web server component. This flaw permits unauthenticated remote attackers to execute arbitrary commands with root privileges on affected router hardware.",
-      "details": "The vulnerability stems from improper memory handling within the uhttpd-mod-ubus module, where specifically crafted requests trigger a buffer overflow by exceeding a 16 MiB response limit. Because the affected code has been present since 2013, the vulnerability impacts a vast range of historical and current OpenWrt releases. Attackers can exploit this by sending malicious requests to the /ubus endpoint, which bypasses authentication mechanisms entirely to achieve full system compromise.",
-      "conclusion": "Given the severity of potential root-level exploitation, administrators must prioritise upgrading to the latest firmware immediately. Where immediate patching is unfeasible, network access to the web interface should be strictly restricted or disabled in favour of secure SSH management.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
-          "caption": ""
-        }
-      ],
+      "metrics": [],
+      "overview": "The integration of autonomous coding agents has fundamentally altered the management of technical debt within software development lifecycles. By delegating complex refactoring tasks to AI, developers can now address legacy code issues with minimal manual intervention.",
+      "details": "Previously, technical debt was viewed as a strategic trade-off between immediate development velocity and future maintenance overhead. With modern agentic workflows, developers can issue prompts to restructure methods, update documentation, and synchronise test suites as automated side quests. This shift allows for the continuous remediation of codebase quality, effectively reducing the long-term accumulation of technical debt that historically hindered project scalability and maintainability.",
+      "conclusion": "The ability to offload refactoring to AI agents necessitates a shift in engineering culture, where maintaining clean code becomes a low-friction, automated process rather than a burdensome manual task. Organisations must adopt these agentic workflows to maintain competitive velocity while ensuring long-term software integrity.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
