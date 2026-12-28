@@ -1,9 +1,125 @@
 {
-  "updated_at": "2026-12-27T20:44:03.067732+00:00",
-  "total_count": 52,
-  "quick_count": 45,
+  "updated_at": "2026-12-28T06:49:12.286674+00:00",
+  "total_count": 55,
+  "quick_count": 48,
   "deep_count": 7,
   "articles": [
+    {
+      "id": "fe5e5d7699d51489",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T05:46:55+00:00",
+      "original_words": 798,
+      "original_read_mins": 3,
+      "cvss": {
+        "score": 5.4,
+        "severity": "Medium",
+        "cve": "CVE-2018-10059",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2018-10059",
+        "GHSA-qpc4-4j9q-wc9g"
+      ],
+      "overview": "A critical authentication bypass vulnerability in the Cacti network monitoring tool allows unauthenticated attackers to create administrative accounts. This flaw arises when specific Nginx configurations forward requests to PHP-FPM without verifying the existence of the requested file.",
+      "details": "The vulnerability exploits a logic error where Cacti incorrectly identifies the requested page from the URL path, allowing attackers to bypass login checks by appending paths like /logout.php/ to sensitive administrative scripts. This mechanism enables unauthorised creation of permanent administrator accounts and the potential exposure of SNMP community strings from monitored devices. The issue specifically impacts environments where Nginx is configured to pass requests to PHP-FPM without performing a file existence check, effectively circumventing the application's security controls.",
+      "conclusion": "Organisations must immediately implement file existence checks within their Nginx configuration or set cgi.fix_pathinfo to zero in PHP-FPM to mitigate this risk. Administrators should also audit existing user accounts for unauthorised entries and rotate exposed SNMP community strings to ensure system integrity.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "c9236509423e6aa4",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T04:34:56+00:00",
+      "original_words": 756,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "180 days",
+        "90 days"
+      ],
+      "overview": "Mistral AI recently confirmed that an unauthorised intruder gained access to a limited number of Vibe sandboxes during early November. These temporary cloud environments, used for coding and office automation, potentially exposed sensitive customer source code, uploaded files, and session histories.",
+      "details": "The breach specifically impacted sandboxes created between November 3 and 4, which contained GitHub tokens and system credentials. Because these sandboxes operate in isolated environments, the company cannot definitively confirm which specific data sets were exfiltrated or copied by the attacker. Furthermore, standard GitHub audit logs for Git-related events are only retained for seven days, meaning the primary evidence for repository access was purged before customers were notified of the incident.",
+      "conclusion": "Affected organisations must immediately rotate all credentials, API keys, and GitHub tokens that were accessible within the compromised sandboxes. This incident highlights the critical operational risk of storing secrets in ephemeral AI workspaces and underscores the necessity of maintaining independent, long-term log retention for forensic auditing.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "7554ecbe47e372d1",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T04:16:20+00:00",
+      "original_words": 727,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "CVE-2026-149118",
+        "CVE-2026-149146",
+        "CVE-2026-137445",
+        "CVE-2026-146890"
+      ],
+      "overview": "A critical vulnerability in Apache ActiveMQ Classic allows unauthenticated remote code execution on message brokers where WebSocket connectors are enabled. This flaw enables attackers to bypass authentication mechanisms and execute arbitrary code with the privileges of the broker process.",
+      "details": "The vulnerability, tracked as CVE-2026-149118, stems from the broker processing crafted connection requests before verifying user credentials. While WebSocket transport is disabled by default in modern configurations, legacy deployments or custom configurations may leave port 61614 exposed to external traffic. Additionally, Apache released patches for 17 ActiveMQ vulnerabilities and 11 Airflow provider issues, including CVE-2026-149146, CVE-2026-137445, and CVE-2026-146890, which address unauthorised data access and credential exposure risks.",
+      "conclusion": "Organisations must immediately audit their ActiveMQ configurations to ensure WebSocket connectors are disabled or restricted if not strictly required. Administrators should prioritise upgrading to the latest releases to mitigate the risk of remote exploitation and unauthorised access to sensitive cloud service tokens.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "6b6899539012a119",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T03:49:24+00:00",
+      "original_words": 976,
+      "original_read_mins": 4,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Halo Service Solutions has taken its entire hosted HaloPSA platform offline following the public disclosure of an unauthenticated exploit chain, dubbed Halo2Shell. This vulnerability allows remote attackers to execute arbitrary code on servers without requiring login credentials.",
+      "details": "The exploit chain leverages an unsafe SQL lookup within the ticket-creation API to generate administrator-level API applications. Subsequent stages facilitate file writing and remote code execution via the wkhtmltoimage utility, potentially granting attackers SYSTEM-level privileges on the underlying Windows host. Because HaloPSA often manages sensitive client credentials and integrates directly with remote monitoring platforms, successful exploitation poses a severe risk of lateral movement into customer environments.",
+      "conclusion": "Self-hosted operators must immediately block access to vulnerable API endpoints at the firewall or take instances offline until official patches are applied. Organisations should conduct thorough forensic audits for unauthorised API applications, unexpected password resets, and suspicious file persistence to ensure no prior compromise occurred.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "2d4b25cc824eeaca",
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -1289,35 +1405,6 @@
       "images": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "7c825765ca7384c2",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "tier": "quick",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "original_words": 720,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [
-        "9 million grid cells",
-        "0.14 millimeters",
-        "12 million simulated light paths"
-      ],
-      "overview": "OpenAI has introduced a new capability for artists to generate and refine fully editable 3D animations using advanced AI models. This technology enables creators to build complex, interactive worlds by leveraging code-driven simulations for lighting, physics, and character movement.",
-      "details": "The GPT-Ada model facilitates this process by executing professional 3D tools to manage environmental assets, camera paths, and character choreography. By simulating intricate physical interactions, such as fluid dynamics and light path tracing, the model allows artists to maintain granular control over individual scene elements. This iterative workflow supports continuous refinement, enabling users to adjust visual designs, weather conditions, and camera angles through natural language prompts or manual intervention.",
-      "conclusion": "This integration of generative AI into animation pipelines significantly lowers the barrier for small teams to produce high-fidelity cinematic content. By automating complex physics and rendering tasks, the technology empowers creators to focus on artistic direction while maintaining the flexibility to modify production assets throughout the creative lifecycle.",
-      "images": [
-        {
-          "url": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/964d5bee-310c-4760-b542-23ac0481d87f.webp",
           "caption": ""
         }
       ],
