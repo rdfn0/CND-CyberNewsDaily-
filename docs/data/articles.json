@@ -1,9 +1,219 @@
 {
-  "updated_at": "2026-12-28T06:49:12.286674+00:00",
-  "total_count": 55,
-  "quick_count": 48,
-  "deep_count": 7,
+  "updated_at": "2026-12-28T19:09:56.383525+00:00",
+  "total_count": 52,
+  "quick_count": 44,
+  "deep_count": 8,
   "articles": [
+    {
+      "id": "42e497a13746593b",
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T18:59:00+00:00",
+      "original_words": 302,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [
+        "13 percent of the world’s scientific papers",
+        "500 journals"
+      ],
+      "overview": "Springer Nature, a major publisher hosting over 13 percent of global scientific research, has suffered a significant cyberattack that has disrupted access to hundreds of academic journals. The incident has forced the company to proactively shut down multiple platforms, leaving researchers unable to access publications or submit new work.",
+      "details": "The breach, detected on Christmas Eve, has rendered numerous systems inaccessible, with users encountering backend errors across the publisher's properties, including the Nature journal and BioMed Central. Springer Nature has engaged external cybersecurity experts to investigate the intrusion and is currently implementing a phased restoration of services. While the company claims there is no evidence that research records have been compromised, the operational paralysis has halted peer review processes and public access to critical scientific data.",
+      "conclusion": "This incident underscores the vulnerability of critical academic infrastructure to large-scale cyber disruptions, highlighting the necessity for robust contingency planning in scholarly publishing. Organisations must prioritise the resilience of their submission and hosting platforms to prevent prolonged outages that impede global scientific progress and research dissemination.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "9bcaf571f7b7e7c4",
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T17:15:00+00:00",
+      "original_words": 450,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "20 minutes",
+        "5,144 email addresses",
+        "82,849 emails",
+        "14,000 participants"
+      ],
+      "overview": "The Chaos Computer Club (CCC) experienced a targeted cyberattack during its annual conference in Hamburg, where an unauthorised actor hijacked the organisation's communication infrastructure. The attacker disseminated fraudulent security warnings to thousands of attendees, falsely claiming that the event was compromised and urging participants to evacuate or avoid the venue.",
+      "details": "The breach originated from an unsecured access point within the Request Tracker system, which is utilised for event coordination and speaker communications. Within a 20-minute window before organisers successfully blocked the unauthorised access, the attacker managed to dispatch automated messages to 5,144 unique email addresses. Furthermore, the organisation's security measures successfully intercepted and prevented the delivery of an additional 82,849 fraudulent emails, limiting the overall reach of the disinformation campaign.",
+      "conclusion": "This incident highlights the critical necessity of securing internal communication platforms and managing legacy data retention policies to prevent unauthorised exploitation. Organisations must prioritise the immediate sanitisation of deleted correspondence and the hardening of administrative access points to mitigate the risk of large-scale social engineering and reputational damage.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "1601dee3a8acf977",
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T16:45:00+00:00",
+      "original_words": 355,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$84.11 million",
+        "38 outside wallets",
+        "100 million users",
+        "$78 million",
+        "$10 billion"
+      ],
+      "overview": "Coinbase has confirmed a security incident involving the unauthorised withdrawal of over $80 million in corporate cryptocurrency assets on Christmas Day. The breach was attributed to a deposit processing bug that allowed attackers to drain funds from the exchange's hot wallets.",
+      "details": "Blockchain analysis identified $84.11 million in total transfers directed to 38 external wallets, primarily involving the stablecoin USDC before conversion into Ethereum. While the company maintains that customer accounts and funds remained secure throughout the event, the incident highlights persistent vulnerabilities in large-scale exchange infrastructure. Coinbase has since patched the underlying software defect and is actively pursuing recovery efforts for the stolen corporate capital.",
+      "conclusion": "This incident underscores the critical risk posed by deposit processing flaws in high-value financial platforms, necessitating rigorous automated auditing of transaction logic. Organisations must prioritise the isolation of corporate assets from operational hot wallets to mitigate the impact of similar exploitation vectors in the future.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "2962f1a0774c099d",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source_id": "google-ai-blog",
+      "source_name": "Google AI Blog",
+      "category": "tech",
+      "tier": "quick",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "original_words": 624,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Google has introduced a suite of AI-driven features within Search designed to assist users in achieving their 2027 personal resolutions. These tools leverage integrated AI modes to streamline financial planning, fitness tracking, skill acquisition, and travel logistics.",
+      "details": "The platform integrates Personal Intelligence with Google Wallet and Plaid to enable automated financial auditing and subscription management. Users can utilise Canvas in AI Mode to generate bespoke training schedules, coordinate local event bookings via Google Calendar, and perform real-time meal planning. Furthermore, the system facilitates language learning through customised practice scenarios and optimises travel expenditure by tracking flight prices and points-based redemption rates across supported providers.",
+      "conclusion": "These enhancements represent a shift towards proactive, context-aware personal assistance within the search ecosystem. By centralising data from disparate services, Google aims to increase user retention and operational efficiency in managing complex personal objectives.",
+      "images": [
+        {
+          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.width-1300.png",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "26bdf62190383578",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T15:45:22+00:00",
+      "original_words": 436,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$24 billion"
+      ],
+      "overview": "Mistral AI has disclosed a security breach involving unauthorised third-party access to its Vibe sandbox environments. The incident, which occurred in early November, potentially exposed sensitive user data including source code, uploaded files, and session histories.",
+      "details": "The breach specifically impacted Vibe sandboxes created between 3 and 4 November, which were used for Vibe Code and Vibe Work tasks. Although the company confirmed the intrusion was contained within hours and affected environments were decommissioned, the exact volume of compromised data remains unverified. This incident marks the second security disclosure for the firm this year, following a previous software supply-chain compromise involving contaminated SDK packages.",
+      "conclusion": "Users must immediately rotate all credentials and secrets previously stored within these temporary sandbox environments to mitigate the risk of persistent unauthorised access. This breach highlights the critical necessity for stringent access controls and data isolation within AI development platforms to prevent lateral movement and intellectual property theft.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "b97ad33d208085b4",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T15:23:54+00:00",
+      "original_words": 639,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "153 native system queries",
+        "136 data fields",
+        "8,291-byte encrypted report"
+      ],
+      "overview": "Anthropic has removed a controversial device-fingerprinting module, identified as Umber Finch, from its Claude Desktop application following public backlash regarding extensive data collection. The component was discovered by a researcher who reverse-engineered the software, revealing undocumented system scanning capabilities.",
+      "details": "The module performed 153 native system queries to generate reports containing 136 distinct data fields, including hardware identifiers, security software configurations, and user session activity. Captured network traffic confirmed the client transmitted an 8,291-byte encrypted payload to company servers. Anthropic stated the mechanism was an experimental test intended to identify and block account resellers, asserting that it did not record actual keystrokes or mouse inputs.",
+      "conclusion": "This incident highlights the significant privacy risks associated with opaque telemetry modules embedded in desktop applications. Users should ensure their software is updated to the latest version to confirm the removal of such components and maintain strict oversight of application permissions to prevent unauthorised system profiling.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "3c772d695f20526e",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T14:39:18+00:00",
+      "original_words": 509,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "99 percent of password spray attacks",
+        "97 percent of credential stuffing attacks",
+        "67 percent fewer compromises",
+        "50 mailboxes"
+      ],
+      "overview": "Microsoft has announced that SMTP basic authentication for Exchange Online will be disabled by default for existing tenants starting in late January 2027. This transition mandates the adoption of Modern Authentication, which utilises OAuth access tokens to mitigate risks associated with legacy credential handling.",
+      "details": "Basic authentication transmits credentials in plain text, rendering systems highly susceptible to man-in-the-middle, password-spray, and credential-stuffing attacks. Research indicates that over 99 percent of password-spray attacks and 97 percent of credential-stuffing incidents exploit legacy authentication protocols. Conversely, organisations that have transitioned to Modern Authentication have observed a 67 percent reduction in security compromises. While a self-service exemption for up to 50 mailboxes remains available until March 2027, Microsoft has confirmed that blocked mail flow resulting from this change will not qualify for urgent support escalations.",
+      "conclusion": "This shift is a critical security hardening measure designed to eliminate reliance on insecure legacy protocols. Organisations must prioritise migrating to OAuth-based authentication immediately to prevent service disruptions and reduce their exposure to automated credential-based threats.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Exchange-Online.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "ea4d217117676b44",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-28T13:28:56+00:00",
+      "original_words": 306,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Microsoft has introduced a new security feature for Teams that allows administrators to customise the list of blocked file extensions. This enhancement strengthens the existing Weaponizable File Protection mechanism, enabling organisations to proactively mitigate risks associated with malicious file attachments in chat and channel communications.",
+      "details": "Administrators can now define specific file types to be blocked by utilising the Set-CsTeamsMessagingConfiguration cmdlet or the Teams admin centre interface. This functionality is deployed across all major platforms, including desktop, web, Android, and iOS, ensuring consistent security enforcement within multi-tenant cloud environments. The update complements broader security initiatives, such as the automatic blurring of QR codes from external senders and AI-driven voice phishing detection, designed to counter social engineering and ransomware delivery attempts.",
+      "conclusion": "This granular control over file blocking is essential for organisations to defend against evolving malware delivery vectors. Security teams should immediately review and update their block lists to align with internal threat intelligence and reduce the attack surface for end-users.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/10/23/Microsoft-Teams-phishing.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "fe5e5d7699d51489",
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -1059,355 +1269,24 @@
       "rss_fallback": false
     },
     {
-      "id": "312cd7d4dc96082c",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
+      "id": "61b03a4e4628025f",
+      "title": "Backdoor in Debian Linux",
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "source_id": "schneier-on-security",
+      "source_name": "Schneier on Security",
       "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T18:33:14+00:00",
-      "original_words": 502,
-      "original_read_mins": 2,
+      "tier": "deep",
+      "published_at": "2026-12-28T12:03:41+00:00",
+      "original_words": 134,
+      "original_read_mins": 1,
       "cvss": null,
       "metrics": [
-        "32 hours"
+        "4KB"
       ],
-      "overview": "The World Wide Web Consortium (W3C) has suffered a significant security breach involving the unauthorised access of internal databases, source code, and confidential member communications. The incident was triggered by the exploitation of a remote code execution vulnerability within the organisation's Nu HTML Checker service.",
-      "details": "The attacker leveraged a critical flaw in the Nu HTML Checker to execute arbitrary commands, subsequently utilising compromised SSH keys and account credentials to move laterally across W3C infrastructure. Over a 32-hour window, the threat actor accessed internal databases containing participant records, staff emails, and sensitive financial documentation. The breach was identified following an alert regarding an unauthorised access token, prompting the immediate revocation of all credentials and sessions to contain the intrusion.",
-      "conclusion": "This incident highlights the severe risk posed by unpatched validation services in critical infrastructure. Organisations must prioritise the immediate rotation of all credentials and the implementation of strict schema validation to mitigate the threat of remote code execution and lateral movement.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "34c29a98abb7bf9a",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T17:40:49+00:00",
-      "original_words": 495,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "72 small online stores",
-        "5 websites affected via Clarip"
-      ],
-      "overview": "The threat actor QuickFetch has executed a series of sophisticated supply chain attacks by compromising third-party JavaScript scripts to inject malicious payment card skimmers into major e-commerce websites. This campaign has successfully targeted high-profile organisations, including DigiCert and Barnes & Noble, by exploiting vulnerabilities within external service providers.",
-      "details": "The attackers compromise legitimate scripts hosted on cloud platforms to execute malicious code directly within the browsers of unsuspecting customers. Once active, the skimmer captures sensitive payment data, including credit card numbers and personal contact information, before encrypting the exfiltrated data using an RSA public key and transmitting it via WebRTC. Initial activity involved 72 smaller online stores before the group escalated to targeting major enterprises through compromised translation and privacy software services.",
-      "conclusion": "These incidents highlight the critical risk posed by third-party dependencies in modern web architecture, necessitating rigorous integrity monitoring for all external scripts. Organisations must implement robust content security policies and consider using virtual payment cards to mitigate the impact of potential data exfiltration.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "b3c8df720cee7c15",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T16:50:51+00:00",
-      "original_words": 942,
-      "original_read_mins": 4,
-      "cvss": null,
-      "metrics": [
-        "50 rogue server addresses"
-      ],
-      "overview": "A sophisticated cyber-theft campaign is targeting small and medium-sized businesses across Southeast Asia by hijacking corporate WhatsApp accounts. Threat actors utilise malicious documents to deploy remote access software, enabling the automated theft of session data and sensitive browser information.",
-      "details": "The attack chain leverages a legitimate ManageEngine agent to establish persistence, allowing operators to exfiltrate WhatsApp Web sessions, browser cookies, and saved passwords via tools like WA Extractor and WA Sync. By loading stolen sessions directly into their own browsers, attackers bypass authentication mechanisms such as QR codes or one-time passwords. This operation facilitates the distribution of fraudulent invoices to the victim's contacts, effectively weaponising trusted business relationships to propagate the campaign further.",
-      "conclusion": "This campaign demonstrates a significant risk to corporate integrity, as the persistence of the rogue agent ensures ongoing access to cloud, banking, and email accounts. Organisations must implement strict endpoint controls to prevent unauthorised administrative privilege escalation and regularly audit for suspicious remote access software to mitigate this persistent threat.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "48310d2a9a64b753",
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T16:30:00+00:00",
-      "original_words": 363,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "1.7 million customers",
-        "£120 billion",
-        "$152 billion",
-        "£672 billion",
-        "$856 billion"
-      ],
-      "overview": "Fidelity International has disclosed a data breach affecting its UK personal investing platform, resulting in the unauthorised access of sensitive customer information. This incident follows a series of similar cyberattacks targeting major British investment firms during the final quarter of the year.",
-      "details": "The compromised data includes customer names, email addresses, dates of birth, and postcodes, which were exfiltrated via a third-party email communication platform. Fidelity confirmed that the breach was isolated to this communication tool and did not impact the core systems responsible for managing client investments or financial assets. The firm is currently notifying affected individuals and advising them to remain vigilant against targeted phishing attempts requesting security codes or urgent financial actions.",
-      "conclusion": "This breach highlights the critical operational risk posed by third-party service providers in the financial sector. Organisations must prioritise rigorous supply chain security audits and implement robust multi-factor authentication to mitigate the impact of compromised external communication platforms on client data privacy.",
+      "overview": "Google security researchers have identified a malicious backdoor embedded within the Debian Linux anacron package. This vulnerability was surreptitiously introduced under the guise of a bug fix, remaining undetected within the codebase for a full year.",
+      "details": "The backdoor functions by enabling an attacker to execute a 4KB payload as the root user, provided the payload matches a pre-defined SHA-256 hash. The malicious code was integrated directly into the official repository during a commit intended to address a specific bug report. While the exact nature of the payload remains unidentified, technical analysis suggests it acts as a stager designed to facilitate the execution of secondary, more complex malicious code on compromised systems.",
+      "conclusion": "This incident highlights the critical risk of supply chain attacks where malicious logic is disguised as routine maintenance. Organisations must implement rigorous code review processes and automated integrity checks to mitigate the threat of unauthorised code execution.",
       "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "a4d4fba3af4d839c",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T16:09:00+00:00",
-      "original_words": 519,
-      "original_read_mins": 2,
-      "cvss": {
-        "score": 4.0,
-        "severity": "Medium",
-        "cve": "CVE-2026-155101",
-        "source": "article"
-      },
-      "metrics": [
-        "CVE-2026-155101"
-      ],
-      "overview": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated attackers to reset the password of any local user account, including the highly privileged Global Owner. This flaw stems from improper handling of Unicode character case-folding within the password reset mechanism, enabling unauthorised account takeover.",
-      "details": "The vulnerability, tracked as CVE-2026-155101, exploits a mismatch in how the system processes case-fold twins, allowing an attacker to trigger a password reset for a target account by manipulating character casing. Because the Global Owner role possesses comprehensive administrative privileges across all managed projects and organisations, successful exploitation grants an attacker full control over the management console. The attack requires no prior authentication or user interaction, making it highly dangerous for any installation where self-registration is enabled.",
-      "conclusion": "Organisations must immediately audit their Ops Manager instances for unauthorised password reset activity and restrict registration policies to invitation-only mode to mitigate exposure. As no official patch is currently available, administrators should maintain heightened monitoring of audit logs and coordinate directly with MongoDB support to verify the security status of their specific deployment.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "4664bbacdfcd35bb",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T15:43:25+00:00",
-      "original_words": 740,
-      "original_read_mins": 3,
-      "cvss": {
-        "score": 9.2,
-        "severity": "Critical",
-        "cve": "CVE-2026-142621",
-        "source": "article"
-      },
-      "metrics": [
-        "CVE-2026-142621",
-        "CVE-2026-111006",
-        "CVE-2026-130389",
-        "CVE-2026-130388",
-        "CVE-2026-107509"
-      ],
-      "overview": "Grafana Labs has addressed a critical vulnerability within its monitoring software that could permit unauthenticated or low-privileged users to execute arbitrary code on the host server. This flaw stems from a race condition within the SQL Expressions feature, which processes queries directly on the server side.",
-      "details": "The vulnerability, identified as a memory corruption issue, is triggered by crafting recursive common table expressions within grouped queries. Because the SQL Expressions feature is enabled by default in recent releases, any user with Viewer-level access—or anonymous visitors on misconfigured instances—can potentially exploit the server. While no active exploitation has been confirmed, the flaw allows for significant system-level compromise by bypassing standard dashboard restrictions.",
-      "conclusion": "Organisations must immediately update their Grafana instances or disable the SQL Expressions feature via the configuration file to mitigate this critical risk. Failure to patch or restrict this functionality leaves infrastructure exposed to potential remote code execution by unauthorised actors.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "f2a2a378d4c3ab52",
-      "title": "Suspected scam compound boss extradited to US from Japan",
-      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T15:20:00+00:00",
-      "original_words": 533,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "$17 billion",
-        "$7.2 billion",
-        "2,000 mobile devices",
-        "68 computers",
-        "2,000 trafficked workers"
-      ],
-      "overview": "The United States has successfully extradited a suspected leader of a Southeast Asian scam compound from Japan to face criminal charges in Washington, D.C. This marks the first instance of a high-level operator from the regional scamming industry being brought to the U.S. to answer for human trafficking and financial fraud allegations.",
-      "details": "The defendant allegedly managed the Shunda Park compound in Myanmar, where victims were coerced into executing romance and cryptocurrency investment scams. Evidence was secured after a rebel group seized the facility, allowing investigators to analyse nearly 2,000 mobile devices and 68 computers. The operation involved systemic human rights abuses, including forced labour and torture, to maintain productivity quotas for illicit financial schemes targeting international victims.",
-      "conclusion": "This extradition signals a significant escalation in the FBI's Operation Blackout, demonstrating a commitment to dismantling transnational criminal networks through direct legal intervention. Organisations must recognise the growing threat posed by these sophisticated, industrial-scale fraud enterprises and strengthen defences against cryptocurrency-based investment scams.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "793ae5573437cc0b",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T15:00:10+00:00",
-      "original_words": 542,
-      "original_read_mins": 2,
-      "cvss": {
-        "score": 9.8,
-        "severity": "Critical",
-        "cve": "CVE-2026-147577",
-        "source": "nvd"
-      },
-      "metrics": [
-        "CVE-2026-147577",
-        "CVE-2026-145717",
-        "CVE-2026-131530",
-        "CVE-2026-142383",
-        "CVE-2026-131524"
-      ],
-      "overview": "The InfraTrust report highlights a significant escalation in cyber threats targeting network infrastructure, driven by the integration of AI agents into exploit development. These automated tools are enabling threat actors to identify and weaponise vulnerabilities in enterprise appliances with unprecedented speed and minimal human intervention.",
-      "details": "The report identifies 4,499 vulnerabilities across 18 infrastructure vendors, with 49 classified as critical and 92 allowing unauthenticated remote exploitation. Notably, 15 of the 22 vulnerabilities recently added to the CISA Known Exploited Vulnerabilities catalog were identified as being actively targeted by AI-driven campaigns. Attackers are increasingly leveraging flaws in third-party software bundled within firmware, forcing enterprises to rely on vendor-specific update cycles to remediate critical security gaps.",
-      "conclusion": "Organisations must immediately remove administrative interfaces from public exposure and prioritise the deployment of vendor hardening updates to mitigate automated exploitation risks. Post-patching, security teams should conduct thorough forensic audits to identify persistent backdoors and rotate all credentials stored on potentially compromised devices.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "07f5519c41b49174",
-      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T14:33:00+00:00",
-      "original_words": 525,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "750,000 customers",
-        "130 countries",
-        "22,000 small businesses and freelancers",
-        "€220 million",
-        "$235 million"
-      ],
-      "overview": "French accounting software provider Cegid has suspended two critical banking integration platforms following a cyberattack that facilitated unauthorised account testing. The incident has disrupted financial synchronisation services for thousands of business clients across multiple banking institutions.",
-      "details": "The breach specifically targeted the Cegid Relations Bancaires and Cegid Serveur Bancaire services, which act as conduits for bank statements and payment orders. Fintech firm Qonto reported that approximately 22,000 of its customers, representing 3% of its user base, were impacted by low-value testing attempts conducted through the compromised connection. While Qonto's internal systems remained secure, the incident highlights the systemic risk posed by third-party financial software providers.",
-      "conclusion": "This event underscores the critical vulnerability of supply chain dependencies within the financial sector, where a single service provider failure can trigger widespread operational disruption. Organisations must prioritise rigorous security audits of third-party integrations and implement robust monitoring to detect anomalous account activity originating from external software links.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "afe66a280596cf9f",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T13:54:39+00:00",
-      "original_words": 601,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [
-        "10 accounts",
-        "43,000 accounts",
-        "11.7 million customers",
-        "575 old purchases"
-      ],
-      "overview": "The indie game marketplace itch.io has disclosed a significant data breach involving the theft of account information and source code from a legacy server. The incident specifically impacts user data and purchase records associated with accounts registered prior to April 2015.",
-      "details": "Attackers utilised stolen credentials to access profile details, game lists, and earnings information, while also compromising 10 accounts via legacy email verification links. The breach exposed usernames, email addresses, bcrypt-hashed passwords, and sensitive financial records, including partial payment card numbers and bank details for a subset of sellers. In response, the platform invalidated compromised API keys, revoked access tokens, and forced password resets for approximately 43,000 accounts to mitigate further unauthorised activity.",
-      "conclusion": "Users with accounts established before April 2015 must immediately update their credentials and enable two-factor authentication to prevent potential credential stuffing attacks. This incident underscores the critical necessity of decommissioning legacy infrastructure and maintaining robust cryptographic standards to protect historical user data from modern exploitation.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "4270f7b19581c110",
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T10:40:05+00:00",
-      "original_words": 515,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "$1.19 trillion",
-        "18 million customers",
-        "8,400 advisors"
-      ],
-      "overview": "Voya Financial has disclosed a significant cybersecurity breach involving unauthorised access to two of its online portals. The incident resulted in the exfiltration of sensitive personal data belonging to a substantial number of the firm's financial advisors.",
-      "details": "The attackers successfully accessed internal systems, leading to the theft of names and Social Security numbers for more than 8,400 financial advisors. While the firm manages $1.19 trillion in assets and serves 18 million customers, Voya confirmed that the breach was contained without impacting customer funds or disrupting core operational services. The company is currently conducting a forensic investigation and has initiated mandatory notifications to affected individuals and relevant state regulatory authorities.",
-      "conclusion": "This breach highlights the persistent targeting of financial services infrastructure, necessitating rigorous access controls and continuous monitoring of portal security. Organisations must prioritise the protection of advisor credentials to prevent downstream identity theft and mitigate the risk of further unauthorised data exposure.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "06bbdc7dd2993926",
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T10:00:46+00:00",
-      "original_words": 1056,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "11 customers",
-        "21 minutes",
-        "15 hours",
-        "17 hours"
-      ],
-      "overview": "ScyllaDB experienced a security breach where an attacker gained unauthorised access to its cloud database service via a server-side request forgery vulnerability in an internal Jenkins tool. The intruder successfully re-entered the environment using stolen credentials that remained active despite being deleted from the build server.",
-      "details": "The attacker exploited an internet-facing tool to extract Jenkins administrator tokens, subsequently decrypting bulk credentials to access customer database clusters. Although ScyllaDB initiated containment procedures, including rotating secrets and blocking malicious IP addresses, the attacker leveraged persistent session tokens to maintain access for over 15 hours. The breach impacted 11 customers, resulting in unauthorised data exposure, though no evidence suggests data modification or deletion occurred during the incident.",
-      "conclusion": "This incident highlights the critical danger of failing to revoke session tokens alongside credential deletion, as stolen credentials remain valid until the issuing service explicitly invalidates them. Organisations must implement robust identity lifecycle management and ensure that internal tools are strictly isolated from public networks to prevent similar lateral movement and persistent unauthorised access.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
-          "caption": ""
-        }
-      ],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
