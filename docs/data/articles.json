@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T19:09:56.383525+00:00",
-  "total_count": 52,
-  "quick_count": 44,
+  "updated_at": "2026-12-29T03:00:39.469101+00:00",
+  "total_count": 48,
+  "quick_count": 40,
   "deep_count": 8,
   "articles": [
     {
@@ -1160,112 +1160,6 @@
         }
       ],
       "summariser": "extractive",
-      "rss_fallback": false
-    },
-    {
-      "id": "31a63791d215f879",
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T21:25:00+00:00",
-      "original_words": 464,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "$5 million",
-        "$200 billion",
-        "$380 million",
-        "50 million customers",
-        "200 countries"
-      ],
-      "overview": "MoneyGram has reached a $5 million settlement with the New York Department of Financial Services following a significant 2024 cyberattack. The incident exposed critical failures in the company's cybersecurity governance and internal control procedures.",
-      "details": "Investigators determined that threat actors successfully impersonated employees to manipulate the IT help desk into bypassing multi-factor authentication protocols. This breach granted attackers unauthorised access to the internal network, resulting in the theft of sensitive consumer data, including Social Security numbers and government identification documents. The outage severely disrupted global remittance services, impacting a platform that facilitates over $200 billion in annual transactions across 200 countries.",
-      "conclusion": "This settlement underscores the operational risk posed by inadequate third-party vendor oversight and lax help desk authentication procedures. Organisations must enforce rigorous identity verification standards to prevent credential harvesting, as such systemic failures can lead to massive data exfiltration and significant regulatory penalties.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "b6b1573ad6973412",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T20:56:29+00:00",
-      "original_words": 407,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "1,350,867 records",
-        "149 countries"
-      ],
-      "overview": "Casio has confirmed a significant data breach originating from its third-party e-commerce service provider, Yotpo. This incident resulted in the unauthorised exposure of personal customer information across multiple international markets.",
-      "details": "The breach involved the compromise of Yotpo's systems, which subsequently exposed 1,350,867 customer records belonging to Casio users in Japan, the United States, and the United Kingdom. The compromised data fields include full names, email addresses, and telephone numbers, though Casio has clarified that no payment card information was stored or accessed during this specific event. The incident is part of a broader security failure at Yotpo that has impacted numerous global retailers, including major brands like Barnes & Noble and Ledger.",
-      "conclusion": "This incident underscores the critical operational risks associated with third-party supply chain dependencies in e-commerce. Affected customers must exercise heightened vigilance against targeted phishing and social engineering attempts, as the exposed contact details are likely to be exploited by malicious actors for fraudulent communications.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/23/casio.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "bad2fc5bfb10b555",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T20:19:22+00:00",
-      "original_words": 370,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "1,089 cyber incident reports",
-        "70% increase in cyber incidents"
-      ],
-      "overview": "Multiple Australian federal agencies are proactively suspending non-essential online services during the holiday period to mitigate cybersecurity risks. This strategic measure follows official guidance from the Australian Signals Directorate, which advises critical infrastructure operators to reduce their internet-facing attack surface while IT staffing levels are reduced.",
-      "details": "The Australian Securities and Investments Commission and the Department of Employment and Workplace Relations are among the entities taking systems offline, impacting corporate registrations, recruitment portals, and vocational training services. This decision is informed by a significant rise in cyber incident reports, which increased by 70% compared to the previous year. Agencies are implementing an 'assume breach' posture, which includes blocking unknown traffic and lowering thresholds for suspicious activity to prevent potential exploitation during the holiday window.",
-      "conclusion": "These planned outages represent a defensive posture designed to protect sensitive government data when monitoring capabilities are constrained. Organisations should adopt similar risk-reduction strategies by isolating non-essential systems and tightening traffic filtering protocols to maintain security integrity during periods of reduced operational oversight.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "2acac6b73ab1058d",
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-23T20:00:00+00:00",
-      "original_words": 733,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [
-        "488,000 residents in Omaha",
-        "150,000 residents in Douglas County",
-        "6 days ransom deadline"
-      ],
-      "overview": "The City of Omaha and Douglas County have confirmed a significant ransomware attack by the INC gang, resulting in the theft of sensitive resident data and widespread disruption to municipal services. Simultaneously, multiple U.S. states, including Kansas, Missouri, and Maryland, have declared states of emergency following coordinated cyberattacks targeting unemployment insurance systems.",
-      "details": "The Omaha incident, which began in mid-December, compromised data belonging to nearly 500,000 residents and crippled critical police and government network infrastructure. In parallel, a separate wave of AI-powered attacks has impacted over thirty states, specifically targeting unemployment benefit platforms. In Kansas alone, these intrusions resulted in the exfiltration of Social Security numbers for claims filed over an eight-year period, leaving thousands of citizens unable to access essential financial benefits.",
-      "conclusion": "These concurrent attacks highlight a severe escalation in the targeting of public sector infrastructure, necessitating a shift toward federal-level disaster response coordination between CISA and FEMA. Municipalities and state agencies must prioritise the hardening of legacy systems and implement robust data protection measures to mitigate the cascading operational and privacy risks posed by sophisticated ransomware syndicates.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
     {
