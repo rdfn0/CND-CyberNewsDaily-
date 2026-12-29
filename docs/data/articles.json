@@ -1,9 +1,257 @@
 {
-  "updated_at": "2026-12-29T12:42:08.593211+00:00",
-  "total_count": 49,
-  "quick_count": 40,
-  "deep_count": 9,
+  "updated_at": "2026-12-29T22:15:19.631345+00:00",
+  "total_count": 53,
+  "quick_count": 43,
+  "deep_count": 10,
   "articles": [
+    {
+      "id": "6d4f63d751ec103b",
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T21:19:00+00:00",
+      "original_words": 363,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "2 dozen states impacted"
+      ],
+      "overview": "Wyoming Governor Mark Gordon has declared a state of emergency following a series of sophisticated, AI-assisted cyberattacks targeting state websites and critical infrastructure. This action makes Wyoming the fourth state to formalise an emergency response to a broader wave of regional cyber intrusions occurring throughout December.",
+      "details": "The attacks commenced on 8 December when a financial system vendor detected suspicious activity, leading to subsequent mass exploitation events identified by cybersecurity partners. These incidents specifically targeted state servers and application vulnerabilities, with attackers attempting to exfiltrate machine keys. While critical portals for unemployment, payroll, and retirement remain operational, officials have confirmed that some personal information was successfully exfiltrated during the breach, prompting an ongoing forensic investigation.",
+      "conclusion": "The declaration authorises the deployment of the National Guard to bolster incident response capabilities alongside federal coordination. Organisations must prioritise securing machine keys and patching web server vulnerabilities to mitigate the risks posed by increasingly automated and AI-driven exploitation tools.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "b4a47073b45a46f0",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T20:36:45+00:00",
+      "original_words": 524,
+      "original_read_mins": 2,
+      "cvss": {
+        "score": 9.2,
+        "severity": "Critical",
+        "cve": "CVE-2026-160619",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2026-160619",
+        "CVE-2026-160620",
+        "CVE-2026-160621",
+        "CVE-2026-160616",
+        "4 vulnerabilities"
+      ],
+      "overview": "PaperCut has issued emergency security updates to address seven vulnerabilities within its NG and MF print management software. These flaws, which include critical remote code execution risks, have been actively exploited in zero-day attacks targeting internet-exposed servers.",
+      "details": "Attackers successfully chained up to four distinct vulnerabilities to bypass security controls and achieve remote code execution on compromised systems. The identified flaws span multiple attack vectors, including Java deserialisation, improper Unicode handling, and insecure authentication token generation. These vulnerabilities affect all previously released versions of the software across Windows, Linux, and macOS platforms, necessitating immediate remediation for all public-facing infrastructure.",
+      "conclusion": "Organisations must prioritise patching immediately and restrict inbound internet access to affected servers to mitigate further exploitation. Given the potential for full system compromise, administrators should conduct thorough forensic reviews for indicators of compromise and perform full server rebuilds if unauthorized activity is detected.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "78b87d37d63a4c3a",
+      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+      "url": "https://therecord.media/playstation-privacy-policy-ai",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T19:45:00+00:00",
+      "original_words": 427,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "127 million monthly active users"
+      ],
+      "overview": "Sony has updated its privacy policy to permit the utilisation of PlayStation customer data for the development and training of artificial intelligence models. This policy shift, which was implemented in September, was only formally communicated to the user base several months later via email notification.",
+      "details": "The revised policy grants Sony the authority to process personal information to enhance services and optimise new technologies, including machine learning capabilities. Crucially, the updated terms do not provide users with an opt-out mechanism to prevent their data from being incorporated into AI training sets. While the company claims the changes aim to simplify regional policy differences, the scope of data usage remains opaque, with no specific details provided regarding which data points are being harvested for model development.",
+      "conclusion": "This lack of transparency and the absence of an opt-out feature present significant privacy concerns for the gaming community. Users should proactively restrict data collection settings, such as disabling targeted advertising and voice transcript recording, to mitigate potential exposure until clearer governance is established.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "50ff8fd4110b2937",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T19:17:32+00:00",
+      "original_words": 516,
+      "original_read_mins": 2,
+      "cvss": {
+        "score": 10.0,
+        "severity": "Critical",
+        "cve": "CVE-2026-81735",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2026-81735",
+        "40,000 stars",
+        "4,000 forks",
+        "GHSA-h392-jwjc-v348"
+      ],
+      "overview": "A critical remote code execution vulnerability in ByteDance's UI-TARS AI agent project is currently being exploited in the wild. The flaw enables unauthenticated attackers to execute arbitrary shell commands and manipulate files on systems running the affected MCP servers.",
+      "details": "The vulnerability stems from MCP servers incorrectly binding to all network interfaces instead of localhost when operating in HTTP mode, despite documentation claims. Although a patch was applied to the GitHub source code, it was never propagated to the npm package repository, leaving users of the distributed software exposed. Furthermore, a secondary DNS rebinding vulnerability remains entirely unpatched, allowing attackers to chain exploits to move laterally from compromised servers to developer workstations.",
+      "conclusion": "Organisations must immediately transition affected MCP servers to stdio mode or isolate them from network access to prevent exploitation. Security teams should conduct thorough forensic investigations for unauthorised activity and rotate all potentially compromised SSH keys, cloud credentials, and authentication tokens.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/10/09/hacker-box.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "656fb6683595766d",
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "url": "https://therecord.media/starlink-hack-vienna-students",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T16:45:00+00:00",
+      "original_words": 475,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$100,000"
+      ],
+      "overview": "Two university students from the Vienna University of Technology successfully compromised a Starlink satellite terminal, gaining full control over its operating system. This research led to the discovery of a critical unauthenticated remote code execution vulnerability, which was subsequently reported to and patched by SpaceX.",
+      "details": "The researchers chained two distinct vulnerabilities to bypass robust security protections, including sandboxing and firewall configurations, within the terminal's embedded architecture. By gaining local network access, the pair demonstrated the ability to manipulate data processed by the dish, highlighting potential risks to terminal integrity. Despite the device's sophisticated security posture, the exploit required a combination of specialised hardware and software expertise to achieve successful execution.",
+      "conclusion": "This incident underscores the necessity of rigorous vulnerability research in satellite communication hardware to prevent potential exploitation by sophisticated actors. Organisations must prioritise rapid patching cycles and hardware-level security audits to mitigate risks associated with remote code execution in critical IoT infrastructure.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "3e397fcd70b21968",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T16:32:43+00:00",
+      "original_words": 504,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "25 states",
+        "30 state agencies"
+      ],
+      "overview": "The State of Wyoming has declared a formal state of emergency following a series of sophisticated cyberattacks that compromised government systems and resulted in the theft of personal data. These incidents, which disrupted critical public infrastructure, have necessitated the mobilisation of the Wyoming National Guard to assist in recovery and security operations.",
+      "details": "The attacks exploited vulnerabilities in web servers and applications, leading to significant IT outages and the exfiltration of sensitive information belonging to state employees and citizens. Officials confirmed that these incidents were part of a broader, coordinated campaign impacting public sector infrastructure across more than 25 states. The state is currently rebuilding affected applications on clean infrastructure, requiring comprehensive security evaluations and mandatory credential resets for over 30 state agencies and departments before services can be restored.",
+      "conclusion": "This event highlights the escalating threat posed by AI-assisted cyberattacks against government entities, necessitating immediate adoption of multi-factor authentication and heightened vigilance against phishing. The state's mandated infrastructure audit serves as a critical operational response to ensure long-term resilience against future exploitation of public sector systems.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "b90e212675a7f965",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T15:00:16+00:00",
+      "original_words": 410,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Google has confirmed a security breach involving the theft of source code for two of its Gemini artificial intelligence models, specifically Gemini 4 Hydrogen and Gemini 4 Carbon. The incident occurred within a standalone cloud testing environment after a threat actor successfully compromised an employee credential.",
+      "details": "The unauthorised access took place over a two-day period, during which the attacker extracted proprietary code from the targeted AI models. Google’s internal investigation has confirmed that no customer data, training datasets, or other unreleased next-generation models were accessed during the intrusion. The company has since remediated the vulnerability and blocked the attacker's access to the affected cloud environment, maintaining that core operations remain unaffected.",
+      "conclusion": "This incident highlights the escalating risk of intellectual property theft targeting AI infrastructure, necessitating more robust credential management and automated threat detection. Organisations must prioritise the implementation of rigorous security frameworks to defend against sophisticated attempts to replicate or steal sensitive AI model architectures.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "cfa353ab78cfbcc4",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source_id": "google-ai-blog",
+      "source_name": "Google AI Blog",
+      "category": "tech",
+      "tier": "quick",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "original_words": 1053,
+      "original_read_mins": 5,
+      "cvss": null,
+      "metrics": [
+        "60 announcements",
+        "12B parameter Gemma 4 model"
+      ],
+      "overview": "Google’s 2026 product roadmap focused on the rapid expansion of the Gemini ecosystem, introducing a diverse array of multimodal models and hardware integrations. The year was defined by continuous iterative releases across consumer applications, cloud infrastructure, and specialised research domains.",
+      "details": "The company deployed numerous model series, including the Gemini 3 and 4 families, alongside specialised iterations like Gemini Titanium for cybersecurity and Gemini Helium for high-volume workloads. Hardware advancements included the introduction of eighth-generation TPUs, specifically the TPU 8t for training and TPU 8i for inference, alongside new consumer devices like the Googlebook and Pixel 11. Furthermore, the release of open models such as Gemma 4 and CellGemma provided developers and researchers with enhanced tools for local execution and biological predictive modelling.",
+      "conclusion": "This aggressive release cadence underscores a strategic shift toward embedding AI agents directly into core productivity tools and specialised infrastructure. Organisations must now evaluate the integration of these high-frequency model updates to maintain operational efficiency and security posture.",
+      "images": [
+        {
+          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.width-1300.png",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "e69ef195ac7c9208",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source_id": "google-ai-blog",
+      "source_name": "Google AI Blog",
+      "category": "tech",
+      "tier": "quick",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "original_words": 1460,
+      "original_read_mins": 6,
+      "cvss": null,
+      "metrics": [
+        "5x more verified vulnerabilities",
+        "15 minutes",
+        "$0.10",
+        "33% faster"
+      ],
+      "overview": "Google has announced a suite of specialised AI models and agents designed to enhance operational efficiency, cybersecurity, and creative workflows. These updates include advancements in multimodal processing, real-time audio-visual communication, and domain-specific tools for healthcare and software development.",
+      "details": "The Gemini Titanium cybersecurity model demonstrated a 5x increase in verified vulnerability detection compared to industry peers, identifying critical access bypasses in 15 minutes. Concurrently, the Gemini Decision 2 model achieves high-speed multimodal scoring at a cost of $0.10 per million input tokens. Additionally, Gemini Notebook updates have improved query performance by 33% while significantly reducing hallucination rates.",
+      "conclusion": "These developments signal a shift toward highly specialised, cost-effective AI agents capable of autonomous, multi-step business and security operations. Organisations should prioritise integrating these models to automate complex workflows and strengthen defensive postures against AI-assisted threats.",
+      "images": [
+        {
+          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "342f77946780c1c8",
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -1001,168 +1249,28 @@
       "rss_fallback": false
     },
     {
-      "id": "a6fe285158f80e59",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T20:35:45+00:00",
-      "original_words": 555,
-      "original_read_mins": 2,
+      "id": "b43fb694a8894f07",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-29T20:24:35+00:00",
+      "original_words": 2341,
+      "original_read_mins": 10,
       "cvss": null,
       "metrics": [
-        "1.1 million people affected"
+        "25 videos",
+        "10 major new features",
+        "20 minutes of raw footage"
       ],
-      "overview": "NHG Health in Singapore has reported a significant data breach impacting approximately 1.1 million individuals. The incident involved unauthorised access to a customer relationship management system, potentially facilitated by the use of artificial intelligence tools by threat actors.",
-      "details": "The breach occurred through a feedback survey application, where attackers exploited a system weakness and misused session keys to mimic legitimate user activity. This allowed unauthorised access on three separate occasions during August and September. Exposed data includes names, contact details, National Registration Identity Card numbers, ages, and administrative codes for chronic diseases, though core medical records and financial information remained isolated and secure.",
-      "conclusion": "This incident highlights the escalating threat posed by AI-enabled cyberattacks against critical public infrastructure. Organisations must prioritise frequent security updates and adopt AI-driven penetration testing to defend against increasingly sophisticated, automated exploitation techniques that bypass traditional security perimeters.",
+      "overview": "The Datasette advent calendar project involved publishing a daily video series throughout December 2026 to showcase new features within the Datasette ecosystem. This initiative served both as a technical documentation effort for recent platform updates and as a personal exercise to improve video production workflows.",
+      "details": "The project featured 25 videos, including 22 recorded by the author and three by a contributor, covering ten major feature launches such as LLM server integration, migration tools, and browser-based data editing. Production relied on a streamlined workflow using Descript for initial recording and AI-driven editing via GPT-6.3 Astra and Claude Opus 5.6. These models utilised ffmpeg and subtitle analysis to automate the editing process, reducing the time required to produce five minutes of content to approximately 30 minutes.",
+      "conclusion": "This experiment demonstrates that AI-assisted video editing significantly lowers the barrier for technical content creation, enabling developers to document complex software features efficiently. Future development will likely leverage these automated workflows to maintain comprehensive, accessible documentation for the Datasette platform.",
       "images": [
         {
-          "url": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "d99f24c7d7d13030",
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T16:02:30+00:00",
-      "original_words": 523,
-      "original_read_mins": 2,
-      "cvss": {
-        "score": 8.8,
-        "severity": "High",
-        "cve": "CVE-2026-81578",
-        "source": "nvd"
-      },
-      "metrics": [
-        "CVE-2026-81578",
-        "CVE-2026-82078",
-        "48 hours",
-        "440 instances",
-        "48 countries"
-      ],
-      "overview": "PaperCut has issued a critical warning regarding sophisticated, AI-generated multi-step attacks targeting internet-facing instances of its NG/MF print management software. These campaigns leverage automated techniques to exploit complex vulnerability chains, necessitating immediate defensive measures from administrators.",
-      "details": "Security researchers identified that threat actors are utilising AI models to reverse engineer and weaponise patches within a 48-hour window. Previous campaigns involving similar exploitation methods have successfully compromised at least 440 server instances across 48 countries. The current attack vector involves unauthorised administrative account creation, suspicious plugin installation, and anomalous outbound network traffic, indicating a high level of persistent threat activity.",
-      "conclusion": "Organisations must immediately restrict public internet access to PaperCut NG/MF servers to mitigate the risk of exploitation. Administrators should prioritise auditing system logs for unauthorised account modifications and prepare for an urgent upgrade to the latest secure software release to prevent potential data compromise.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "500c5ebc8d82d82f",
-      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "original_words": 508,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The United States Department of Defence has unveiled a new cyber strategy that formalises the recruitment of private sector entities to conduct offensive cyber operations against foreign adversaries. This policy shift introduces a 'cyber effects as a service' model, designed to leverage commercial tradecraft and infrastructure to achieve rapid mission-ready outcomes under government oversight.",
-      "details": "The initiative moves the military away from traditional, lengthy procurement cycles for bespoke software and internal training, opting instead to utilise pre-qualified commercial consortia for specific operational tasks. By transitioning to a proactive, risk-tolerant posture, the department aims to counter the increasing pace and sophistication of state-sponsored threats, such as recent large-scale telecommunications espionage. The strategy integrates cyber capabilities across all warfighting domains and includes a nine-point action plan to accelerate the adoption of artificial intelligence and restructure U.S. Cyber Command.",
-      "conclusion": "This strategic pivot signifies a fundamental change in national security policy, prioritising speed and private-sector agility to dominate the digital battlespace. Organisations must prepare for a more aggressive cyber environment where the boundary between state-led and commercial offensive operations becomes increasingly blurred, necessitating enhanced vigilance against state-sponsored digital threats.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "355e25057fd518ae",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T14:09:37+00:00",
-      "original_words": 1081,
-      "original_read_mins": 5,
-      "cvss": null,
-      "metrics": [
-        "300+ payment pages",
-        "2.7 KB",
-        "1.06 million requests",
-        "1.69 million requests",
-        "290 store ordering pages"
-      ],
-      "overview": "A sophisticated digital skimming operation, codenamed PartyLine, has compromised over 300 payment portals across eight countries, including critical infrastructure for tax, utility, and social security payments. This campaign utilises stealthy JavaScript loaders to inject malicious code into trusted third-party scripts, enabling the silent exfiltration of sensitive financial data.",
-      "details": "The attackers employ a novel technique that establishes a WebRTC data channel on UDP port 40000 to deliver a 2.7 KB skimmer directly into the browser memory, bypassing traditional Content Security Policies and web traffic monitoring tools. By masquerading as legitimate libraries like Vue or jQuery, the loaders remain undetected while harvesting card details, names, and contact information the moment a user interacts with a payment field. The operation has demonstrated significant scale, with malicious loaders requested over 1.69 million times within a single month.",
-      "conclusion": "This campaign highlights a critical shift towards fileless, protocol-based exfiltration that evades standard security controls. Organisations must immediately audit their checkout pages for unauthorised WebRTC connections and implement strict dependency pinning to mitigate the risk of supply chain script injection.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "eb23ca96538ba139",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T14:00:43+00:00",
-      "original_words": 468,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "17.45 million customers",
-        "17.45 million users"
-      ],
-      "overview": "KFC Japan has confirmed a significant data breach involving a third-party cloud analytics provider, resulting in the unauthorised extraction of sensitive customer information. The incident impacts a substantial portion of the company's digital user base, necessitating an immediate investigation into the scope of the exposed data.",
-      "details": "The breach potentially compromises the personal records of up to 17.45 million customers and employees, including membership identifiers, full names, telephone numbers, email addresses, and KFC card details. While the company confirmed that credit card numbers and account passwords remain secure due to the absence of stored financial data and the use of email-based authentication, the exposure of personal identification numbers and external service links presents a significant privacy risk. KFC Japan has since blocked the unauthorised access route and suspended specific prepaid card functions to contain the threat.",
-      "conclusion": "This incident highlights the critical security risks inherent in third-party cloud dependencies, particularly for organisations managing large-scale consumer databases. Affected users must remain vigilant against targeted phishing attempts and unauthorised account activity, while the company must prioritise strengthening supply chain security to prevent further unauthorised data exfiltration.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "6abdb8cfb1c80171",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T13:02:50+00:00",
-      "original_words": 516,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "48 hours"
-      ],
-      "overview": "PaperCut has issued an urgent security warning regarding active, AI-assisted exploitation of vulnerabilities within its internet-facing NG and MF print management servers. Threat actors are leveraging advanced artificial intelligence to rapidly reverse-engineer patches and develop multi-step attack chains against these systems.",
-      "details": "The vendor reports that automated bots are weaponising security fixes within a 48-hour window, necessitating immediate defensive action from administrators. While specific technical identifiers for the vulnerabilities remain undisclosed pending the release of patches, the company confirmed that recent software branches are currently susceptible to these targeted incursions. Attackers are utilising these sophisticated methods to gain unauthorised access, prompting the vendor to advise organisations to treat their infrastructure as high-risk.",
-      "conclusion": "Organisations must immediately restrict internet access to PaperCut NG and MF servers to mitigate the risk of compromise until official patches are deployed. Administrators should proactively monitor for indicators of compromise, such as rogue accounts or unexplained service restarts, and prepare to perform full system rebuilds from clean backups if suspicious activity is detected.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg",
+          "url": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
           "caption": ""
         }
       ],
