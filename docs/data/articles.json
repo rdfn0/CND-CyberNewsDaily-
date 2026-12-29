@@ -1,9 +1,132 @@
 {
-  "updated_at": "2026-12-29T03:00:39.469101+00:00",
-  "total_count": 48,
+  "updated_at": "2026-12-29T12:42:08.593211+00:00",
+  "total_count": 49,
   "quick_count": 40,
-  "deep_count": 8,
+  "deep_count": 9,
   "articles": [
+    {
+      "id": "342f77946780c1c8",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T07:50:25+00:00",
+      "original_words": 766,
+      "original_read_mins": 3,
+      "cvss": {
+        "score": 10.0,
+        "severity": "Critical",
+        "cve": "CVE-2026-81735",
+        "source": "article"
+      },
+      "metrics": [
+        "CVE-2026-81735",
+        "CVE-2025-66414",
+        "CVE-2026-95855",
+        "CVE-2026-77359"
+      ],
+      "overview": "A critical, actively exploited authentication vulnerability in ByteDance's UI-TARS AI agent allows remote attackers to execute arbitrary commands. Despite a patch being merged into the GitHub repository, the fix was never propagated to the npm ecosystem, leaving numerous downstream packages exposed to full system compromise.",
+      "details": "The vulnerability stems from Model Context Protocol servers failing to require credentials while listening on all network interfaces. Attackers can chain this flaw with a secondary DNS rebinding vulnerability to bypass localhost restrictions and gain unauthorised access to file systems and command execution tools. Between August and December 2026, the affected npm packages recorded over 24,000 combined downloads, highlighting a significant and ongoing supply chain risk.",
+      "conclusion": "Organisations must immediately audit their environments for UI-TARS deployments and remove vulnerable npm packages to prevent remote exploitation. Until official patches are released, administrators should explicitly bind servers to localhost and implement strict host header validation to mitigate the risk of unauthorised command execution.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "456897b9712a47f6",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T04:18:04+00:00",
+      "original_words": 708,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Halo has confirmed active exploitation of the Halo2Shell vulnerability, a critical security flaw affecting unpatched self-hosted instances of the HaloPSA platform. This zero-day vulnerability allows unauthorised actors to gain administrative control over affected Windows servers.",
+      "details": "The exploit enables unauthenticated attackers to generate administrator API keys, reset passwords, and execute arbitrary commands with SYSTEM-level privileges by leveraging the McpManagementService COM objref trick. Threat actors have been observed using specific User-Agent strings and malicious file patterns to facilitate remote code execution. While hosted instances have been secured, self-hosted environments remain at risk if they have not been updated or if they were compromised prior to the application of security patches.",
+      "conclusion": "Organisations must immediately audit their self-hosted HaloPSA servers for indicators of compromise, as applying patches does not remediate existing unauthorised access. Administrators should verify SQL permissions and remove any persistent backdoors, such as rogue API keys or local accounts, to ensure full system recovery.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "3bc5bd7cdf774012",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T04:07:44+00:00",
+      "original_words": 1169,
+      "original_read_mins": 5,
+      "cvss": null,
+      "metrics": [
+        "250 million downloads",
+        "65085BD7D5B3F8290135E474F7A793EC618353C8",
+        "B927BC784C25B8F47643797F9808A54C5E6EF7A6"
+      ],
+      "overview": "The Lantern VPN project has confirmed that a security breach resulted in the exposure of critical signing keys used for Android and Linux software distribution. Despite rotating keys for some platforms, the project continues to use a compromised signing key for direct Android APK downloads to maintain update compatibility for existing users.",
+      "details": "The exposed Android signing key remains active because the application's update mechanism requires a matching certificate, and no migration path has been implemented to transition installed clients to a new key. While Linux repository and transport module keys were successfully rotated, the breach also resulted in the theft of user account data, including email addresses, subscription statuses, and usage timelines. The project reports that the intrusion occurred via an employee's compromised workstation over a two-day period in December.",
+      "conclusion": "This incident presents a significant supply chain risk, as the compromised signing key could allow attackers to distribute malicious updates to users who rely on direct downloads. Users must exercise extreme caution by avoiding unofficial APK sources and should monitor for official guidance on potential key migration or reinstallation procedures.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "25292a9e203e600b",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T03:48:40+00:00",
+      "original_words": 905,
+      "original_read_mins": 4,
+      "cvss": {
+        "score": 9.8,
+        "severity": "Critical",
+        "cve": "CVE-2026-90436",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2026-90436",
+        "36 days",
+        "48 days"
+      ],
+      "overview": "Citrix has confirmed a security breach within its Endpoint Management cloud service, resulting in the unauthorised exfiltration of sensitive customer data. The incident originated from the exploitation of a known vulnerability in an outdated software component, necessitating urgent credential rotation for all affected organisations.",
+      "details": "The breach was facilitated by CVE-2026-90436, a critical flaw in Apache Axis 1.4 that allows remote code execution by bypassing authentication checks. Attackers leveraged this vulnerability to gain control of cloud servers, subsequently accessing customer databases, backup files, and stored secrets including Active Directory credentials, VPN passwords, and device management tokens. The intrusion occurred 36 days after the vulnerability was added to the CISA Known Exploited Vulnerabilities catalogue and 48 days following its initial public disclosure.",
+      "conclusion": "This incident underscores the severe operational risk posed by maintaining end-of-life software components within cloud infrastructure. Organisations must immediately rotate all credentials, certificates, and API tokens managed through the service to mitigate the risk of lateral movement and persistent unauthorised access.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "42e497a13746593b",
       "title": "Cyberattack disrupts access to hundreds of scientific journals",
@@ -1047,119 +1170,28 @@
       "rss_fallback": false
     },
     {
-      "id": "27fb75b6a0fa59d4",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
+      "id": "83a02a9851e1400b",
+      "title": "On the AI Cryptography “Crisis”",
+      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "source_id": "schneier-on-security",
+      "source_name": "Schneier on Security",
       "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T10:50:25+00:00",
-      "original_words": 472,
-      "original_read_mins": 2,
-      "cvss": {
-        "score": 7.4,
-        "severity": "High",
-        "cve": "CVE-2026-126983",
-        "source": "nvd"
-      },
-      "metrics": [
-        "CVE-2026-126983"
-      ],
-      "overview": "Microsoft has issued a warning regarding an unpatched vulnerability within the Server Message Block (SMB) protocol that permits unauthorised access to shared files. This security flaw enables attackers to read, modify, or delete data by forging valid SMB signatures during man-in-the-middle operations.",
-      "details": "Tracked as CVE-2026-126983, the vulnerability specifically affects sessions utilising the AES-GMAC signing algorithm. Attackers can exploit this protocol weakness to intercept traffic and forge signed requests without requiring valid server credentials. While Microsoft develops official security updates for affected Windows client and server platforms, administrators must navigate complex mitigation trade-offs, including potential system crashes on RDMA-enabled hardware or loss of connectivity for legacy clients.",
-      "conclusion": "Organisations must immediately audit their network environments to identify systems negotiating AES-GMAC or using RDMA. Until official patches are deployed, restricting SMB traffic on TCP port 445 to trusted segments is essential to minimise the risk of unauthorised file manipulation.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "0f1867380b67dc27",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T09:49:51+00:00",
-      "original_words": 519,
-      "original_read_mins": 2,
-      "cvss": {
-        "score": 9.3,
-        "severity": "Critical",
-        "cve": "CVE-2026-155101",
-        "source": "nvd"
-      },
-      "metrics": [
-        "CVE-2026-155101",
-        "CVE-2025-14847",
-        "157,000 Internet-exposed MongoDB servers",
-        "500 companies"
-      ],
-      "overview": "MongoDB has issued a security warning regarding a critical authentication bypass vulnerability within its Ops Manager platform. This flaw permits unauthenticated attackers to reset the passwords of local users, including Global Owner accounts, by exploiting a Unicode case-handling mismatch.",
-      "details": "The vulnerability, tracked as CVE-2026-155101, allows an attacker to register a case-fold twin account and leverage its password reset token to overwrite the credentials of a target administrator. Successful exploitation grants full administrative control over the Ops Manager console, enabling unauthorised access to data across all managed organisations and projects. This issue is particularly dangerous because self-registration is enabled by default on affected installations.",
-      "conclusion": "Organisations must immediately apply the provided patches or disable self-registration by setting the configuration to invitation-only mode to prevent unauthorised account creation. Restricting console access to internal networks or VPNs is essential to mitigate the risk of remote administrative takeover and potential data extortion.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "7e4cdd39d8548fee",
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "source_id": "the-record",
-      "source_name": "The Record",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T09:30:00+00:00",
-      "original_words": 899,
-      "original_read_mins": 4,
+      "tier": "deep",
+      "published_at": "2026-12-29T12:04:28+00:00",
+      "original_words": 265,
+      "original_read_mins": 1,
       "cvss": null,
       "metrics": [
-        "3,500 subscriptions",
-        "80 mph speed limit",
-        "2,000 interceptor drones"
+        "2,500 organisations",
+        "384 bits",
+        "1024 bits",
+        "12,000 domains"
       ],
-      "overview": "SpaceX has formally acknowledged that it unilaterally imposed speed restrictions on Starlink satellite internet terminals used by the Ukrainian military. This action, which effectively disabled connectivity for fast-moving drones, occurred after the company identified potential violations of its contractual terms regarding military usage.",
-      "details": "The restrictions, which capped terminal speeds at 80 mph, caused significant operational disruptions by severing links to drones exceeding this velocity. SpaceX confirmed that these limitations were applied to approximately 3,500 subscriptions funded by the U.S. Air Force under the Starshield Roaming arrangement. While the company has since lifted these constraints in Ukrainian-controlled regions, it maintains that the speed limits remain active over Russian-occupied territories to prevent prohibited combat applications.",
-      "conclusion": "This incident highlights the critical operational risks inherent in relying on commercial satellite infrastructure for active military engagements. Organisations must prioritise the transition to dedicated, government-controlled satellite networks to ensure mission continuity and avoid the geopolitical vulnerabilities associated with private sector service control.",
+      "overview": "The perceived threat of artificial intelligence compromising modern cryptographic systems is significantly overstated when compared to the persistent, mundane failures in conventional software security. Historical data demonstrates that even when cryptographic implementations are demonstrably weak, they rarely become the primary vector for successful exploitation.",
+      "details": "Research into DKIM email protection revealed that thousands of domains utilised RSA keys as small as 384 bits, rendering them trivial to break. Despite these vulnerabilities, there is no evidence of widespread exploitation, primarily because the underlying systems lacked sufficient value to incentivise attackers. Furthermore, broader systemic flaws in email authentication protocols, such as SPF and DMARC, render the specific strength of individual cryptographic keys largely irrelevant to overall security posture.",
+      "conclusion": "Organisations should prioritise addressing fundamental software vulnerabilities and protocol-level weaknesses rather than fixating on theoretical AI-driven cryptographic threats. Security resources are better allocated towards hardening operational infrastructure against practical spoofing attacks rather than over-engineering cryptographic primitives that are not currently the primary target for adversaries.",
       "images": [],
       "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "512773064f913250",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-24T09:24:19+00:00",
-      "original_words": 592,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [],
-      "overview": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.",
-      "details": "In a potential TOCTOU scenario, an ingestion service validates a legitimate model file, but the content subsequently retrieved or loaded differs from the content that was validated. \"Although we cannot confirm that the suspected target was successfully compromised, the recovered artifacts demonstrate concrete attempts to collect sensitive environment information and reach internal services.\"",
-      "conclusion": "\"The fal-lora-46089 repository contains repeated transitions in which files with .safetensors extensions alternate between legitimate tensor fixtures and malicious pickle content.\" \"This sequence resembles a time-of-check-to-time-of-use (TOCTOU) test.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "extractive",
       "rss_fallback": false
     },
     {
