@@ -1,9 +1,111 @@
 {
-  "updated_at": "2026-12-30T06:40:56.646491+00:00",
-  "total_count": 57,
-  "quick_count": 44,
-  "deep_count": 13,
+  "updated_at": "2026-12-30T16:14:18.420211+00:00",
+  "total_count": 53,
+  "quick_count": 42,
+  "deep_count": 11,
   "articles": [
+    {
+      "id": "534e2786a8bf0c23",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-30T15:26:18+00:00",
+      "original_words": 549,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "44 GB",
+        "80 minutes",
+        "43 GB",
+        "28 files",
+        "43.8 GB"
+      ],
+      "overview": "Threat actors are utilising SynkLoader malware and sophisticated social engineering tactics to infiltrate organisations via fake IT support campaigns. These attackers successfully exfiltrate large volumes of sensitive corporate data by leveraging legitimate cloud utilities to bypass traditional security monitoring.",
+      "details": "The campaign involves tricking employees into executing malicious installers or shell commands that deploy the SynkLoader backdoor. Once established, attackers use Microsoft's AzCopy utility to move targeted files, including Outlook mailboxes and database backups, directly to Azure storage. In one documented incident, the threat actor exfiltrated 43.8 GB of data across 28 files in a mere 80 minutes.",
+      "conclusion": "This activity highlights the critical risk posed by the abuse of trusted administrative tools for data exfiltration. Organisations must implement strict egress filtering and monitor for unauthorised use of cloud synchronisation utilities to mitigate the impact of such rapid, high-volume data theft.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/30/Remote_Support_Workspace.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "730228ec4da37a71",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-30T15:18:58+00:00",
+      "original_words": 807,
+      "original_read_mins": 4,
+      "cvss": {
+        "score": 9.8,
+        "severity": "Critical",
+        "cve": "CVE-2026-19490",
+        "source": "article"
+      },
+      "metrics": [
+        "9,337 endpoints scanned",
+        "94 unauthorised sessions",
+        "8 seconds",
+        "69 countries"
+      ],
+      "overview": "A sophisticated mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints, leveraging an authentication bypass vulnerability to compromise numerous systems rapidly. This automated attack highlights the severe risks posed by unpatched infrastructure when exposed to high-speed, machine-driven exploitation techniques.",
+      "details": "Threat actors scanned 9,337 global endpoints, successfully obtaining valid session cookies from 94 devices within a mere eight-second window. The campaign utilised a range of critical vulnerabilities to attempt root access, deploy web shells, and test clientless VPN configurations for potential internal network pivoting. Evidence suggests the operation may have been orchestrated by an autonomous AI agent, which efficiently managed scanning, exploitation, and reporting tasks across diverse international targets.",
+      "conclusion": "Organisations must prioritise the immediate patching of all Citrix NetScaler gateways to mitigate the risk of automated session hijacking and unauthorised lateral movement. Failure to address these known vulnerabilities allows attackers to leverage public exploit code to gain persistent access to sensitive production environments.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "ba716f0bd7e73a89",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-30T15:07:26+00:00",
+      "original_words": 456,
+      "original_read_mins": 2,
+      "cvss": {
+        "score": 9.6,
+        "severity": "Critical",
+        "cve": "CVE-2026-162355",
+        "source": "article"
+      },
+      "metrics": [
+        "CVE-2026-162355",
+        "CVE-2026-162356",
+        "CVE-2026-162357",
+        "CVE-2026-162358",
+        "CVE-2026-162359"
+      ],
+      "overview": "Ubiquiti has released critical security updates to address ten vulnerabilities within the UniFi OS ecosystem, including flaws that permit authentication bypass and sensitive information disclosure. These vulnerabilities affect a wide range of networking hardware, including routers, gateways, and firewalls.",
+      "details": "The most severe vulnerabilities, CVE-2026-162355 and CVE-2026-162356, allow attackers with low-level network access to extract sensitive data and manipulate external directory accounts. Additional flaws, such as CVE-2026-162357, enable session isolation bypasses, while others facilitate local privilege escalation or the disruption of directory services. These security gaps collectively expose enterprise infrastructure to unauthorised administrative control and configuration tampering.",
+      "conclusion": "Organisations must prioritise the immediate deployment of the provided security patches to mitigate the risk of remote exploitation and unauthorised network access. Failure to update these devices leaves critical infrastructure vulnerable to persistent threats and potential service disruption.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "08226f8f9e109994",
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
@@ -1124,168 +1226,6 @@
       "rss_fallback": false
     },
     {
-      "id": "6db379bbc81eb79d",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-25T15:53:47+00:00",
-      "original_words": 868,
-      "original_read_mins": 4,
-      "cvss": {
-        "score": 7.2,
-        "severity": "High",
-        "cve": "CVE-2021-21311",
-        "source": "nvd"
-      },
-      "metrics": [
-        "100 million pulls",
-        "CVE-2021-21311"
-      ],
-      "overview": "Adminer has released a critical security update to address a pre-authentication remote code execution vulnerability that allows unauthenticated visitors to execute arbitrary code on web servers. This flaw stems from improper handling of database connection strings within the PostgreSQL driver, bypassing standard login authentication mechanisms.",
-      "details": "The vulnerability exploits a NUL byte injection in the database name parameter, which manipulates connection options to force OpenSSL to load malicious program libraries. This attack vector is effective when the pdo_pgsql driver is present and the server allows outbound connections to attacker-controlled hosts. Although the maintainer released a patch, the official Docker image remained vulnerable at the time of disclosure, as the latest tags continued to point to unpatched builds despite over 100 million total image pulls.",
-      "conclusion": "Organisations must manually verify their container versions and replace deployed PHP files, as standard image updates may not immediately resolve the risk. Given the potential for persistent web directory tampering, administrators should conduct integrity checks on existing files and rotate all database credentials exposed during the period of vulnerability.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "70af9ebc88de0d38",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-25T15:21:32+00:00",
-      "original_words": 636,
-      "original_read_mins": 3,
-      "cvss": {
-        "score": 7.0,
-        "severity": "High",
-        "cve": "CVE-2026-159651",
-        "source": "nvd"
-      },
-      "metrics": [
-        "CVE-2026-159651",
-        "4KB"
-      ],
-      "overview": "Google security researchers have identified a malicious backdoor embedded within the Anacron utility, a tool used for scheduling tasks on Linux systems. This vulnerability allows an attacker with limited system access to escalate their privileges to root level.",
-      "details": "The backdoor, tracked as CVE-2026-159651, was introduced through a deceptive commit that claimed to improve integrity verification but instead concealed malicious logic across configuration parsing and job execution functions. The mechanism triggers when a specific 4KB file is detected in the /tmp directory, prompting the utility to decode a Base64-encoded string and execute the resulting payload with root privileges. This compromise affected specific versions of Debian, Ubuntu, and Kali Linux, potentially exposing systems to arbitrary command execution by unprivileged users.",
-      "conclusion": "Organisations running affected Linux distributions must immediately update their Anacron packages to the latest patched versions to eliminate this privilege escalation vector. Administrators should also conduct thorough audits of their systems for any unauthorised files in the /tmp directory to ensure no exploitation has occurred.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "1a034c3c76a420e8",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-25T10:01:01+00:00",
-      "original_words": 970,
-      "original_read_mins": 4,
-      "cvss": null,
-      "metrics": [
-        "32-byte public key",
-        "256-bit AES-CBC"
-      ],
-      "overview": "The Lazarus Group has deployed a significantly re-engineered version of the BLINDINGCAN backdoor, featuring a complete code rewrite to enhance evasion and operational security. This advanced remote access trojan continues to target organisations globally, utilising sophisticated techniques to maintain persistence and facilitate data exfiltration.",
-      "details": "The updated malware replaces standard Windows API calls with indirect system calls and employs X25519 key agreement alongside ChaCha20 encryption for command-and-control communications. It incorporates modular plugins, including the ChromElevator tool, specifically designed to bypass App-Bound Encryption to decrypt sensitive credentials stored in Chromium-based browsers. The backdoor achieves persistence by masquerading as legitimate system services or by injecting malicious DLLs into the Local Security Authority process.",
-      "conclusion": "This evolution demonstrates the Lazarus Group's commitment to refining its toolset to bypass modern endpoint detection systems. Organisations must implement robust monitoring for suspicious DLL sideloading and unauthorised service creation to mitigate the risk of credential theft and persistent network compromise.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "b53c2986a4bf29d6",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-25T09:15:38+00:00",
-      "original_words": 870,
-      "original_read_mins": 4,
-      "cvss": {
-        "score": 9.1,
-        "severity": "Critical",
-        "cve": "CVE-2026-154342",
-        "source": "article"
-      },
-      "metrics": [
-        "CVE-2026-154342",
-        "CVE-2026-154343",
-        "CVE-2026-93304",
-        "19 CVEs"
-      ],
-      "overview": "Security researcher Abhinav Agarwal has identified three distinct vulnerabilities in the wolfSSL TLS library that allow attackers to bypass mutual TLS (mTLS) client certificate authentication. These flaws enable unauthorised clients to successfully authenticate against servers that should have rejected their credentials.",
-      "details": "The vulnerabilities include a state-persistence issue where failed certificate authorities remain trusted, an improper trust-store configuration allowing server-chain certificates to validate clients, and a TLS 1.3 session resumption flaw that bypasses private key verification. These defects were addressed across multiple releases, yet the vendor opted not to assign dedicated CVE identifiers to these specific bypasses, complicating vulnerability management for downstream users relying on automated security scanners.",
-      "conclusion": "Organisations utilising wolfSSL for mTLS must immediately audit their deployments and update to the latest library versions to mitigate these authentication bypasses. Because the vendor does not retroactively issue CVEs, security teams must manually verify their build versions and perform full service restarts to ensure old, vulnerable worker processes are purged from memory.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "959925edd58a1037",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-25T06:53:34+00:00",
-      "original_words": 928,
-      "original_read_mins": 4,
-      "cvss": {
-        "score": 8.1,
-        "severity": "High",
-        "cve": "CVE-2026-114015",
-        "source": "article"
-      },
-      "metrics": [
-        "CVE-2026-114015",
-        "30 days"
-      ],
-      "overview": "A critical certificate validation flaw in Apple's implementation of the BoringSSL library allowed nearby attackers to impersonate device owners via AirDrop. This vulnerability enabled the forced, automatic opening of malicious files without requiring any user interaction, even when AirDrop settings were restricted to contacts only.",
-      "details": "The vulnerability, tracked as CVE-2026-114015, occurred because the system silently ignored malformed certificates, allowing a forged identity to be accepted as a trusted same-account device. By exploiting this TLS handshake failure, attackers could bypass consent prompts to deliver PDFs that triggered secondary exploits, including sandbox escapes and kernel-level compromises. While the primary patch forces a fatal error upon certificate parsing failure, researchers noted that stolen RSA keys stored outside the Secure Enclave remain a persistent risk for account-linked devices.",
-      "conclusion": "Users must immediately apply the latest security updates across all devices linked to their Apple Account to mitigate this impersonation vector. Given that alternative exploitation paths involving stolen credentials persist, users should disable AirDrop entirely on unpatchable hardware and remain vigilant against unexpected file transfers.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
       "id": "7576effde48e3952",
       "title": "Jarvis",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -1523,56 +1463,6 @@
       "details": "The phenomenon is driven by anomalous ocean warming associated with El Nino, which alters the migratory patterns and habitat suitability for Dosidicus gigas. Researchers are monitoring these shifts to understand the broader ecological implications for local marine ecosystems and the potential disruption to established aquatic food webs. The increased presence of these cephalopods serves as a biological indicator of changing sea surface temperatures and broader climatic instability affecting the Pacific coast.",
       "conclusion": "This trend necessitates enhanced monitoring of coastal marine environments to assess the long-term impact on local fisheries and ecological stability. Stakeholders must prepare for potential shifts in marine resource availability as climatic variability continues to influence migratory species distribution.",
       "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "6808078777b57734",
-      "title": "Pelican brass band Christmas carols",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-25T15:45:33+00:00",
-      "original_words": 113,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "This report highlights the creative application of advanced generative artificial intelligence to produce complex animated multimedia content. Specifically, it details the use of Claude Opus 5.6 to synthesise a thematic scene featuring a pelican brass band performing for an audience of harbour seals.",
-      "details": "The project demonstrates the evolving capability of large language models to orchestrate multi-layered visual narratives and character-driven animation sequences. By leveraging sophisticated prompt engineering, the system successfully integrated specific environmental elements and hidden interactive components, such as the concealed diva pelican, into a cohesive digital output. This process underscores the increasing proficiency of current generative architectures in handling nuanced creative tasks that require both spatial awareness and thematic consistency.",
-      "conclusion": "The successful execution of this animation illustrates the growing utility of generative models in rapid content creation and digital storytelling workflows. Practitioners should monitor these developments as they indicate a significant shift in the accessibility of high-fidelity animation tools for non-specialist users.",
-      "images": [
-        {
-          "url": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "f5edce44daa7d00f",
-      "title": "datasette-sparklines 0.1",
-      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-25T08:57:27+00:00",
-      "original_words": 69,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The release of datasette-sparklines introduces a new plugin designed to facilitate the generation of compact, inline data visualisations directly within Datasette interfaces. This tool enables users to render sparklines from numerical data stored in SQLite databases, enhancing the interpretability of tabular information.",
-      "details": "The plugin leverages standard web technologies to transform raw database columns into lightweight graphical representations without requiring complex external dependencies. By integrating directly into the Datasette ecosystem, it allows for the seamless display of trends and distributions across existing datasets. This implementation focuses on minimal overhead, ensuring that visual rendering does not impede the performance of database queries or page load times during data exploration.",
-      "conclusion": "This utility provides a significant improvement for data analysts and developers who require rapid, visual insights from SQLite-backed applications. Users should integrate this plugin to streamline dashboard creation and improve the accessibility of time-series or comparative data metrics within their existing data pipelines.",
-      "images": [
-        {
-          "url": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp",
-          "caption": "A table with names of packages and sparklines showing their daily downloads."
-        }
-      ],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     }
