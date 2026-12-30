@@ -1,9 +1,78 @@
 {
-  "updated_at": "2026-12-29T22:15:19.631345+00:00",
-  "total_count": 53,
-  "quick_count": 43,
-  "deep_count": 10,
+  "updated_at": "2026-12-30T06:40:56.646491+00:00",
+  "total_count": 57,
+  "quick_count": 44,
+  "deep_count": 13,
   "articles": [
+    {
+      "id": "08226f8f9e109994",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-30T05:18:45+00:00",
+      "original_words": 944,
+      "original_read_mins": 4,
+      "cvss": {
+        "score": 9.8,
+        "severity": "Critical",
+        "cve": "CVE-2020-15175",
+        "source": "article"
+      },
+      "metrics": [
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211",
+        "32 hours"
+      ],
+      "overview": "The U.S. Cybersecurity and Infrastructure Security Agency has added four critical vulnerabilities affecting Teclib GLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities catalog. These flaws are currently being actively exploited in the wild, necessitating urgent remediation across affected enterprise and industrial environments.",
+      "details": "The vulnerabilities include remote code execution risks in GLPI plugins, weak credential management in CAREL industrial controllers, and arbitrary command execution in the Nu.Validator service. Attackers have successfully chained multiple flaws, such as cross-site scripting and authorisation weaknesses, to escalate privileges and gain full system control. Notably, the Nu.Validator exploit facilitated a significant breach of the World Wide Web Consortium, where attackers maintained unauthorised access for 32 hours to compromise internal databases and source code repositories.",
+      "conclusion": "Organisations must prioritise patching these specific vulnerabilities to prevent unauthorised remote access and potential lateral movement within their networks. Failure to secure these interfaces, particularly those exposed to the internet, poses a severe risk of data exfiltration and operational disruption.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "fcefd9a3dd7ae26d",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-30T02:38:42+00:00",
+      "original_words": 312,
+      "original_read_mins": 1,
+      "cvss": {
+        "score": 7.2,
+        "severity": "High",
+        "cve": "CVE-2026-149407",
+        "source": "nvd"
+      },
+      "metrics": [
+        "CVE-2026-149407",
+        "24 flaws"
+      ],
+      "overview": "The Apache Software Foundation recently confirmed a security breach involving its internal systems, backups, and stored credentials. The unauthorised access originated from a public demonstration instance of Apache Syncope that inadvertently provided visitors with administrative privileges.",
+      "details": "The intrusion exploited a default connector within the Syncope identity management software, identified as CVE-2026-149407, which permits remote command execution on the underlying server. While the foundation reports that project source code and official releases remain uncompromised, the incident necessitated a comprehensive credential rotation and the immediate decommissioning of the vulnerable demo environment. The associated security updates address a total of 24 distinct vulnerabilities across multiple release branches.",
+      "conclusion": "This incident highlights the critical risk of exposing administrative interfaces in public-facing demonstration environments. Organisations must audit all default configurations and remove unnecessary connectors to prevent privilege escalation, while administrators should prioritise the removal of the ConnId CMD connector and verify system integrity following the recent patch cycle.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "6d4f63d751ec103b",
       "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
@@ -163,6 +232,36 @@
       "images": [
         {
           "url": "https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "de87d45eda48046e",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-29T16:11:45+00:00",
+      "original_words": 868,
+      "original_read_mins": 4,
+      "cvss": null,
+      "metrics": [
+        "10% of Free, Pro, Max, and Ultra accounts",
+        "153 system queries",
+        "136 fields",
+        "37 pieces of data"
+      ],
+      "overview": "Anthropic has removed an undocumented device fingerprinting module, internally referred to as Umber Finch, from its Claude Desktop application following public backlash. The company has also disabled similar data collection code within its mobile applications for Android and iOS.",
+      "details": "The module performed extensive system queries, including collecting hardware serial numbers, security chip public keys, and network configuration details to identify fraudulent account farms. Independent security analysis revealed the Windows implementation executed 153 system queries and generated reports containing 136 distinct data fields, while the macOS version captured 37 specific system attributes. Anthropic stated the test affected less than 10% of its user base and was intended to mitigate bulk account creation and resale activities.",
+      "conclusion": "This incident highlights the significant privacy risks associated with opaque, server-side controlled telemetry in AI applications. Users should monitor future software updates for increased transparency and consider the implications of granting applications deep access to hardware-level identifiers.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg",
           "caption": ""
         }
       ],
@@ -1187,64 +1286,67 @@
       "rss_fallback": false
     },
     {
-      "id": "7817774d5d0affaa",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-25T06:09:38+00:00",
-      "original_words": 1167,
-      "original_read_mins": 5,
+      "id": "7576effde48e3952",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-30T01:28:11+00:00",
+      "original_words": 100,
+      "original_read_mins": 1,
       "cvss": null,
-      "metrics": [
-        "46 minutes",
-        "35%",
-        "61 commits"
-      ],
-      "overview": "The Eclipse Adoptium project experienced a significant security breach after compromised bot accounts leaked sensitive CI secrets and manipulated a marketplace listing for Eclipse Temurin 17. This incident highlights critical vulnerabilities in automated supply chain workflows and the risks associated with exposed credentials in public logs.",
-      "details": "Attackers utilised leaked marketplace signing keys to redirect a Linux build download link to an external host for approximately four minutes. Although the archive name and checksum remained unchanged, the breach exposed various credentials, including Artifactory, Docker Hub, and Jenkins tokens, across 11 repositories. Researchers identified 61 commits during the intrusion, noting that the compromised identity held broad contributor rights across the project's Azure subscription.",
-      "conclusion": "Organisations must immediately verify the integrity of any Temurin downloads fetched during the exposure window and enforce strict GPG signature validation. This event underscores the necessity of implementing robust secret masking and restricting CI/CD permissions to prevent automated credential exfiltration.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
-          "caption": ""
-        }
-      ],
+      "metrics": [],
+      "overview": "The integration of OpenAI's Skydive model with Bambu Studio software enables voice-controlled 3D modelling and automated printing workflows on macOS. This development represents a significant advancement in human-computer interaction, allowing users to generate physical objects through natural language commands.",
+      "details": "The system processes spoken descriptions to generate 3D models, which are then transmitted directly to the printer for fabrication. By bridging the gap between generative AI and hardware manufacturing, the workflow eliminates manual design steps in CAD software. This capability demonstrates the increasing efficacy of multimodal models in executing complex, multi-stage technical tasks through simple vocal instructions.",
+      "conclusion": "This integration signals a shift towards agentic AI workflows where generative models directly manipulate physical production hardware. Users should monitor these autonomous interfaces for potential design errors, as the reliance on voice-to-model translation requires rigorous validation before initiating high-precision manufacturing processes.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
     {
-      "id": "b9ca2ca4fb5a1a14",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
+      "id": "2e3587f8971567ad",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-30T01:19:23+00:00",
+      "original_words": 137,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "The author reflects on a personal transition in professional identity, moving away from the traditional role of an artisanal software engineer towards the broader ambition of an inventor. This shift highlights a changing perspective on the necessity of manual coding as a primary creative output.",
+      "details": "The commentary contrasts the early-career focus on technical minutiae, such as indexing conventions, with a newfound sense of agency in modern development. By distancing themselves from the label of a software engineer, the author suggests that current technological tools allow for a higher-level approach to invention that transcends traditional programming tasks. This evolution is framed as a natural progression of professional maturity rather than a rejection of technical skill.",
+      "conclusion": "This perspective underscores a growing industry trend where the focus shifts from low-level implementation to high-level conceptual design and system orchestration. Practitioners should evaluate how emerging automation tools can similarly elevate their own workflows to prioritise inventive outcomes over manual code production.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "a6403cf264777842",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source_id": "krebs-on-security",
+      "source_name": "Krebs on Security",
       "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-25T05:46:28+00:00",
-      "original_words": 581,
-      "original_read_mins": 3,
-      "cvss": {
-        "score": 7.0,
-        "severity": "High",
-        "cve": "CVE-2026-159651",
-        "source": "article"
-      },
+      "tier": "deep",
+      "published_at": "2026-12-29T23:17:21+00:00",
+      "original_words": 1288,
+      "original_read_mins": 6,
+      "cvss": null,
       "metrics": [
-        "CVE-2026-159651",
-        "4 KB"
+        "$176 million",
+        "844 MB",
+        "275 million records",
+        "100 organizations"
       ],
-      "overview": "Google security researchers have identified a malicious backdoor embedded within the Anacron job scheduler, a critical component used in Debian and Ubuntu Linux distributions. This vulnerability allows an unauthorised local actor to execute arbitrary code with root privileges by exploiting a hidden verification mechanism.",
-      "details": "The backdoor was introduced under the guise of a hash-checking feature, specifically targeting the readtab.c file to monitor for a 4 KB payload in the /tmp directory. When a file matching a hardcoded SHA-256 hash is detected, the system triggers a Base64-decoding process that executes the payload as an administrator. The malicious code was carefully obfuscated within the job scheduling logic and log reporting functions to evade standard detection methods during routine package audits.",
-      "conclusion": "This incident highlights a significant supply chain risk where trusted maintenance channels are leveraged to inject persistent root-level access. Organisations must immediately audit their Linux environments and apply the latest security patches to remove the compromised code and prevent potential local privilege escalation.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
-          "caption": ""
-        }
-      ],
+      "overview": "The past year has been defined by a surge in sophisticated cyber threats, ranging from massive IoT botnets to AI-driven offensive frameworks that exploit systemic software vulnerabilities. These developments have significantly increased the frequency and scale of data breaches across both corporate and government sectors.",
+      "details": "Attackers increasingly leverage residential proxy networks and AI-powered agents to automate the discovery of security weaknesses and exfiltrate sensitive data. Notable incidents include the theft of 275 million records from educational institutions and the exposure of critical agency credentials via public repositories. Furthermore, the emergence of adaptive platforms like Enigmoss demonstrates how criminal entities rapidly rebrand to circumvent international sanctions and financial oversight.",
+      "conclusion": "The rapid proliferation of AI-assisted exploitation tools necessitates a fundamental shift in defensive posture, as traditional incident response capabilities are currently overwhelmed. Organisations must prioritise rigorous supply-chain auditing and the immediate remediation of exposed credentials to mitigate the risk of mass-automated intrusions.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
