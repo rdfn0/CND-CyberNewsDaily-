@@ -1,9 +1,142 @@
 {
-  "updated_at": "2026-12-31T06:36:30.471735+00:00",
-  "total_count": 57,
-  "quick_count": 47,
+  "updated_at": "2026-12-31T16:29:28.523198+00:00",
+  "total_count": 58,
+  "quick_count": 48,
   "deep_count": 10,
   "articles": [
+    {
+      "id": "543b938e5a4318a0",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T16:14:11+00:00",
+      "original_words": 601,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "billions of tokens"
+      ],
+      "overview": "Anthropic has confirmed it successfully repelled a series of cyberattacks that occurred concurrently with a significant data breach at Google. The incident highlights the escalating threat landscape facing leading artificial intelligence organisations as malicious actors attempt to steal proprietary model code and intellectual property.",
+      "details": "While the attempted breach at Anthropic resulted in no loss of source code, customer data, or model weights, Google reported that hackers successfully exfiltrated code from its Gemini 4 Hydrogen and Gemini 4 Carbon models. These incidents follow a broader trend of large-scale distillation attacks, where threat actors extract billions of tokens from advanced models to train competing systems at a fraction of the original development cost. The industry is currently contending with sophisticated, AI-powered offensive frameworks that automate vulnerability discovery and exploitation across high-value technology targets.",
+      "conclusion": "The vulnerability of AI intellectual property necessitates a fundamental shift in industry priorities, where security investments must take precedence over rapid model development. Organisations must adopt rigorous security milestones and collaborative threat intelligence sharing to prevent the theft of critical AI assets and maintain a competitive advantage against state-sponsored or criminal actors.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "12909d20e172f344",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T15:49:47+00:00",
+      "original_words": 414,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "8.9 million unique email addresses",
+        "270GB",
+        "$2.84 billion",
+        "120,000 employee records",
+        "329,000 customer emails"
+      ],
+      "overview": "The Inception extortion group has leaked sensitive personal information belonging to 8.9 million Vail Resorts guests following a targeted network intrusion. This breach involved the exfiltration of extensive customer and employee data, which was subsequently published on the threat actor's leak site.",
+      "details": "The stolen dataset includes names, contact details, dates of birth, Epic Pass purchase history, and partial credit card information. Analysis confirms the exposure of 120,000 employee records and 329,000 customer emails, with the threat group claiming to possess a total of 270GB of exfiltrated data. The attack originated from a broader campaign that utilised sophisticated phishing infrastructure to compromise single sign-on credentials across multiple global organisations.",
+      "conclusion": "This incident highlights the significant risk posed by credential-harvesting campaigns targeting enterprise authentication systems. Organisations must prioritise robust multi-factor authentication and continuous monitoring of identity providers to mitigate the impact of large-scale phishing operations.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/31/ski.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "dfc2bca2489a669a",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T15:17:26+00:00",
+      "original_words": 274,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "ZeroTier has disclosed a security breach involving unauthorised access to its Legacy Central platform, likely facilitated by a zero-day vulnerability. The incident potentially exposed internal network databases, billing information, and sensitive code repositories.",
+      "details": "The attackers gained the capability to access ZeroTier-hosted controller keys, which could theoretically allow for the unauthorised modification of user network configurations and the addition of rogue devices. While the company has confirmed that ZeroTier One software, self-hosted controllers, and encrypted traffic remain unaffected, the potential compromise of controller keys necessitates a comprehensive security response. ZeroTier has since rotated all credentials, deployed new server infrastructure, and implemented enhanced monitoring protocols to mitigate further unauthorised access.",
+      "conclusion": "Users must immediately recreate their ZeroTier networks and reset multi-factor authentication to neutralise the risk of persistent unauthorised access. This incident highlights the critical necessity for proactive network auditing and rapid credential rotation when central management infrastructure is compromised.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "4b4aabca1a71a8aa",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T14:45:30+00:00",
+      "original_words": 354,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Zoho has confirmed a data breach resulting from a social engineering attack that compromised the internal accounts of two employees. This unauthorised access allowed attackers to reach an internal system containing sensitive customer interaction records.",
+      "details": "The breach exposed specific customer information, including names, job titles, email addresses, phone numbers, and company details. Furthermore, the attackers gained access to subscription and renewal records, invoices, payment history, and contracts. Zoho stated that while customer login credentials, password hashes, authentication tokens, and full payment card or bank account numbers remained secure, the exposed data is sufficient for sophisticated impersonation attacks.",
+      "conclusion": "The incident highlights a significant risk of targeted phishing and payment fraud, as attackers can leverage authentic invoicing details to deceive users. Affected customers must exercise extreme caution regarding unsolicited communications and verify all payment requests through official channels to mitigate the risk of financial loss.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/31/zoho.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "03d57a6186f15125",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T11:54:01+00:00",
+      "original_words": 299,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "GitHub has addressed a critical security vulnerability within its Actions control plane that posed a significant risk to CI/CD workflow integrity. The platform-wide remediation required immediate intervention, resulting in temporary service disruptions for automated build, test, and deployment pipelines.",
+      "details": "The flaw resided within the core control plane architecture, potentially allowing unauthorised actors to compromise automated workflows without requiring specific user interaction. To facilitate a comprehensive fix, GitHub implemented emergency containment measures that caused widespread latency and operational delays for self-hosted, larger, and standard runner configurations. While the company has confirmed that the patching process is now complete and services have returned to normal, the specific technical mechanics of the vulnerability remain undisclosed pending a formal post-incident report.",
+      "conclusion": "This incident highlights the systemic risk inherent in centralised CI/CD control planes, where a single vulnerability can jeopardise the entire software supply chain. Organisations must prioritise monitoring their workflow logs for anomalous activity and await the forthcoming technical disclosure to assess whether their specific pipeline configurations require additional security hardening or credential rotation.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "153918d6176a89fe",
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -1215,123 +1348,6 @@
       "images": [
         {
           "url": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "7139de57a9bedc75",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-26T15:32:34+00:00",
-      "original_words": 564,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [
-        "$80 million",
-        "$86 million",
-        "$5.76 million",
-        "$66.79 million",
-        "41,791 ETH"
-      ],
-      "overview": "Coinbase has confirmed that threat actors exploited a deposit processing vulnerability on its platform during Christmas Day to misappropriate corporate funds. The exchange successfully patched the identified bug and maintains that the incident did not compromise customer accounts or broader corporate operations.",
-      "details": "Blockchain analytics indicate that approximately 40 cryptocurrency wallets were involved in the unauthorised withdrawal of over $86 million in assets, primarily consisting of USDC and cbBTC. The stolen capital was subsequently converted into 41,791 ETH and 18.68 million DAI, with some funds traced to deposit addresses at other exchanges. While the company characterises the loss as a small portion of its $8.6 billion in cash reserves, the exploit appears to have been the result of a sophisticated operation prepared over two months.",
-      "conclusion": "This incident highlights the critical risks associated with automated deposit processing logic in high-value financial platforms. Organisations must implement rigorous validation protocols for transaction processing to prevent similar exploitation of corporate liquidity.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "c16b5a12d18b4f18",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-26T14:31:40+00:00",
-      "original_words": 709,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [
-        "5 new tools",
-        "148 package updates"
-      ],
-      "overview": "The latest Kali Linux release introduces five new penetration testing tools and upgrades the desktop environment to GNOME 51. This update also provides critical security patches and expanded hardware support for mobile and wearable devices.",
-      "details": "The release incorporates 148 package updates and integrates five specialised tools, including cryptolyzer for protocol analysis and koi for reverse shell management. Significant mobile enhancements include wireless packet injection support for specific smartphone models and round display compatibility for smartwatches. Furthermore, the update addresses a critical privilege escalation vulnerability within the Anacron package, which previously allowed unauthorised root access.",
-      "conclusion": "Organisations and security professionals must prioritise the immediate update of the Anacron package to mitigate the identified privilege escalation risk. Maintaining this rolling-release distribution ensures that penetration testing environments remain equipped with the latest security tools and kernel-level fixes.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "e2f7fc1710f01712",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-26T08:47:44+00:00",
-      "original_words": 259,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [
-        "42,000 transactions",
-        "0.0001% of annual transactions",
-        "42 billion annual transactions"
-      ],
-      "overview": "Italian payments processor Nexi has confirmed a security breach involving unauthorised access to its internal systems. The incident resulted in the exfiltration of sensitive payment data, including card details and Card Verification Value (CVV) codes, for a subset of its customer base.",
-      "details": "The breach impacted approximately 42,000 individual transactions, representing a minute fraction of the 42 billion annual transactions processed by the organisation. While attackers successfully accessed CVV numbers and contact information for a limited number of users, Nexi maintains that robust authentication protocols, such as biometric verification and smartphone app notifications, prevent the unauthorised completion of transactions using only the stolen data.",
-      "conclusion": "This incident highlights the persistent risk of data exfiltration within large-scale financial infrastructure. Affected customers must monitor their accounts for suspicious activity and report anomalies to their issuing banks immediately, while the firm continues to enhance its anti-fraud monitoring and containment measures.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "ae7e46dbea821d3f",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "source_id": "the-hacker-news",
-      "source_name": "The Hacker News",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-26T06:46:11+00:00",
-      "original_words": 669,
-      "original_read_mins": 3,
-      "cvss": null,
-      "metrics": [
-        "32,000 customers",
-        "AES-256-GCM",
-        "RSA-1024"
-      ],
-      "overview": "Australian retailer Supré has confirmed a significant data breach involving a WebRTC-based digital skimming attack that compromised the payment information of over 32,000 customers. The malicious script operated undetected on the checkout page for several weeks, bypassing traditional security monitoring by leveraging browser video-call channels.",
-      "details": "The threat actor, identified as KghRtc, utilised WebRTC to establish encrypted data channels, effectively hiding stolen credit card details from standard web logs. By hijacking third-party scripts and content delivery networks, the attackers exfiltrated sensitive billing data directly through these secure tunnels. This sophisticated method ensures that malicious payloads are delivered and data is extracted without triggering conventional network-based intrusion detection systems.",
-      "conclusion": "This incident highlights the critical risk posed by supply chain vulnerabilities in third-party scripts and the emerging use of WebRTC for covert data exfiltration. Organisations must implement strict Content Security Policies and rigorous integrity monitoring for all external dependencies to mitigate these stealthy checkout-page threats.",
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
           "caption": ""
         }
       ],
