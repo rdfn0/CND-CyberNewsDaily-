@@ -1,9 +1,37 @@
 {
-  "updated_at": "2026-12-31T16:29:28.523198+00:00",
-  "total_count": 58,
-  "quick_count": 48,
-  "deep_count": 10,
+  "updated_at": "2027-01-01T01:26:18.615149+00:00",
+  "total_count": 60,
+  "quick_count": 52,
+  "deep_count": 8,
   "articles": [
+    {
+      "id": "6ee9cae2f27ef401",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T20:56:54+00:00",
+      "original_words": 470,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$12 million",
+        "3,000% increase"
+      ],
+      "overview": "Virginia Governor Abigail Spanberger has declared a state of emergency to address a surge in sophisticated cyberattacks targeting state agencies, which are increasingly facilitated by artificial intelligence. This executive action aims to bolster the Commonwealth's defensive posture against automated threats that have already disrupted critical public services.",
+      "details": "The emergency declaration authorises the deployment of $12 million in funding and the activation of the Virginia National Guard to support cybersecurity operations. Recent incidents have compromised multiple state systems, including unemployment platforms and social services applications, with attackers leveraging AI-powered frameworks to automate reconnaissance and exploitation. Industry data indicates a 3,000% increase in incident response calls since early December, highlighting the rapid escalation in the speed and scale of these automated offensive operations.",
+      "conclusion": "This declaration is essential for bypassing procurement bottlenecks to expedite the acquisition of advanced defensive technologies. Organisations must urgently transition to automated, AI-driven security monitoring to counter the rapid weaponisation of agentic frameworks that can achieve privileged access within hours.",
+      "images": [
+        {
+          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
     {
       "id": "543b938e5a4318a0",
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -113,6 +141,75 @@
       "rss_fallback": false
     },
     {
+      "id": "6712df41185e2bc5",
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T14:37:00+00:00",
+      "original_words": 496,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "$1.6 million",
+        "70 victims"
+      ],
+      "overview": "Italian luxury fashion house Brunello Cucinelli has confirmed a significant data breach involving the theft of corporate files and a subsequent ransom demand. The incident follows a series of security intrusions that the company suspects were facilitated by the deployment of artificial intelligence tools.",
+      "details": "The breach resulted in the exfiltration of personal information belonging to customers, job applicants, and investor relations subscribers, including delivery addresses and invoice details. This attack is potentially linked to the Emperador ransomware group, which has claimed responsibility for targeting multiple major Italian luxury brands. The threat actor operates a ransomware-as-a-service model, utilising malware designed to encrypt corporate files and disable security protections while systematically avoiding specific geopolitical regions.",
+      "conclusion": "This incident highlights the escalating threat posed by sophisticated ransomware syndicates targeting the luxury retail sector. Organisations must prioritise robust endpoint monitoring and incident response protocols to mitigate the risks posed by AI-enhanced intrusion techniques and large-scale extortion campaigns.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "04f8201cc3bb778d",
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T14:15:00+00:00",
+      "original_words": 707,
+      "original_read_mins": 3,
+      "cvss": null,
+      "metrics": [
+        "11.7 million accounts",
+        "€200 million",
+        "$211 million"
+      ],
+      "overview": "The French government has proactively suspended critical public digital services, including tax portals and driver’s license applications, in response to a series of unprecedented, large-scale cyberattacks. These measures aim to contain potential breaches and mitigate the impact of sophisticated, AI-driven threats targeting national infrastructure.",
+      "details": "The disruptions follow multiple intrusions, including a breach of the land registry and unauthorized access to administrative email systems. These incidents highlight the vulnerability of public sector institutions despite prior warnings from data protection regulators regarding security shortcomings. The government is prioritising the remediation of existing systems over new digital deployments to prevent further exploitation of critical administrative databases.",
+      "conclusion": "These preemptive shutdowns demonstrate a shift toward prioritising system integrity over continuous availability during active threat campaigns. Organisations must accelerate the implementation of robust security standards and increase dedicated cybersecurity funding to defend against industrial-scale, AI-enabled adversarial operations.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "fb9148c3fb522aba",
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack",
+      "source_id": "the-record",
+      "source_name": "The Record",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T13:15:00+00:00",
+      "original_words": 490,
+      "original_read_mins": 2,
+      "cvss": null,
+      "metrics": [
+        "1.13 million athlete licenses"
+      ],
+      "overview": "The Royal Spanish Football Federation (RFEF) has confirmed a cyberattack targeting its Fenix digital platform, which is essential for managing player registrations and licensing across Spain. This security incident has caused significant operational disruptions to the administrative systems used by clubs, coaches, and referees.",
+      "details": "The Fenix platform serves as a central repository for sensitive personal data, including national identity documents and parental authorisations for minors. While the federation has initiated restoration efforts, the breach threatens to complicate the registration of professional players during the upcoming winter transfer window. The scale of the potential data exposure remains under investigation, though the platform supports a vast ecosystem of regional federations and administrative functions.",
+      "conclusion": "This incident highlights the growing vulnerability of sports governing bodies to cyber threats, necessitating urgent improvements in data protection and system resilience. Organisations must prioritise the security of administrative platforms to prevent operational paralysis and the compromise of sensitive personal information.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
       "id": "03d57a6186f15125",
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
       "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
@@ -131,6 +228,31 @@
       "images": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "561b229bfefdece7",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source_id": "the-hacker-news",
+      "source_name": "The Hacker News",
+      "category": "cyber",
+      "tier": "quick",
+      "published_at": "2026-12-31T08:51:31+00:00",
+      "original_words": 340,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "Anthropic has successfully defended its infrastructure against a targeted cyberattack that mirrored a recent security breach affecting Google's AI model development environment. The attempted intrusion was identified and neutralised by the company's security systems, preventing any unauthorised access to proprietary assets.",
+      "details": "The incident involved an unsuccessful attempt to breach Anthropic's internal systems, following a similar attack on Google where threat actors exploited employee credentials to steal source code from Gemini 4 Hydrogen and Gemini 4 Carbon models. While Google confirmed the theft of specific model code from its testing environment, Anthropic reported no material impact, confirming that its source code, customer data, and model weights remained secure. This wave of attacks highlights a coordinated effort to compromise leading AI organisations, with Mistral also reporting a separate security incident involving its sandbox environments.",
+      "conclusion": "This event underscores the escalating threat landscape facing AI developers, where intellectual property theft poses a direct risk to competitive advantage and national security. Organisations must prioritise hardening testing environments and credential management, even at the expense of development velocity, to prevent the exfiltration of critical model architectures.",
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg",
           "caption": ""
         }
       ],
@@ -1326,31 +1448,68 @@
       "rss_fallback": false
     },
     {
-      "id": "4eab40438d6eb0ba",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "category": "cyber",
-      "tier": "quick",
-      "published_at": "2026-12-26T16:49:38+00:00",
-      "original_words": 740,
-      "original_read_mins": 3,
+      "id": "716bb1da2d4dc130",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-31T23:47:39+00:00",
+      "original_words": 243,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "unkernel is a novel project that executes a functional Linux kernel compiled directly to WebAssembly. By bypassing traditional full-system emulation, it provides a streamlined mechanism for running Linux environments within browser-based or server-side WebAssembly runtimes.",
+      "details": "Unlike existing solutions such as v86 that emulate entire computer architectures, unkernel handles system calls natively within the WebAssembly environment. The project provides Rust and Python bindings via unkernel-rs, leveraging the Wasmtime engine to facilitate the deployment of lightweight micro-VMs. This architecture is currently being utilised to execute full Linux instances within resource-constrained environments like Cloudflare Durable Objects, demonstrating significant potential for high-density, isolated server-side sandboxing.",
+      "conclusion": "This development represents a major shift in secure execution, enabling developers to deploy robust Linux-based sandboxes with minimal overhead. Organisations should evaluate unkernel for server-side isolation tasks where traditional virtualisation is too resource-intensive or complex to manage effectively.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "1ccd002b76f4572a",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "tech",
+      "tier": "deep",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "original_words": 444,
+      "original_read_mins": 2,
       "cvss": null,
       "metrics": [
+        "100 trillion tokens",
+        "11 days",
+        "1M context",
         "60 days",
-        "400 Chromebooks",
-        "1.1 million people"
+        "2.66T parameters"
       ],
-      "overview": "Orlando Health has confirmed that a significant IT disruption across its healthcare network was caused by an ARTEX AI-powered cyberattack. The incident necessitated the proactive disconnection of technology systems to safeguard patient data and operational integrity.",
-      "details": "The ARTEX framework leverages autonomous AI agents to automate vulnerability discovery, privilege escalation, and data exfiltration with minimal human intervention. This surge in AI-driven offensive activity has resulted in a thirty-fold increase in exploit alerts for some organisations, with attackers executing thousands of attempts within minutes. The breach forced Orlando Health to revert to manual paper-based workflows for patient care and imaging services while deploying 400 additional Chromebooks to maintain essential electronic health record access.",
-      "conclusion": "This incident highlights the critical threat posed by high-velocity AI-automated exploitation tools against essential infrastructure. Organisations must urgently prioritise zero-trust security principles and network hardening to mitigate the risk of rapid, large-scale automated breaches.",
-      "images": [
-        {
-          "url": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
-          "caption": ""
-        }
-      ],
+      "overview": "The AI landscape concludes 2026 with the release of two significant large language models: the proprietary Grok 5 from SpaceX Super Intelligence and the open-weight River-1-Base from River. These models demonstrate substantial advancements in training efficiency and architectural scale within the frontier model sector.",
+      "details": "Grok 5 is a 1.8 trillion parameter looped transformer trained on 100 trillion tokens using 220,000 NVIDIA GPUs over an 11-day period. Conversely, River-1-Base features 2.66 trillion parameters with a 1 million token context window, developed by a four-person team in 60 days. The River-1-Base training process consumed 1.38 million GPU-hours, incurring costs between $6 million and $7.5 million depending on market rates.",
+      "conclusion": "These releases highlight a trend toward greater transparency regarding training compute and hardware utilisation in both closed and open-weight development. The rapid development cycles and massive parameter counts underscore the increasing industrial reliance on high-density GPU clusters to maintain competitive performance benchmarks.",
+      "images": [],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
+      "id": "e6911ed82e36bd53",
+      "title": "Dutch Court Bans Meta Smart Glasses",
+      "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+      "source_id": "schneier-on-security",
+      "source_name": "Schneier on Security",
+      "category": "cyber",
+      "tier": "deep",
+      "published_at": "2026-12-31T17:03:09+00:00",
+      "original_words": 29,
+      "original_read_mins": 1,
+      "cvss": null,
+      "metrics": [],
+      "overview": "A Dutch court has officially prohibited the sale and use of Meta's smart glasses within the Netherlands. This legal action is predicated on significant privacy concerns regarding the device's data collection capabilities.",
+      "details": "The ruling centres on the inherent privacy risks posed by the wearable technology's integrated recording features, which operate in public spaces without explicit consent from bystanders. By restricting the availability of these devices, the judiciary aims to enforce stricter compliance with regional data protection standards and individual privacy rights. This decision marks a notable regulatory intervention against consumer hardware that captures audiovisual data in real-time, highlighting the growing tension between advanced wearable innovation and established European privacy frameworks.",
+      "conclusion": "This ruling establishes a critical legal precedent for the regulation of smart wearables within the European Union. Organisations and manufacturers must now prioritise privacy-by-design principles to avoid similar market exclusions and ensure compliance with stringent regional data protection mandates.",
+      "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
     },
@@ -1415,6 +1574,37 @@
       "rss_fallback": false
     },
     {
+      "id": "bd9980bea6647d2d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "category": "ai",
+      "tier": "deep",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "original_words": 1368,
+      "original_read_mins": 6,
+      "cvss": null,
+      "metrics": [
+        "125,000+ public variables",
+        "65% reduction in average wall time",
+        "56% reduction in agent context and output tokens",
+        "50% reduction in average inference cost",
+        "83% fewer cumulative input tokens"
+      ],
+      "overview": "Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) establish a standardised protocol for AI agents to locate and utilise public data sources. This framework enables agents to identify specific variables and fetch live information directly from publishers without requiring hardcoded API integrations.",
+      "details": "Banyan, a discovery service built on these standards, provides access to over 125,000 public variables from major institutions like the SEC and World Bank. By using OKF to describe data via Markdown and frontmatter, the system allows agents to retrieve precise source-level access templates and caveats. This approach significantly reduces inference costs and token usage while improving retrieval accuracy by bypassing the need for models to rediscover unfamiliar schemas.",
+      "conclusion": "The integration of ARD 1.0 and OKF enables scalable, secure data discovery across both public and private catalogues. Organisations should adopt this protocol to decouple data access from agent logic, ensuring efficient, permission-controlled navigation of complex information environments.",
+      "images": [
+        {
+          "url": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+          "caption": ""
+        }
+      ],
+      "summariser": "gemini-3.1-flash-lite",
+      "rss_fallback": false
+    },
+    {
       "id": "a6403cf264777842",
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -1435,142 +1625,6 @@
       "overview": "The past year has been defined by a surge in sophisticated cyber threats, ranging from massive IoT botnets to AI-driven offensive frameworks that exploit systemic software vulnerabilities. These developments have significantly increased the frequency and scale of data breaches across both corporate and government sectors.",
       "details": "Attackers increasingly leverage residential proxy networks and AI-powered agents to automate the discovery of security weaknesses and exfiltrate sensitive data. Notable incidents include the theft of 275 million records from educational institutions and the exposure of critical agency credentials via public repositories. Furthermore, the emergence of adaptive platforms like Enigmoss demonstrates how criminal entities rapidly rebrand to circumvent international sanctions and financial oversight.",
       "conclusion": "The rapid proliferation of AI-assisted exploitation tools necessitates a fundamental shift in defensive posture, as traditional incident response capabilities are currently overwhelmed. Organisations must prioritise rigorous supply-chain auditing and the immediate remediation of exposed credentials to mitigate the risk of mass-automated intrusions.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "b43fb694a8894f07",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-29T20:24:35+00:00",
-      "original_words": 2341,
-      "original_read_mins": 10,
-      "cvss": null,
-      "metrics": [
-        "25 videos",
-        "10 major new features",
-        "20 minutes of raw footage"
-      ],
-      "overview": "The Datasette advent calendar project involved publishing a daily video series throughout December 2026 to showcase new features within the Datasette ecosystem. This initiative served both as a technical documentation effort for recent platform updates and as a personal exercise to improve video production workflows.",
-      "details": "The project featured 25 videos, including 22 recorded by the author and three by a contributor, covering ten major feature launches such as LLM server integration, migration tools, and browser-based data editing. Production relied on a streamlined workflow using Descript for initial recording and AI-driven editing via GPT-6.3 Astra and Claude Opus 5.6. These models utilised ffmpeg and subtitle analysis to automate the editing process, reducing the time required to produce five minutes of content to approximately 30 minutes.",
-      "conclusion": "This experiment demonstrates that AI-assisted video editing significantly lowers the barrier for technical content creation, enabling developers to document complex software features efficiently. Future development will likely leverage these automated workflows to maintain comprehensive, accessible documentation for the Datasette platform.",
-      "images": [
-        {
-          "url": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
-          "caption": ""
-        }
-      ],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "83a02a9851e1400b",
-      "title": "On the AI Cryptography “Crisis”",
-      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-      "source_id": "schneier-on-security",
-      "source_name": "Schneier on Security",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-29T12:04:28+00:00",
-      "original_words": 265,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [
-        "2,500 organisations",
-        "384 bits",
-        "1024 bits",
-        "12,000 domains"
-      ],
-      "overview": "The perceived threat of artificial intelligence compromising modern cryptographic systems is significantly overstated when compared to the persistent, mundane failures in conventional software security. Historical data demonstrates that even when cryptographic implementations are demonstrably weak, they rarely become the primary vector for successful exploitation.",
-      "details": "Research into DKIM email protection revealed that thousands of domains utilised RSA keys as small as 384 bits, rendering them trivial to break. Despite these vulnerabilities, there is no evidence of widespread exploitation, primarily because the underlying systems lacked sufficient value to incentivise attackers. Furthermore, broader systemic flaws in email authentication protocols, such as SPF and DMARC, render the specific strength of individual cryptographic keys largely irrelevant to overall security posture.",
-      "conclusion": "Organisations should prioritise addressing fundamental software vulnerabilities and protocol-level weaknesses rather than fixating on theoretical AI-driven cryptographic threats. Security resources are better allocated towards hardening operational infrastructure against practical spoofing attacks rather than over-engineering cryptographic primitives that are not currently the primary target for adversaries.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "61b03a4e4628025f",
-      "title": "Backdoor in Debian Linux",
-      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-      "source_id": "schneier-on-security",
-      "source_name": "Schneier on Security",
-      "category": "cyber",
-      "tier": "deep",
-      "published_at": "2026-12-28T12:03:41+00:00",
-      "original_words": 134,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [
-        "4KB"
-      ],
-      "overview": "Google security researchers have identified a malicious backdoor embedded within the Debian Linux anacron package. This vulnerability was surreptitiously introduced under the guise of a bug fix, remaining undetected within the codebase for a full year.",
-      "details": "The backdoor functions by enabling an attacker to execute a 4KB payload as the root user, provided the payload matches a pre-defined SHA-256 hash. The malicious code was integrated directly into the official repository during a commit intended to address a specific bug report. While the exact nature of the payload remains unidentified, technical analysis suggests it acts as a stager designed to facilitate the execution of secondary, more complex malicious code on compromised systems.",
-      "conclusion": "This incident highlights the critical risk of supply chain attacks where malicious logic is disguised as routine maintenance. Organisations must implement rigorous code review processes and automated integrity checks to mitigate the threat of unauthorised code execution.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "bd28c6e529969bc7",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-27T12:25:25+00:00",
-      "original_words": 122,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "Alex Chan has successfully migrated public software projects from GitHub to a self-hosted static infrastructure. This approach leverages the Git dumb protocol to serve read-only repository copies via standard HTTP file hosting.",
-      "details": "The implementation relies on the inherent capability of Git to function without a dedicated server process, allowing repositories to be accessed as static files. By hosting these files directly, the author eliminates reliance on third-party platform interfaces while maintaining full version control accessibility for external users. This method effectively transforms a standard web server into a functional Git remote, ensuring that project history remains available without the overhead of complex backend services or proprietary hosting constraints.",
-      "conclusion": "This decentralised hosting strategy provides a robust mechanism for developers to maintain project autonomy and reduce dependency on centralised code platforms. It serves as a practical blueprint for organisations seeking to improve long-term repository availability and infrastructure resilience through simplified, static-first deployment patterns.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "e47576676425218a",
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-27T11:54:04+00:00",
-      "original_words": 347,
-      "original_read_mins": 2,
-      "cvss": null,
-      "metrics": [],
-      "overview": "Armin Ronacher’s end-of-year review examines the evolving landscape of agentic engineering and the critical need for experienced developers to engage with the rapid integration of large language models. The analysis highlights a growing divide between traditional open-source advocates and the current trajectory of AI-driven software development.",
-      "details": "The report argues that while open-source communities successfully secured liberal software licensing, the current paradigm shift involves companies training models on public data while restricting access to the resulting proprietary systems. This transition poses significant risks to the future of collaborative software development across major programming languages like Python, Rust, and JavaScript. Ronacher emphasises that the potential reconfiguration of labour and the moral challenges inherent in these technologies necessitate active participation from seasoned engineers who are currently opting out of the discourse.",
-      "conclusion": "The industry must bridge the gap between traditional open-source values and the realities of modern AI development to ensure ethical progress. Failure to integrate experienced voices into this conversation risks leaving the future of software infrastructure to be defined solely by closed-door corporate interests.",
-      "images": [],
-      "summariser": "gemini-3.1-flash-lite",
-      "rss_fallback": false
-    },
-    {
-      "id": "57aa2403c8e75b79",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "tech",
-      "tier": "deep",
-      "published_at": "2026-12-27T10:05:56+00:00",
-      "original_words": 170,
-      "original_read_mins": 1,
-      "cvss": null,
-      "metrics": [],
-      "overview": "The integration of autonomous coding agents has fundamentally altered the management of technical debt within software development lifecycles. By delegating complex refactoring tasks to AI, developers can now address legacy code issues with minimal manual intervention.",
-      "details": "Previously, technical debt was viewed as a strategic trade-off between immediate development velocity and future maintenance overhead. With modern agentic workflows, developers can issue prompts to restructure methods, update documentation, and synchronise test suites as automated side quests. This shift allows for the continuous remediation of codebase quality, effectively reducing the long-term accumulation of technical debt that historically hindered project scalability and maintainability.",
-      "conclusion": "The ability to offload refactoring to AI agents necessitates a shift in engineering culture, where maintaining clean code becomes a low-friction, automated process rather than a burdensome manual task. Organisations must adopt these agentic workflows to maintain competitive velocity while ensuring long-term software integrity.",
       "images": [],
       "summariser": "gemini-3.1-flash-lite",
       "rss_fallback": false
